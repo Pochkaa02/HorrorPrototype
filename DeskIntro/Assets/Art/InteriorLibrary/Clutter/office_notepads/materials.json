@@ -1,0 +1,84 @@
+{
+  "materials": [
+    {
+      "name": "office_notepads",
+      "albedo": "Textures/office_notepads_diff_1k.jpg",
+      "normal": "Textures/office_notepads_nor_gl_1k.jpg",
+      "arm": "Textures/office_notepads_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "office_notepads_yellow_sheet",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_yellow_pad",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_note_stack",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_sticky_stack",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_sticky_sheet",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_note_sheet",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_a4_stack",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_a4_a",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_a4_b",
+      "materials": [
+        "office_notepads"
+      ]
+    },
+    {
+      "name": "office_notepads_a4_c",
+      "materials": [
+        "office_notepads"
+      ]
+    }
+  ]
+}

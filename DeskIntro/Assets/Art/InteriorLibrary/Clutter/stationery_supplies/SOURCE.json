@@ -1,0 +1,44 @@
+{
+  "id": "stationery_supplies",
+  "category": "Clutter",
+  "name": "Stationery Supplies",
+  "polycount": 4412,
+  "authors": {
+    "Mateusz Sadek": "All"
+  },
+  "dimensions": [
+    301.8620014190674,
+    83.66207033395767,
+    164.34769332408905
+  ],
+  "source": "https://polyhaven.com/a/stationery_supplies",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "stationery_supplies.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/stationery_supplies/stationery_supplies_1k.fbx",
+      "md5": "5003d26ba2406c0fbe79eebd9745ca9e",
+      "size": 187756
+    },
+    {
+      "file": "Textures/stationery_supplies_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stationery_supplies/stationery_supplies_nor_gl_1k.jpg",
+      "md5": "b4041a9882047b1b138417ffd8984cd3",
+      "size": 475821
+    },
+    {
+      "file": "Textures/stationery_supplies_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stationery_supplies/stationery_supplies_diff_1k.jpg",
+      "md5": "6137e4177fe5b002254d57eb5c7003eb",
+      "size": 646389
+    },
+    {
+      "file": "Textures/stationery_supplies_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stationery_supplies/stationery_supplies_arm_1k.jpg",
+      "md5": "7d4c4c9f4f7e880b09b37e2b13a044cf",
+      "size": 720443
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "office_notepads",
+  "category": "Clutter",
+  "name": "Office Notepads",
+  "polycount": 666,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1102.7901768684387,
+    659.8375737667084,
+    21.99999988079071
+  ],
+  "source": "https://polyhaven.com/a/office_notepads",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "office_notepads.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/office_notepads/office_notepads_1k.fbx",
+      "md5": "a0bcf3644e111813a0013db8fb0bb930",
+      "size": 52268
+    },
+    {
+      "file": "Textures/office_notepads_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_nor_gl_1k.jpg",
+      "md5": "ab84db9081b5fa234edd539d8ac8d8bf",
+      "size": 393394
+    },
+    {
+      "file": "Textures/office_notepads_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_diff_1k.jpg",
+      "md5": "8e0b41ecab0c337761582b50499b465c",
+      "size": 460873
+    },
+    {
+      "file": "Textures/office_notepads_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_arm_1k.jpg",
+      "md5": "9232150728af44604f8ec2dc6c409084",
+      "size": 445320
+    }
+  ]
+}

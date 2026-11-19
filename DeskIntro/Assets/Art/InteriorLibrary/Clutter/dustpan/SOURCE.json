@@ -1,0 +1,44 @@
+{
+  "id": "dustpan",
+  "category": "Clutter",
+  "name": "Dustpan",
+  "polycount": 4332,
+  "authors": {
+    "Balen": "All"
+  },
+  "dimensions": [
+    332.10447430610657,
+    367.9768294095993,
+    100.31082824571058
+  ],
+  "source": "https://polyhaven.com/a/dustpan",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "dustpan.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/dustpan/dustpan_1k.fbx",
+      "md5": "fa33a936f23250561e3987c2cb593954",
+      "size": 155420
+    },
+    {
+      "file": "Textures/dustpan_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dustpan/dustpan_nor_gl_1k.jpg",
+      "md5": "39112c5cff53555f6cdc9c27efd01a72",
+      "size": 799568
+    },
+    {
+      "file": "Textures/dustpan_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dustpan/dustpan_diff_1k.jpg",
+      "md5": "6acc557516cfd6f890e4d710b17f0bd5",
+      "size": 636302
+    },
+    {
+      "file": "Textures/dustpan_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dustpan/dustpan_arm_1k.jpg",
+      "md5": "a3975d024dd74bd134ef6acd78082ac3",
+      "size": 729106
+    }
+  ]
+}

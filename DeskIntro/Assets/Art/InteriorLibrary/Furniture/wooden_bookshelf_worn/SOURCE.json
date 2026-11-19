@@ -1,0 +1,44 @@
+{
+  "id": "wooden_bookshelf_worn",
+  "category": "Furniture",
+  "name": "Wooden Bookshelf Worn",
+  "polycount": 10106,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1373.95179271698,
+    581.3020169734955,
+    2063.442051410675
+  ],
+  "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_bookshelf_worn.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.fbx",
+      "md5": "b08c221fe3f8c07b101ddf240a85bbac",
+      "size": 314092
+    },
+    {
+      "file": "Textures/wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "md5": "0e6f33c00eec432dd17178a4e5feb4f2",
+      "size": 993276
+    },
+    {
+      "file": "Textures/wooden_bookshelf_worn_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_diff_1k.jpg",
+      "md5": "8f92c92e6473010e7df9b11f32d1234a",
+      "size": 799126
+    },
+    {
+      "file": "Textures/wooden_bookshelf_worn_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_arm_1k.jpg",
+      "md5": "7252efe4bd18f6dfdc014a9f4ccdf065",
+      "size": 713979
+    }
+  ]
+}

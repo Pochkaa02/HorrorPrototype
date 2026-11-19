@@ -1,0 +1,44 @@
+{
+  "id": "medical_box",
+  "category": "Clutter",
+  "name": "Medical Box",
+  "polycount": 3718,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    525.4814624786377,
+    350.16927123069763,
+    97.5121483206749
+  ],
+  "source": "https://polyhaven.com/a/medical_box",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "medical_box.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/medical_box/medical_box_1k.fbx",
+      "md5": "fa44408a4a30d62a0608b505b51e6182",
+      "size": 139628
+    },
+    {
+      "file": "Textures/medical_box_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/medical_box/medical_box_nor_gl_1k.jpg",
+      "md5": "494d022a087d7b97be59b7d5c7138195",
+      "size": 358278
+    },
+    {
+      "file": "Textures/medical_box_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/medical_box/medical_box_diff_1k.jpg",
+      "md5": "671ae67229ffd836b6a5dc259cdae74f",
+      "size": 674432
+    },
+    {
+      "file": "Textures/medical_box_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/medical_box/medical_box_arm_1k.jpg",
+      "md5": "2eda0debe31e7bfc8dfd1066be399154",
+      "size": 805882
+    }
+  ]
+}

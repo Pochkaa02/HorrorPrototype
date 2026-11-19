@@ -1,0 +1,44 @@
+{
+  "id": "GothicCabinet_01",
+  "category": "Furniture",
+  "name": "Gothic Cabinet 01",
+  "polycount": 12170,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    1719.1437482833862,
+    1128.6656260490417,
+    2360.900953424988
+  ],
+  "source": "https://polyhaven.com/a/GothicCabinet_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "GothicCabinet_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/GothicCabinet_01/GothicCabinet_01_1k.fbx",
+      "md5": "bc687892a9e355183ce0c9b8a93768a8",
+      "size": 600604
+    },
+    {
+      "file": "Textures/GothicCabinet_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicCabinet_01/GothicCabinet_01_nor_gl_1k.jpg",
+      "md5": "a2912d1111ac0a4877af75280e539763",
+      "size": 169970
+    },
+    {
+      "file": "Textures/GothicCabinet_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicCabinet_01/GothicCabinet_01_diff_1k.jpg",
+      "md5": "67ce3b2ce0a43cd209114084d49de35c",
+      "size": 136344
+    },
+    {
+      "file": "Textures/GothicCabinet_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicCabinet_01/GothicCabinet_01_arm_1k.jpg",
+      "md5": "8f88a6ca9bde9970644ba65086a33f39",
+      "size": 213632
+    }
+  ]
+}

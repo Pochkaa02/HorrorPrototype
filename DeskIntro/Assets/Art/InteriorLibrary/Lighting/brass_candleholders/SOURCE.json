@@ -1,0 +1,110 @@
+{
+  "id": "brass_candleholders",
+  "category": "Lighting",
+  "name": "Brass Candleholders",
+  "polycount": 41936,
+  "authors": {
+    "Tina": "All"
+  },
+  "dimensions": [
+    1052.9398620128632,
+    364.6823465824127,
+    835.2597653865814
+  ],
+  "source": "https://polyhaven.com/a/brass_candleholders",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "brass_candleholders.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/brass_candleholders/brass_candleholders_1k.fbx",
+      "md5": "34e5982e27c068cbc5a5da7a6d0a9dbb",
+      "size": 1283532
+    },
+    {
+      "file": "Textures/brass_candleholders_03_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_03_nor_gl_1k.jpg",
+      "md5": "93384d7e37ff13a50b4cf6ec108bc6d9",
+      "size": 773357
+    },
+    {
+      "file": "Textures/brass_candleholders_03_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_03_diff_1k.jpg",
+      "md5": "f78d864f46a832d39c06303ca8aa5da9",
+      "size": 945596
+    },
+    {
+      "file": "Textures/brass_candleholders_03_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_03_arm_1k.jpg",
+      "md5": "679498824b44b9745329c07a33a72445",
+      "size": 866977
+    },
+    {
+      "file": "Textures/brass_candleholders_flame_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_flame_diff_1k.jpg",
+      "md5": "e03f12b1e6cb00ebbcf72dbe68370d34",
+      "size": 88579
+    },
+    {
+      "file": "Textures/brass_candleholders_flame_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_flame_diff_1k.jpg",
+      "md5": "e03f12b1e6cb00ebbcf72dbe68370d34",
+      "size": 88579
+    },
+    {
+      "file": "Textures/brass_candleholders_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_02_nor_gl_1k.jpg",
+      "md5": "5747f3304a49c81ccf1191224f56f4cb",
+      "size": 672717
+    },
+    {
+      "file": "Textures/brass_candleholders_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_02_diff_1k.jpg",
+      "md5": "8cff396b57f26ae7e54e99c5547162f3",
+      "size": 983525
+    },
+    {
+      "file": "Textures/brass_candleholders_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_02_arm_1k.jpg",
+      "md5": "7f9e6b7d4e7c2f1debfbbc9a062f5dce",
+      "size": 753959
+    },
+    {
+      "file": "Textures/brass_candleholders_candles_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_candles_nor_gl_1k.jpg",
+      "md5": "5245cfc43c3e9ac52990b65d7c9e2d2f",
+      "size": 175178
+    },
+    {
+      "file": "Textures/brass_candleholders_candles_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_candles_diff_1k.jpg",
+      "md5": "0945ff49048efed6df37564563012a7a",
+      "size": 271273
+    },
+    {
+      "file": "Textures/brass_candleholders_candles_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_candles_arm_1k.jpg",
+      "md5": "7cfc5157dec680365b92b45ae4d1340a",
+      "size": 288769
+    },
+    {
+      "file": "Textures/brass_candleholders_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_01_nor_gl_1k.jpg",
+      "md5": "8631362fee28487f801c851b7a9254dc",
+      "size": 627197
+    },
+    {
+      "file": "Textures/brass_candleholders_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_01_diff_1k.jpg",
+      "md5": "27a666093ce421d4200c1dab13356436",
+      "size": 942661
+    },
+    {
+      "file": "Textures/brass_candleholders_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_01_arm_1k.jpg",
+      "md5": "8c97455ce6143e39d8185d7096f8b17b",
+      "size": 908699
+    }
+  ]
+}

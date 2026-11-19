@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "binder_notebook",
+      "albedo": "Textures/binder_notebook_diff_1k.jpg",
+      "normal": "Textures/binder_notebook_nor_gl_1k.jpg",
+      "arm": "Textures/binder_notebook_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "binder_notebook",
+      "materials": [
+        "binder_notebook"
+      ]
+    },
+    {
+      "name": "binder_notebook_closed",
+      "materials": [
+        "binder_notebook"
+      ]
+    }
+  ]
+}

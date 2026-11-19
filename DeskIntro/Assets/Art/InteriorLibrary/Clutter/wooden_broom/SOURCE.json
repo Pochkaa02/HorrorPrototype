@@ -1,0 +1,50 @@
+{
+  "id": "wooden_broom",
+  "category": "Clutter",
+  "name": "Wooden Broom",
+  "polycount": 14258,
+  "authors": {
+    "Balen": "All"
+  },
+  "dimensions": [
+    490.23744463920593,
+    112.51410469412804,
+    1453.56784760952
+  ],
+  "source": "https://polyhaven.com/a/wooden_broom",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_broom.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_broom/wooden_broom_1k.fbx",
+      "md5": "657d417446d2b98f933c684d85227d6f",
+      "size": 482124
+    },
+    {
+      "file": "Textures/wooden_broom_bristles_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_bristles_diff_1k.jpg",
+      "md5": "463e5bd2311720359f4e5cd19720601c",
+      "size": 388640
+    },
+    {
+      "file": "Textures/wooden_broom_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_nor_gl_1k.jpg",
+      "md5": "20fee130def21a2365679b78bb4e2cbb",
+      "size": 873442
+    },
+    {
+      "file": "Textures/wooden_broom_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_diff_1k.jpg",
+      "md5": "ff42e9a9b701b859e232d19474e62618",
+      "size": 759771
+    },
+    {
+      "file": "Textures/wooden_broom_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_arm_1k.jpg",
+      "md5": "5877e946e33ec34b2d344bbda0946ac6",
+      "size": 885939
+    }
+  ]
+}

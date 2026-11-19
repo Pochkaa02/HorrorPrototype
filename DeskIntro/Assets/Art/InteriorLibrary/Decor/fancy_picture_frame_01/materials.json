@@ -1,0 +1,54 @@
+{
+  "materials": [
+    {
+      "name": "fancy_picture_frame_01",
+      "albedo": "Textures/fancy_picture_frame_01_diff_1k.jpg",
+      "normal": "Textures/fancy_picture_frame_01_nor_gl_1k.jpg",
+      "arm": "Textures/fancy_picture_frame_01_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "fancy_picture_frame_01_canvas",
+      "albedo": "Textures/fancy_picture_frame_01_canvas_diff_1k.jpg",
+      "normal": "Textures/fancy_picture_frame_01_canvas_nor_gl_1k.jpg",
+      "arm": "Textures/fancy_picture_frame_01_canvas_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "fancy_picture_frame_01",
+      "materials": [
+        "fancy_picture_frame_01"
+      ]
+    },
+    {
+      "name": "fancy_picture_frame_01_canvas",
+      "materials": [
+        "fancy_picture_frame_01_canvas"
+      ]
+    }
+  ]
+}

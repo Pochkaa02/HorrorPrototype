@@ -1,0 +1,78 @@
+{
+  "materials": [
+    {
+      "name": "stationery_supplies",
+      "albedo": "Textures/stationery_supplies_diff_1k.jpg",
+      "normal": "Textures/stationery_supplies_nor_gl_1k.jpg",
+      "arm": "Textures/stationery_supplies_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "stationery_supplies_pen_red",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pencilcup",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_eraser",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pencil_new_a",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pencil_new_b",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pencil_used",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pencil_old",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pen_fancy",
+      "materials": [
+        "stationery_supplies"
+      ]
+    },
+    {
+      "name": "stationery_supplies_pen_blue",
+      "materials": [
+        "stationery_supplies"
+      ]
+    }
+  ]
+}

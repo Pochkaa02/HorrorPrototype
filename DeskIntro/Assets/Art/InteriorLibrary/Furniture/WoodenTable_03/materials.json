@@ -1,0 +1,60 @@
+{
+  "materials": [
+    {
+      "name": "WoodenTable_03",
+      "albedo": "Textures/WoodenTable_03_diff_1k.jpg",
+      "normal": "Textures/WoodenTable_03_nor_gl_1k.jpg",
+      "arm": "Textures/WoodenTable_03_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "WoodenTable_03_drawer02",
+      "materials": [
+        "WoodenTable_03"
+      ]
+    },
+    {
+      "name": "WoodenTable_03_door",
+      "materials": [
+        "WoodenTable_03"
+      ]
+    },
+    {
+      "name": "WoodenTable_03_body",
+      "materials": [
+        "WoodenTable_03"
+      ]
+    },
+    {
+      "name": "WoodenTable_03_drawer04",
+      "materials": [
+        "WoodenTable_03"
+      ]
+    },
+    {
+      "name": "WoodenTable_03_drawer03",
+      "materials": [
+        "WoodenTable_03"
+      ]
+    },
+    {
+      "name": "WoodenTable_03_drawer01",
+      "materials": [
+        "WoodenTable_03"
+      ]
+    }
+  ]
+}

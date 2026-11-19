@@ -1,0 +1,61 @@
+{
+  "materials": [
+    {
+      "name": "classic_laptop",
+      "albedo": "Textures/classic_laptop_diff_1k.jpg",
+      "normal": "Textures/classic_laptop_nor_gl_1k.jpg",
+      "arm": "Textures/classic_laptop_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "classic_laptop_screen",
+      "albedo": "",
+      "normal": "",
+      "arm": "",
+      "ao": "",
+      "color": [
+        0.018754420801997185,
+        0.018754420801997185,
+        0.018754420801997185,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6000000238418579,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "classic_laptop_stand",
+      "materials": [
+        "classic_laptop"
+      ]
+    },
+    {
+      "name": "classic_laptop",
+      "materials": [
+        "classic_laptop"
+      ]
+    },
+    {
+      "name": "classic_laptop_screen",
+      "materials": [
+        "classic_laptop",
+        "classic_laptop_screen"
+      ]
+    }
+  ]
+}

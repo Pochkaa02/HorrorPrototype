@@ -1,0 +1,44 @@
+{
+  "id": "drawer_cabinet",
+  "category": "Furniture",
+  "name": "Drawer Cabinet",
+  "polycount": 26406,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1141.0778760910034,
+    488.08445036411285,
+    1881.253957748413
+  ],
+  "source": "https://polyhaven.com/a/drawer_cabinet",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "drawer_cabinet.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/drawer_cabinet/drawer_cabinet_1k.fbx",
+      "md5": "4b54d4d9a2f89c293f6b8b45bd33e1b8",
+      "size": 757244
+    },
+    {
+      "file": "Textures/drawer_cabinet_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/drawer_cabinet/drawer_cabinet_nor_gl_1k.jpg",
+      "md5": "151891cdd9db147046f951525f849f7f",
+      "size": 61593
+    },
+    {
+      "file": "Textures/drawer_cabinet_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/drawer_cabinet/drawer_cabinet_diff_1k.jpg",
+      "md5": "bb0311ae77d1779bc5b37396a029f6f3",
+      "size": 150011
+    },
+    {
+      "file": "Textures/drawer_cabinet_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/drawer_cabinet/drawer_cabinet_arm_1k.jpg",
+      "md5": "ce7a177bd99d4aa87a95f84dab5eb7a6",
+      "size": 124942
+    }
+  ]
+}

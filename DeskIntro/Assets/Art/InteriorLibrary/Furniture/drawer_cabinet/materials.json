@@ -1,0 +1,54 @@
+{
+  "materials": [
+    {
+      "name": "drawer_cabinet",
+      "albedo": "Textures/drawer_cabinet_diff_1k.jpg",
+      "normal": "Textures/drawer_cabinet_nor_gl_1k.jpg",
+      "arm": "Textures/drawer_cabinet_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "drawer_cabinet",
+      "materials": [
+        "drawer_cabinet"
+      ]
+    },
+    {
+      "name": "drawer_cabinet_drawer_01",
+      "materials": [
+        "drawer_cabinet"
+      ]
+    },
+    {
+      "name": "drawer_cabinet_drawer_02",
+      "materials": [
+        "drawer_cabinet"
+      ]
+    },
+    {
+      "name": "drawer_cabinet_drawer_03",
+      "materials": [
+        "drawer_cabinet"
+      ]
+    },
+    {
+      "name": "drawer_cabinet_drawer_04",
+      "materials": [
+        "drawer_cabinet"
+      ]
+    }
+  ]
+}

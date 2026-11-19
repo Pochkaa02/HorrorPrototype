@@ -1,0 +1,44 @@
+{
+  "id": "Shelf_01",
+  "category": "Furniture",
+  "name": "Shelf 01",
+  "polycount": 182,
+  "authors": {
+    "Gabriel Radić": "All"
+  },
+  "dimensions": [
+    1003.443717956543,
+    256.9795063869833,
+    2080.310344696045
+  ],
+  "source": "https://polyhaven.com/a/Shelf_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "Shelf_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/Shelf_01/Shelf_01_1k.fbx",
+      "md5": "4edb247b4c9ef5f7c54b516e82f23aa9",
+      "size": 26588
+    },
+    {
+      "file": "Textures/Shelf_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Shelf_01/Shelf_01_nor_gl_1k.jpg",
+      "md5": "3ccf77ba277b06f29e3e68233a83bae7",
+      "size": 231393
+    },
+    {
+      "file": "Textures/Shelf_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Shelf_01/Shelf_01_diff_1k.jpg",
+      "md5": "965ce260ce114308026fe98260cd482a",
+      "size": 153220
+    },
+    {
+      "file": "Textures/Shelf_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Shelf_01/Shelf_01_arm_1k.jpg",
+      "md5": "b0044e2cc568cd2a7f906ca56f473542",
+      "size": 205542
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "lightbulb_01",
+  "category": "Lighting",
+  "name": "Lightbulb 01",
+  "polycount": 4372,
+  "authors": {
+    "Josh Dean": "All"
+  },
+  "dimensions": [
+    59.98999997973442,
+    59.99000743031502,
+    100.28896853327751
+  ],
+  "source": "https://polyhaven.com/a/lightbulb_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "lightbulb_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/lightbulb_01/lightbulb_01_1k.fbx",
+      "md5": "5804bc31141bda6f4d85a3c1db938808",
+      "size": 156460
+    },
+    {
+      "file": "Textures/lightbulb_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_nor_gl_1k.jpg",
+      "md5": "42fa73f5c93d4d89fe6094a4127475c6",
+      "size": 262367
+    },
+    {
+      "file": "Textures/lightbulb_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_diff_1k.jpg",
+      "md5": "754718705441e6924a6a8c72d0de88a6",
+      "size": 310075
+    },
+    {
+      "file": "Textures/lightbulb_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_arm_1k.jpg",
+      "md5": "21b7d5796114fe012c9866da9e2cb041",
+      "size": 326758
+    },
+    {
+      "file": "Textures/lightbulb_01_emissive_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_emissive_1k.jpg",
+      "md5": "2ede5ca5a42ed8d1e510d35bcc535565",
+      "size": 22999
+    },
+    {
+      "file": "Textures/lightbulb_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_nor_gl_1k.jpg",
+      "md5": "42fa73f5c93d4d89fe6094a4127475c6",
+      "size": 262367
+    },
+    {
+      "file": "Textures/lightbulb_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_diff_1k.jpg",
+      "md5": "754718705441e6924a6a8c72d0de88a6",
+      "size": 310075
+    },
+    {
+      "file": "Textures/lightbulb_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_arm_1k.jpg",
+      "md5": "21b7d5796114fe012c9866da9e2cb041",
+      "size": 326758
+    }
+  ]
+}

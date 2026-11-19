@@ -1,0 +1,44 @@
+{
+  "id": "clipboard",
+  "category": "Clutter",
+  "name": "Clipboard",
+  "polycount": 6176,
+  "authors": {
+    "ProgrammerOnCoffee": "All"
+  },
+  "dimensions": [
+    228.6001443862915,
+    336.55010163784027,
+    41.990341851487756
+  ],
+  "source": "https://polyhaven.com/a/clipboard",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "clipboard.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/clipboard/clipboard_1k.fbx",
+      "md5": "0469cdc7ed3fee20d5d8c49ad79651ba",
+      "size": 186732
+    },
+    {
+      "file": "Textures/clipboard_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/clipboard/clipboard_nor_gl_1k.jpg",
+      "md5": "073ac31d4b1b916ed1d10040f0c1987f",
+      "size": 406898
+    },
+    {
+      "file": "Textures/clipboard_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/clipboard/clipboard_diff_1k.jpg",
+      "md5": "bfcf21f8bd08f8180293fccfefe3428a",
+      "size": 572026
+    },
+    {
+      "file": "Textures/clipboard_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/clipboard/clipboard_arm_1k.jpg",
+      "md5": "0c5d2b64984d32e13fc484aa4df5b98f",
+      "size": 620747
+    }
+  ]
+}

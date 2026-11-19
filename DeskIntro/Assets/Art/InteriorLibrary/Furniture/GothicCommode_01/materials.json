@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "name": "GothicCommode_01",
+      "albedo": "Textures/GothicCommode_01_diff_1k.jpg",
+      "normal": "Textures/GothicCommode_01_nor_gl_1k.jpg",
+      "arm": "Textures/GothicCommode_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "GothicCommode_01",
+      "materials": [
+        "GothicCommode_01"
+      ]
+    },
+    {
+      "name": "GothicCommode_01_door03",
+      "materials": [
+        "GothicCommode_01"
+      ]
+    },
+    {
+      "name": "GothicCommode_01_door02",
+      "materials": [
+        "GothicCommode_01"
+      ]
+    },
+    {
+      "name": "GothicCommode_01_door01",
+      "materials": [
+        "GothicCommode_01"
+      ]
+    }
+  ]
+}

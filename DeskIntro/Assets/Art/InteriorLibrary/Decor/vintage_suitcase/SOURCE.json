@@ -1,0 +1,62 @@
+{
+  "id": "vintage_suitcase",
+  "category": "Decor",
+  "name": "Vintage Suitcase",
+  "polycount": 16474,
+  "authors": {
+    "Maximilian Schuster": "All"
+  },
+  "dimensions": [
+    1608.1829071044922,
+    239.17551338672638,
+    567.9050989929237
+  ],
+  "source": "https://polyhaven.com/a/vintage_suitcase",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_suitcase.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_suitcase/vintage_suitcase_1k.fbx",
+      "md5": "e4a377ccbe53e0fa8309729f349a2c87",
+      "size": 510524
+    },
+    {
+      "file": "Textures/vintage_suitcase_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_suitcase/vintage_suitcase_01_nor_gl_1k.jpg",
+      "md5": "7927cc4e0cbaa387a8f1478e47bdcae3",
+      "size": 726302
+    },
+    {
+      "file": "Textures/vintage_suitcase_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_suitcase/vintage_suitcase_01_diff_1k.jpg",
+      "md5": "8b9025506413eb45ba15518ebaa06f35",
+      "size": 457761
+    },
+    {
+      "file": "Textures/vintage_suitcase_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_suitcase/vintage_suitcase_01_arm_1k.jpg",
+      "md5": "4db295f083c12d9d98d43c9bc8c76312",
+      "size": 704919
+    },
+    {
+      "file": "Textures/vintage_suitcase_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_suitcase/vintage_suitcase_02_nor_gl_1k.jpg",
+      "md5": "309c88cf867f62b285353d4f087c1c97",
+      "size": 727012
+    },
+    {
+      "file": "Textures/vintage_suitcase_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_suitcase/vintage_suitcase_02_diff_1k.jpg",
+      "md5": "3793b2ab0206acf8272271468b23c7cd",
+      "size": 491501
+    },
+    {
+      "file": "Textures/vintage_suitcase_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_suitcase/vintage_suitcase_02_arm_1k.jpg",
+      "md5": "bb480c03d08335160e00c1ec215134f2",
+      "size": 703902
+    }
+  ]
+}

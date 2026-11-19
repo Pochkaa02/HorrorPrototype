@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "antique_ceramic_vase_01",
+      "albedo": "Textures/antique_ceramic_vase_01_diff_1k.jpg",
+      "normal": "Textures/antique_ceramic_vase_01_nor_gl_1k.jpg",
+      "arm": "Textures/antique_ceramic_vase_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "antique_ceramic_vase_01",
+      "materials": [
+        "antique_ceramic_vase_01"
+      ]
+    }
+  ]
+}

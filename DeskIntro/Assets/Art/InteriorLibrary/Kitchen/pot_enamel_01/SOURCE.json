@@ -1,0 +1,44 @@
+{
+  "id": "pot_enamel_01",
+  "category": "Kitchen",
+  "name": "Pot Enamel 01",
+  "polycount": 11416,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    262.93012499809265,
+    180.4744154214859,
+    178.26278507709503
+  ],
+  "source": "https://polyhaven.com/a/pot_enamel_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "pot_enamel_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/pot_enamel_01/pot_enamel_01_1k.fbx",
+      "md5": "0a31502b22bd935b1d3d6d39f145c67e",
+      "size": 422140
+    },
+    {
+      "file": "Textures/pot_enamel_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_nor_gl_1k.jpg",
+      "md5": "8fc58dc6caa2036f83fed505acd66534",
+      "size": 434214
+    },
+    {
+      "file": "Textures/pot_enamel_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_diff_1k.jpg",
+      "md5": "e530e70fc13aef9c595162b293b049a0",
+      "size": 538938
+    },
+    {
+      "file": "Textures/pot_enamel_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_arm_1k.jpg",
+      "md5": "be7b3e6c51ac6cbead2496bd0db41d00",
+      "size": 497109
+    }
+  ]
+}

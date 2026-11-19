@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "plastic_broom",
+      "albedo": "Textures/plastic_broom_diff_1k.jpg",
+      "normal": "Textures/plastic_broom_nor_gl_1k.jpg",
+      "arm": "Textures/plastic_broom_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "plastic_broom_bristles",
+      "albedo": "Textures/plastic_broom_diff_1k.jpg",
+      "normal": "Textures/plastic_broom_nor_gl_1k.jpg",
+      "arm": "Textures/plastic_broom_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "plastic_broom",
+      "materials": [
+        "plastic_broom",
+        "plastic_broom_bristles"
+      ]
+    }
+  ]
+}

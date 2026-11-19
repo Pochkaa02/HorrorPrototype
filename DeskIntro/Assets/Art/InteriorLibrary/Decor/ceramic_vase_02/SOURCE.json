@@ -1,0 +1,44 @@
+{
+  "id": "ceramic_vase_02",
+  "category": "Decor",
+  "name": "Ceramic Vase 02",
+  "polycount": 2756,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    219.83815729618073,
+    221.4527726173401,
+    309.2874630820006
+  ],
+  "source": "https://polyhaven.com/a/ceramic_vase_02",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "ceramic_vase_02.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/ceramic_vase_02/ceramic_vase_02_1k.fbx",
+      "md5": "3045adfb9c2e5eb8cdec60ff014f670a",
+      "size": 295004
+    },
+    {
+      "file": "Textures/ceramic_vase_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_02/ceramic_vase_02_nor_gl_1k.jpg",
+      "md5": "05e671a686f54f3add772305cf531045",
+      "size": 164130
+    },
+    {
+      "file": "Textures/ceramic_vase_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_02/ceramic_vase_02_diff_1k.jpg",
+      "md5": "767b3412c76a91ddc807d69b5b34df96",
+      "size": 98894
+    },
+    {
+      "file": "Textures/ceramic_vase_02_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_02/ceramic_vase_02_rough_1k.jpg",
+      "md5": "cc2ad94640549ada75e9363d4ce8da5c",
+      "size": 190645
+    }
+  ]
+}

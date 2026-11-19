@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "dining_table",
+      "albedo": "Textures/dining_table_diff_1k.jpg",
+      "normal": "Textures/dining_table_nor_gl_1k.jpg",
+      "arm": "Textures/dining_table_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "dining_table",
+      "materials": [
+        "dining_table"
+      ]
+    },
+    {
+      "name": "dining_table_cloth",
+      "materials": [
+        "dining_table"
+      ]
+    }
+  ]
+}

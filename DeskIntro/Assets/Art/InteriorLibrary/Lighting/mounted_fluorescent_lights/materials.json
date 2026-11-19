@@ -1,0 +1,91 @@
+{
+  "materials": [
+    {
+      "name": "mounted_fluorescent_lights",
+      "albedo": "Textures/mounted_fluorescent_lights_diff_1k.jpg",
+      "normal": "Textures/mounted_fluorescent_lights_nor_gl_1k.jpg",
+      "arm": "Textures/mounted_fluorescent_lights_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "mounted_fluorescent_lights_glass",
+      "albedo": "Textures/mounted_fluorescent_lights_diff_1k.jpg",
+      "normal": "Textures/mounted_fluorescent_lights_nor_gl_1k.jpg",
+      "arm": "Textures/mounted_fluorescent_lights_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "mounted_fluorescent_lights_a",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights_f",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights_d",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights_b",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights_g",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights_e",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights_c",
+      "materials": [
+        "mounted_fluorescent_lights",
+        "mounted_fluorescent_lights_glass"
+      ]
+    }
+  ]
+}

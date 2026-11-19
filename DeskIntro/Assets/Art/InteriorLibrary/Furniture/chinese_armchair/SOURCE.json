@@ -1,0 +1,44 @@
+{
+  "id": "chinese_armchair",
+  "category": "Furniture",
+  "name": "Chinese Armchair",
+  "polycount": 2675,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    848.2747673988342,
+    788.6627614498138,
+    1587.4828653213626
+  ],
+  "source": "https://polyhaven.com/a/chinese_armchair",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "chinese_armchair.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/chinese_armchair/chinese_armchair_1k.fbx",
+      "md5": "b2e01f02372f7d92bc82e134c78bceb9",
+      "size": 109468
+    },
+    {
+      "file": "Textures/chinese_armchair_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chinese_armchair/chinese_armchair_nor_gl_1k.jpg",
+      "md5": "ba905cf32062cf2869ec39f7adbb95b8",
+      "size": 483304
+    },
+    {
+      "file": "Textures/chinese_armchair_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chinese_armchair/chinese_armchair_diff_1k.jpg",
+      "md5": "5ae99f09fe8a767d4ecd49c86539d46d",
+      "size": 516908
+    },
+    {
+      "file": "Textures/chinese_armchair_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chinese_armchair/chinese_armchair_arm_1k.jpg",
+      "md5": "ed3bece412754abf3aa2c5f6bc6aa9de",
+      "size": 618850
+    }
+  ]
+}

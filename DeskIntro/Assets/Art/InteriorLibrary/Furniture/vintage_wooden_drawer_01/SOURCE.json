@@ -1,0 +1,44 @@
+{
+  "id": "vintage_wooden_drawer_01",
+  "category": "Furniture",
+  "name": "Vintage Wooden Drawer 01",
+  "polycount": 5184,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    1715.1139974594116,
+    1006.912887096405,
+    1090.839296579361
+  ],
+  "source": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_wooden_drawer_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_1k.fbx",
+      "md5": "b110704f941e2ff7188b0dff4e2a22fc",
+      "size": 190268
+    },
+    {
+      "file": "Textures/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+      "md5": "7210d2ca1ee093feb03758e21589c04f",
+      "size": 543379
+    },
+    {
+      "file": "Textures/vintage_wooden_drawer_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_diff_1k.jpg",
+      "md5": "983becd2ca5b299d5ff79b25cafbd78e",
+      "size": 658616
+    },
+    {
+      "file": "Textures/vintage_wooden_drawer_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_arm_1k.jpg",
+      "md5": "c51e23395d1dac759b4e433a54e8f934",
+      "size": 685803
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "ceramic_pot",
+      "albedo": "Textures/ceramic_pot_diff_1k.jpg",
+      "normal": "Textures/ceramic_pot_nor_gl_1k.jpg",
+      "arm": "Textures/ceramic_pot_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "ceramic_pot",
+      "materials": [
+        "ceramic_pot"
+      ]
+    }
+  ]
+}

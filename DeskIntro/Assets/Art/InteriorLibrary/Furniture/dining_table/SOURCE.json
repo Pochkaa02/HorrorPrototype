@@ -1,0 +1,44 @@
+{
+  "id": "dining_table",
+  "category": "Furniture",
+  "name": "Dining Table",
+  "polycount": 1048,
+  "authors": {
+    "Aron Łyczek": "All"
+  },
+  "dimensions": [
+    2255.895972251892,
+    1390.2360200881958,
+    876.989221200347
+  ],
+  "source": "https://polyhaven.com/a/dining_table",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "dining_table.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/dining_table/dining_table_1k.fbx",
+      "md5": "126d01dec6fdcf041ce8abea24c48b2a",
+      "size": 60092
+    },
+    {
+      "file": "Textures/dining_table_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_table/dining_table_nor_gl_1k.jpg",
+      "md5": "f9e982c15242ff9e544d4968c377abb2",
+      "size": 707020
+    },
+    {
+      "file": "Textures/dining_table_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_table/dining_table_diff_1k.jpg",
+      "md5": "a309bb6839c628305059775d7480c8b7",
+      "size": 852259
+    },
+    {
+      "file": "Textures/dining_table_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_table/dining_table_arm_1k.jpg",
+      "md5": "0be0f4618ef26ce517ebf049e90bcc7c",
+      "size": 689497
+    }
+  ]
+}

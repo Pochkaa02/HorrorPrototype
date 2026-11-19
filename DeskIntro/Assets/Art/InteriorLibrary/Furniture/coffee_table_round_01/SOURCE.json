@@ -1,0 +1,44 @@
+{
+  "id": "coffee_table_round_01",
+  "category": "Furniture",
+  "name": "Coffee Table Round 01",
+  "polycount": 4044,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1301.3009428977966,
+    1301.3015985488892,
+    491.0094439983368
+  ],
+  "source": "https://polyhaven.com/a/coffee_table_round_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "coffee_table_round_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/coffee_table_round_01/coffee_table_round_01_1k.fbx",
+      "md5": "25e8d9719e8dbbfcf594868e7362f50d",
+      "size": 140588
+    },
+    {
+      "file": "Textures/coffee_table_round_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/coffee_table_round_01/coffee_table_round_01_nor_gl_1k.jpg",
+      "md5": "81a9885a83ff0b259514e8bce38b6b69",
+      "size": 260520
+    },
+    {
+      "file": "Textures/coffee_table_round_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/coffee_table_round_01/coffee_table_round_01_diff_1k.jpg",
+      "md5": "601977ab1b864988194728e1dda076a8",
+      "size": 447037
+    },
+    {
+      "file": "Textures/coffee_table_round_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/coffee_table_round_01/coffee_table_round_01_arm_1k.jpg",
+      "md5": "b44425836ab0c932fe4ff136ce6f2fe8",
+      "size": 721708
+    }
+  ]
+}

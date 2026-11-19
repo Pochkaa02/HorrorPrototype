@@ -1,0 +1,44 @@
+{
+  "id": "Chandelier_01",
+  "category": "Lighting",
+  "name": "Chandelier 01",
+  "polycount": 26860,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    746.4556992053986,
+    815.5497610569,
+    798.2709443223541
+  ],
+  "source": "https://polyhaven.com/a/Chandelier_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "Chandelier_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/Chandelier_01/Chandelier_01_1k.fbx",
+      "md5": "5c634578ab253169eb0e5ff1aaa1aaef",
+      "size": 1219132
+    },
+    {
+      "file": "Textures/Chandelier_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Chandelier_01/Chandelier_01_nor_gl_1k.jpg",
+      "md5": "47c244d75230b364e8de93ceca7a7a7e",
+      "size": 171686
+    },
+    {
+      "file": "Textures/Chandelier_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Chandelier_01/Chandelier_01_diff_1k.jpg",
+      "md5": "361990948d40e7dc4f252ffc66702c6f",
+      "size": 86766
+    },
+    {
+      "file": "Textures/Chandelier_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Chandelier_01/Chandelier_01_arm_1k.jpg",
+      "md5": "631b971946bbfbbb420104eb86dc9082",
+      "size": 151301
+    }
+  ]
+}

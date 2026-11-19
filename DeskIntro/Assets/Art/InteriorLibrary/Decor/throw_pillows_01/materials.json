@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "throw_pillows_01",
+      "albedo": "Textures/throw_pillows_01_diff_1k.jpg",
+      "normal": "Textures/throw_pillows_01_nor_gl_1k.jpg",
+      "arm": "Textures/throw_pillows_01_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "throw_pillows_01_pillow02",
+      "materials": [
+        "throw_pillows_01"
+      ]
+    },
+    {
+      "name": "throw_pillows_01_pillow01",
+      "materials": [
+        "throw_pillows_01"
+      ]
+    }
+  ]
+}

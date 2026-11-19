@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "all_purpose_cleaner",
+      "albedo": "Textures/all_purpose_cleaner_diff_1k.jpg",
+      "normal": "Textures/all_purpose_cleaner_nor_gl_1k.jpg",
+      "arm": "Textures/all_purpose_cleaner_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "all_purpose_cleaner",
+      "materials": [
+        "all_purpose_cleaner"
+      ]
+    }
+  ]
+}

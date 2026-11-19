@@ -1,0 +1,44 @@
+{
+  "id": "wicker_basket_02",
+  "category": "Clutter",
+  "name": "Wicker Basket 02",
+  "polycount": 17850,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    374.6650815010071,
+    270.6727311015129,
+    218.15226320177317
+  ],
+  "source": "https://polyhaven.com/a/wicker_basket_02",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wicker_basket_02.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wicker_basket_02/wicker_basket_02_1k.fbx",
+      "md5": "8caedf23fd43ba630a15c562274562a6",
+      "size": 493468
+    },
+    {
+      "file": "Textures/wicker_basket_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_nor_gl_1k.jpg",
+      "md5": "502447f7dc5687b386f8c417c31feb07",
+      "size": 1041220
+    },
+    {
+      "file": "Textures/wicker_basket_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_diff_1k.jpg",
+      "md5": "61471823114f02ca04197e7e2af13e8f",
+      "size": 867277
+    },
+    {
+      "file": "Textures/wicker_basket_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_arm_1k.jpg",
+      "md5": "2967de2f99b85ee52d6bab63978c003a",
+      "size": 718943
+    }
+  ]
+}

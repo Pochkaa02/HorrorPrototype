@@ -1,0 +1,105 @@
+{
+  "id": "wine_bottles_01",
+  "category": "Kitchen",
+  "name": "Wine Bottles 01",
+  "polycount": 28848,
+  "authors": {
+    "Rico Cilliers": "modeling",
+    "Jurita Burger": "graphic design"
+  },
+  "dimensions": [
+    676.3246953487396,
+    80.56290075182915,
+    331.367195234634
+  ],
+  "source": "https://polyhaven.com/a/wine_bottles_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wine_bottles_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wine_bottles_01/wine_bottles_01_1k.fbx",
+      "md5": "6e267a2af4d4498c12afb5a593a66218",
+      "size": 832940
+    },
+    {
+      "file": "Textures/wine_bottles_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_nor_gl_1k.jpg",
+      "md5": "dc89329d642d0d11c4d4dd5340608342",
+      "size": 194721
+    },
+    {
+      "file": "Textures/wine_bottles_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_diff_1k.jpg",
+      "md5": "e84ada778c6479c2abdd8087fb8eee19",
+      "size": 110230
+    },
+    {
+      "file": "Textures/wine_bottles_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_arm_1k.jpg",
+      "md5": "8e5cb44e88727fe72ca05e171d93ceb1",
+      "size": 464325
+    },
+    {
+      "file": "Textures/wine_bottles_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_diff_1k.jpg",
+      "md5": "e84ada778c6479c2abdd8087fb8eee19",
+      "size": 110230
+    },
+    {
+      "file": "Textures/wine_bottles_01_paper_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_paper_nor_gl_1k.jpg",
+      "md5": "4e2db4d9272da914123d244f3f81eb32",
+      "size": 980529
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_ftero_vinea_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_01_diff_1k.jpg",
+      "md5": "030a590777a7d7da9aa4b5b3b4b9014a",
+      "size": 323568
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_ftero_vinea_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_01_arm_1k.jpg",
+      "md5": "1ab2d2ae76354374153f197319087e4b",
+      "size": 214807
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_clearwater_crystals_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_clearwater_crystals_01_diff_1k.jpg",
+      "md5": "3120c575d3b241e49805a5e6b7f0dcf1",
+      "size": 148172
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_clearwater_crystals_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_clearwater_crystals_01_arm_1k.jpg",
+      "md5": "961b508053ef1efa61fad81c28938cbb",
+      "size": 148023
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_intertwine_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_intertwine_01_diff_1k.jpg",
+      "md5": "a94f8a59cdc95725bfa40efbe10fe22c",
+      "size": 143130
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_intertwine_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_intertwine_01_arm_1k.jpg",
+      "md5": "8fd5a9a2a55346b04fb7131708d32bd5",
+      "size": 104730
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_ftero_vinea_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_02_diff_1k.jpg",
+      "md5": "866fdd9058077ebd52f57e9725ccc05e",
+      "size": 207588
+    },
+    {
+      "file": "Textures/wine_bottles_01_label_ftero_vinea_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_02_arm_1k.jpg",
+      "md5": "45938162f0a40c5336a13020f260833a",
+      "size": 152387
+    }
+  ]
+}

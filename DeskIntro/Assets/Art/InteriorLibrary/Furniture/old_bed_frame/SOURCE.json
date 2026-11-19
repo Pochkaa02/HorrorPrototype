@@ -1,0 +1,44 @@
+{
+  "id": "old_bed_frame",
+  "category": "Furniture",
+  "name": "Old Bed Frame",
+  "polycount": 49990,
+  "authors": {
+    "Luca B": "All"
+  },
+  "dimensions": [
+    904.6578407287598,
+    2001.7260313034058,
+    1201.4837953575998
+  ],
+  "source": "https://polyhaven.com/a/old_bed_frame",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "old_bed_frame.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/old_bed_frame/old_bed_frame_1k.fbx",
+      "md5": "a4152bb156597dafa9d202d032fc40cc",
+      "size": 1133052
+    },
+    {
+      "file": "Textures/old_bed_frame_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_bed_frame/old_bed_frame_nor_gl_1k.jpg",
+      "md5": "c202f1b179d7a418ccca622582734f67",
+      "size": 642790
+    },
+    {
+      "file": "Textures/old_bed_frame_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_bed_frame/old_bed_frame_diff_1k.jpg",
+      "md5": "f8ce1aa5413c1473f3bfa5ba95ea72ee",
+      "size": 699001
+    },
+    {
+      "file": "Textures/old_bed_frame_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_bed_frame/old_bed_frame_arm_1k.jpg",
+      "md5": "7da561d54a3373144e1744e83c901181",
+      "size": 831931
+    }
+  ]
+}

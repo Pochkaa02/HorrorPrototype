@@ -1,0 +1,44 @@
+{
+  "id": "modern_coffee_table_01",
+  "category": "Furniture",
+  "name": "Modern Coffee Table 01",
+  "polycount": 4504,
+  "authors": {
+    "Amin": "All"
+  },
+  "dimensions": [
+    1201.8300294876099,
+    600.0000834465027,
+    389.99998569488525
+  ],
+  "source": "https://polyhaven.com/a/modern_coffee_table_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "modern_coffee_table_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/modern_coffee_table_01/modern_coffee_table_01_1k.fbx",
+      "md5": "c95c72d2090041842e39485c3cdd91b5",
+      "size": 158780
+    },
+    {
+      "file": "Textures/modern_coffee_table_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_nor_gl_1k.jpg",
+      "md5": "d263e6131abc518760d6771390bc5066",
+      "size": 359134
+    },
+    {
+      "file": "Textures/modern_coffee_table_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_diff_1k.jpg",
+      "md5": "356014e027b59c21b3c99ac112e645f9",
+      "size": 410569
+    },
+    {
+      "file": "Textures/modern_coffee_table_01_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_rough_1k.jpg",
+      "md5": "6ccbc448fa0e2bed32eac52511e84e2c",
+      "size": 403959
+    }
+  ]
+}

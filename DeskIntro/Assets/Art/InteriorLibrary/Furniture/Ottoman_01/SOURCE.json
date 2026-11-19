@@ -1,0 +1,44 @@
+{
+  "id": "Ottoman_01",
+  "category": "Furniture",
+  "name": "Ottoman 01",
+  "polycount": 4240,
+  "authors": {
+    "Caspian Fortune": "All"
+  },
+  "dimensions": [
+    884.5577836036682,
+    621.1484670639038,
+    624.3239195573551
+  ],
+  "source": "https://polyhaven.com/a/Ottoman_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "Ottoman_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/Ottoman_01/Ottoman_01_1k.fbx",
+      "md5": "a31f526c9dfa4b0d1b6ad6276abbcb97",
+      "size": 151740
+    },
+    {
+      "file": "Textures/Ottoman_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Ottoman_01/Ottoman_01_nor_gl_1k.jpg",
+      "md5": "1e9fd1ac43f716b9e6e97a656517a275",
+      "size": 236930
+    },
+    {
+      "file": "Textures/Ottoman_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Ottoman_01/Ottoman_01_diff_1k.jpg",
+      "md5": "20121319f4f9346481bce2abfcb1d2b0",
+      "size": 141622
+    },
+    {
+      "file": "Textures/Ottoman_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Ottoman_01/Ottoman_01_arm_1k.jpg",
+      "md5": "79da86b6af7c611f753821fc35bafa54",
+      "size": 155704
+    }
+  ]
+}

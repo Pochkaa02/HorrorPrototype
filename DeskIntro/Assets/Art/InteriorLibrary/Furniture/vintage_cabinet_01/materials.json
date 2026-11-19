@@ -1,0 +1,112 @@
+{
+  "materials": [
+    {
+      "name": "vintage_cabinet_01_a",
+      "albedo": "Textures/vintage_cabinet_01_a_diff_1k.jpg",
+      "normal": "Textures/vintage_cabinet_01_a_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_cabinet_01_a_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "vintage_cabinet_01_b",
+      "albedo": "Textures/vintage_cabinet_01_b_diff_1k.jpg",
+      "normal": "Textures/vintage_cabinet_01_b_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_cabinet_01_b_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "vintage_cabinet_01_glass",
+      "albedo": "",
+      "normal": "Textures/vintage_cabinet_01_a_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_cabinet_01_a_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        0.029999999329447746,
+        0.029999999329447746,
+        0.029999999329447746,
+        0.30000001192092896
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_cabinet_01_body",
+      "materials": [
+        "vintage_cabinet_01_a",
+        "vintage_cabinet_01_b"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_02",
+      "materials": [
+        "vintage_cabinet_01_a"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_01",
+      "materials": [
+        "vintage_cabinet_01_a",
+        "vintage_cabinet_01_glass"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_03",
+      "materials": [
+        "vintage_cabinet_01_a",
+        "vintage_cabinet_01_glass"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_04",
+      "materials": [
+        "vintage_cabinet_01_a",
+        "vintage_cabinet_01_glass"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_05",
+      "materials": [
+        "vintage_cabinet_01_a"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_06",
+      "materials": [
+        "vintage_cabinet_01_a"
+      ]
+    },
+    {
+      "name": "vintage_cabinet_01_door_07",
+      "materials": [
+        "vintage_cabinet_01_a"
+      ]
+    }
+  ]
+}

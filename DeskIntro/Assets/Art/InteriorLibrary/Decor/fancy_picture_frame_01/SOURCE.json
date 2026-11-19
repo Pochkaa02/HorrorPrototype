@@ -1,0 +1,63 @@
+{
+  "id": "fancy_picture_frame_01",
+  "category": "Decor",
+  "name": "Fancy Picture Frame 01",
+  "polycount": 938,
+  "authors": {
+    "Rob Tuytel": "Scan & Painting",
+    "Rico Cilliers": "modeling"
+  },
+  "dimensions": [
+    603.030264377594,
+    19.993074471130967,
+    464.12645280361176
+  ],
+  "source": "https://polyhaven.com/a/fancy_picture_frame_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "fancy_picture_frame_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/fancy_picture_frame_01/fancy_picture_frame_01_1k.fbx",
+      "md5": "dd0d2d58fe6e1c4f146cc8430b217416",
+      "size": 63100
+    },
+    {
+      "file": "Textures/fancy_picture_frame_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_nor_gl_1k.jpg",
+      "md5": "23f759eb934c191140da30761f832442",
+      "size": 216212
+    },
+    {
+      "file": "Textures/fancy_picture_frame_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_diff_1k.jpg",
+      "md5": "8506baa4f1cf9ea2a07e060fb3303ff5",
+      "size": 150435
+    },
+    {
+      "file": "Textures/fancy_picture_frame_01_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_rough_1k.jpg",
+      "md5": "66d1fe3bb6963788e049a814b3eb93c0",
+      "size": 119837
+    },
+    {
+      "file": "Textures/fancy_picture_frame_01_canvas_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_canvas_nor_gl_1k.jpg",
+      "md5": "ec41bf924450fca040afb0d299ea1294",
+      "size": 52182
+    },
+    {
+      "file": "Textures/fancy_picture_frame_01_canvas_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_canvas_diff_1k.jpg",
+      "md5": "11a8824c54066ce7f46be6cc2223ff75",
+      "size": 100534
+    },
+    {
+      "file": "Textures/fancy_picture_frame_01_canvas_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_canvas_rough_1k.jpg",
+      "md5": "106564b4147a2aa199214641e21b2da6",
+      "size": 71299
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ClassicNightstand_01",
+  "category": "Furniture",
+  "name": "Classic Nightstand 01",
+  "polycount": 2002,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    567.7522718906403,
+    424.192875623703,
+    699.9649838462041
+  ],
+  "source": "https://polyhaven.com/a/ClassicNightstand_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "ClassicNightstand_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/ClassicNightstand_01/ClassicNightstand_01_1k.fbx",
+      "md5": "0061aa8ea47ac236365a6ded6a6fbde3",
+      "size": 99516
+    },
+    {
+      "file": "Textures/ClassicNightstand_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ClassicNightstand_01/ClassicNightstand_01_nor_gl_1k.jpg",
+      "md5": "2238bf1c92152c6650cc3e45263e8b3d",
+      "size": 154306
+    },
+    {
+      "file": "Textures/ClassicNightstand_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ClassicNightstand_01/ClassicNightstand_01_diff_1k.jpg",
+      "md5": "5c4482658007e18e9c73666e44b955b7",
+      "size": 107526
+    },
+    {
+      "file": "Textures/ClassicNightstand_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ClassicNightstand_01/ClassicNightstand_01_arm_1k.jpg",
+      "md5": "c935951f5c188a202957753dd42b2e70",
+      "size": 111670
+    }
+  ]
+}

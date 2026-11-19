@@ -1,0 +1,44 @@
+{
+  "id": "GothicBed_01",
+  "category": "Furniture",
+  "name": "Gothic Bed 01",
+  "polycount": 18741,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    1493.751883506775,
+    2039.9999022483826,
+    1533.8402975614968
+  ],
+  "source": "https://polyhaven.com/a/GothicBed_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "GothicBed_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/GothicBed_01/GothicBed_01_1k.fbx",
+      "md5": "25666b257690432d950304090e14ce09",
+      "size": 920572
+    },
+    {
+      "file": "Textures/GothicBed_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicBed_01/GothicBed_01_nor_gl_1k.jpg",
+      "md5": "053bdd651a8cfe4e271c59976bd7c646",
+      "size": 196568
+    },
+    {
+      "file": "Textures/GothicBed_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicBed_01/GothicBed_01_diff_1k.jpg",
+      "md5": "d716199b889debf74c6fb2a8435f3625",
+      "size": 116672
+    },
+    {
+      "file": "Textures/GothicBed_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicBed_01/GothicBed_01_arm_1k.jpg",
+      "md5": "a4e48dc5745de68a3ae2d68ba7a48f97",
+      "size": 180642
+    }
+  ]
+}

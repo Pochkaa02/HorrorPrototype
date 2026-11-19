@@ -1,0 +1,50 @@
+{
+  "id": "portable_cassette_player",
+  "category": "Electronics",
+  "name": "Portable Cassette Player",
+  "polycount": 13307,
+  "authors": {
+    "Mateusz Sadek": "All"
+  },
+  "dimensions": [
+    172.25529998540878,
+    39.671553298830986,
+    130.30561804771423
+  ],
+  "source": "https://polyhaven.com/a/portable_cassette_player",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "portable_cassette_player.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/portable_cassette_player/portable_cassette_player_1k.fbx",
+      "md5": "4db5c870179baf2a19c9257122084feb",
+      "size": 499292
+    },
+    {
+      "file": "Textures/portable_cassette_player_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_nor_gl_1k.jpg",
+      "md5": "48df539728df6b09fd4ef5117cce2e27",
+      "size": 497524
+    },
+    {
+      "file": "Textures/portable_cassette_player_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_diff_1k.jpg",
+      "md5": "323349def54ee5749dc320a74fe65021",
+      "size": 612766
+    },
+    {
+      "file": "Textures/portable_cassette_player_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_arm_1k.jpg",
+      "md5": "35f36cda3bb1c57c4b92606982edb06e",
+      "size": 924333
+    },
+    {
+      "file": "Textures/portable_cassette_player_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_diff_1k.jpg",
+      "md5": "323349def54ee5749dc320a74fe65021",
+      "size": 612766
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "wooden_candlestick",
+  "category": "Lighting",
+  "name": "Wooden Candlestick",
+  "polycount": 3328,
+  "authors": {
+    "Josh Dean": "All"
+  },
+  "dimensions": [
+    98.3029305934906,
+    99.87897053360939,
+    219.74407136440277
+  ],
+  "source": "https://polyhaven.com/a/wooden_candlestick",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_candlestick.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_candlestick/wooden_candlestick_1k.fbx",
+      "md5": "e77c18ecd65e1ca9cda02c2a7b87fb17",
+      "size": 5900572
+    },
+    {
+      "file": "Textures/wooden_candlestick_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_candlestick/wooden_candlestick_nor_gl_1k.jpg",
+      "md5": "a38b0c3b142db55c9bc827f22d890b6a",
+      "size": 530930
+    },
+    {
+      "file": "Textures/wooden_candlestick_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_candlestick/wooden_candlestick_diff_1k.jpg",
+      "md5": "8255433d6733f67ccb22261a762387b7",
+      "size": 768160
+    },
+    {
+      "file": "Textures/wooden_candlestick_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_candlestick/wooden_candlestick_arm_1k.jpg",
+      "md5": "5415bd35901d9f9fd088501c6dfcdfc6",
+      "size": 949583
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bleach_bottle",
+  "category": "Clutter",
+  "name": "Bleach Bottle",
+  "polycount": 4052,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    88.39113637804985,
+    61.21089309453964,
+    293.7394976615906
+  ],
+  "source": "https://polyhaven.com/a/bleach_bottle",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "bleach_bottle.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/bleach_bottle/bleach_bottle_1k.fbx",
+      "md5": "360229ddf5be7e89de7a7f2279433604",
+      "size": 141132
+    },
+    {
+      "file": "Textures/bleach_bottle_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/bleach_bottle/bleach_bottle_01_nor_gl_1k.jpg",
+      "md5": "4682b3d1ba972b32992f23aea2db9b4b",
+      "size": 286558
+    },
+    {
+      "file": "Textures/bleach_bottle_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/bleach_bottle/bleach_bottle_01_diff_1k.jpg",
+      "md5": "60e7803b48d42b7d15b1ff6542f9bdd0",
+      "size": 380740
+    },
+    {
+      "file": "Textures/bleach_bottle_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/bleach_bottle/bleach_bottle_01_arm_1k.jpg",
+      "md5": "7cff1041765fc4594bfbb511b248c111",
+      "size": 492206
+    }
+  ]
+}

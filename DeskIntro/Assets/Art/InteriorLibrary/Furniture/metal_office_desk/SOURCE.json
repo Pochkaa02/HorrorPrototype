@@ -1,0 +1,44 @@
+{
+  "id": "metal_office_desk",
+  "category": "Furniture",
+  "name": "Metal Office Desk",
+  "polycount": 6898,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    2000.0003576278687,
+    947.2135305404663,
+    787.5000089406967
+  ],
+  "source": "https://polyhaven.com/a/metal_office_desk",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "metal_office_desk.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/metal_office_desk/metal_office_desk_1k.fbx",
+      "md5": "0ed604020aaacc89c65eddb27d3354bc",
+      "size": 239676
+    },
+    {
+      "file": "Textures/metal_office_desk_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_nor_gl_1k.jpg",
+      "md5": "bcf6793df61d9b5f097f2b9518866c45",
+      "size": 170875
+    },
+    {
+      "file": "Textures/metal_office_desk_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_diff_1k.jpg",
+      "md5": "6a27263c95811fa902ddea6476d610e9",
+      "size": 470831
+    },
+    {
+      "file": "Textures/metal_office_desk_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_arm_1k.jpg",
+      "md5": "fb76b1e17f07592608d3f144fce4bfce",
+      "size": 721614
+    }
+  ]
+}

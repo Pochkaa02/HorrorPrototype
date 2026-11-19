@@ -1,0 +1,44 @@
+{
+  "id": "jug_01",
+  "category": "Kitchen",
+  "name": "Jug 01",
+  "polycount": 5770,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    275.3216624259949,
+    167.5262302160263,
+    211.31345149478875
+  ],
+  "source": "https://polyhaven.com/a/jug_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "jug_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/jug_01/jug_01_1k.fbx",
+      "md5": "1819e5e8acf7b81a59a9c514ab6ac9c4",
+      "size": 206748
+    },
+    {
+      "file": "Textures/jug_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jug_01/jug_01_nor_gl_1k.jpg",
+      "md5": "51321fce3679b61a41c9267f18d5ef12",
+      "size": 86094
+    },
+    {
+      "file": "Textures/jug_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jug_01/jug_01_diff_1k.jpg",
+      "md5": "ffe6e4999d473e6969c1432fa1ea5e21",
+      "size": 423757
+    },
+    {
+      "file": "Textures/jug_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jug_01/jug_01_arm_1k.jpg",
+      "md5": "ca8d04eb674fb6c77582383cde180319",
+      "size": 578188
+    }
+  ]
+}

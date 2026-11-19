@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "Chandelier_02",
+      "albedo": "Textures/Chandelier_02_diff_1k.jpg",
+      "normal": "Textures/Chandelier_02_nor_gl_1k.jpg",
+      "arm": "Textures/Chandelier_02_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "Chandelier_02_bulb",
+      "albedo": "",
+      "normal": "",
+      "arm": "",
+      "ao": "",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.27272725105285645,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "Chandelier_02",
+      "materials": [
+        "Chandelier_02",
+        "Chandelier_02_bulb"
+      ]
+    }
+  ]
+}

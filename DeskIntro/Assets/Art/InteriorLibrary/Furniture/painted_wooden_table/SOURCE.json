@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_table",
+  "category": "Furniture",
+  "name": "Painted Wooden Table",
+  "polycount": 600,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    2405.603766441345,
+    1136.9839906692505,
+    958.6371183395386
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_table",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_table.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_table/painted_wooden_table_1k.fbx",
+      "md5": "734f6dbd6fc006c698cf2b09fbd18d4f",
+      "size": 39132
+    },
+    {
+      "file": "Textures/painted_wooden_table_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_table/painted_wooden_table_nor_gl_1k.jpg",
+      "md5": "d1474ded60a288e50e884eaa2356046f",
+      "size": 603760
+    },
+    {
+      "file": "Textures/painted_wooden_table_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_table/painted_wooden_table_diff_1k.jpg",
+      "md5": "3a253099ecc035aa80f3ae633e55e561",
+      "size": 497417
+    },
+    {
+      "file": "Textures/painted_wooden_table_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_table/painted_wooden_table_arm_1k.jpg",
+      "md5": "37ccff67b9d7a02199124d784995e89b",
+      "size": 649934
+    }
+  ]
+}

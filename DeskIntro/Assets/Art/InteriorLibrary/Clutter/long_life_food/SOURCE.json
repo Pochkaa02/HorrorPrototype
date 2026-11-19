@@ -1,0 +1,44 @@
+{
+  "id": "long_life_food",
+  "category": "Clutter",
+  "name": "Long Life Food",
+  "polycount": 4712,
+  "authors": {
+    "Mia Pecina Zorko": "All"
+  },
+  "dimensions": [
+    523.7634181976318,
+    113.55656012892723,
+    237.57458478212357
+  ],
+  "source": "https://polyhaven.com/a/long_life_food",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "long_life_food.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/long_life_food/long_life_food_1k.fbx",
+      "md5": "7b3aacc46f0e4f2162aa389b596cb203",
+      "size": 165916
+    },
+    {
+      "file": "Textures/long_life_food_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/long_life_food/long_life_food_nor_gl_1k.jpg",
+      "md5": "230043dc547be2c3be0d7895f317d36e",
+      "size": 296773
+    },
+    {
+      "file": "Textures/long_life_food_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/long_life_food/long_life_food_diff_1k.jpg",
+      "md5": "572a480d7cf1b01e99c7b98dd21969dd",
+      "size": 715844
+    },
+    {
+      "file": "Textures/long_life_food_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/long_life_food/long_life_food_arm_1k.jpg",
+      "md5": "417d9dc995b0aa98d18d8ff742a3ee6f",
+      "size": 853256
+    }
+  ]
+}

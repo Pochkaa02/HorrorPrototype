@@ -1,0 +1,90 @@
+{
+  "materials": [
+    {
+      "name": "vintage_suitcase_01",
+      "albedo": "Textures/vintage_suitcase_01_diff_1k.jpg",
+      "normal": "Textures/vintage_suitcase_01_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_suitcase_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "vintage_suitcase_02",
+      "albedo": "Textures/vintage_suitcase_02_diff_1k.jpg",
+      "normal": "Textures/vintage_suitcase_02_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_suitcase_02_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_suitcase_01_bottom",
+      "materials": [
+        "vintage_suitcase_01"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_01_clasp",
+      "materials": [
+        "vintage_suitcase_01"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_01_handle",
+      "materials": [
+        "vintage_suitcase_01"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_01_top",
+      "materials": [
+        "vintage_suitcase_01"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_02_bottom",
+      "materials": [
+        "vintage_suitcase_02"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_02_clasp",
+      "materials": [
+        "vintage_suitcase_02"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_02_handle",
+      "materials": [
+        "vintage_suitcase_02"
+      ]
+    },
+    {
+      "name": "vintage_suitcase_02_top",
+      "materials": [
+        "vintage_suitcase_02"
+      ]
+    }
+  ]
+}

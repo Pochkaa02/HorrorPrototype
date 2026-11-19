@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "name": "vintage_stapler",
+      "albedo": "Textures/vintage_stapler_diff_1k.jpg",
+      "normal": "Textures/vintage_stapler_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_stapler_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_stapler_top",
+      "materials": [
+        "vintage_stapler"
+      ]
+    },
+    {
+      "name": "vintage_stapler_staple_single",
+      "materials": [
+        "vintage_stapler"
+      ]
+    },
+    {
+      "name": "vintage_stapler_staples",
+      "materials": [
+        "vintage_stapler"
+      ]
+    },
+    {
+      "name": "vintage_stapler_base",
+      "materials": [
+        "vintage_stapler"
+      ]
+    }
+  ]
+}

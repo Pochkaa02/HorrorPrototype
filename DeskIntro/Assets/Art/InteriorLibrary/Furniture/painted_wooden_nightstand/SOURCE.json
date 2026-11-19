@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_nightstand",
+  "category": "Furniture",
+  "name": "Painted Wooden Nightstand",
+  "polycount": 470,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    504.5645833015442,
+    508.71600210666656,
+    615.5209708555738
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_nightstand",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_nightstand.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_nightstand/painted_wooden_nightstand_1k.fbx",
+      "md5": "54c92ef45b7a170a7d34e536fcdf8767",
+      "size": 37996
+    },
+    {
+      "file": "Textures/painted_wooden_nightstand_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_nightstand/painted_wooden_nightstand_nor_gl_1k.jpg",
+      "md5": "4598a8c32374362f3a3e18fac2b0decc",
+      "size": 751707
+    },
+    {
+      "file": "Textures/painted_wooden_nightstand_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_nightstand/painted_wooden_nightstand_diff_1k.jpg",
+      "md5": "7ca7bf109ce5eea128b8c2b478795858",
+      "size": 603334
+    },
+    {
+      "file": "Textures/painted_wooden_nightstand_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_nightstand/painted_wooden_nightstand_arm_1k.jpg",
+      "md5": "d4ef49fba68617442d8366c635167aaf",
+      "size": 773123
+    }
+  ]
+}

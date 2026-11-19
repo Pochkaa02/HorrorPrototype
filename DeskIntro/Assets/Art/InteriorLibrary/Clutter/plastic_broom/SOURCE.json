@@ -1,0 +1,50 @@
+{
+  "id": "plastic_broom",
+  "category": "Clutter",
+  "name": "Plastic Broom",
+  "polycount": 18736,
+  "authors": {
+    "L": "All"
+  },
+  "dimensions": [
+    416.39260947704315,
+    566.5929764509201,
+    1197.52332335338
+  ],
+  "source": "https://polyhaven.com/a/plastic_broom",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "plastic_broom.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/plastic_broom/plastic_broom_1k.fbx",
+      "md5": "acea8470af5b85ac3932599370f946b0",
+      "size": 613724
+    },
+    {
+      "file": "Textures/plastic_broom_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_broom/plastic_broom_nor_gl_1k.jpg",
+      "md5": "251ca5cf5d3ce2548a5fb7fab598b841",
+      "size": 92643
+    },
+    {
+      "file": "Textures/plastic_broom_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_broom/plastic_broom_diff_1k.jpg",
+      "md5": "c8c519d746ece73d53253325e5a4a0eb",
+      "size": 265496
+    },
+    {
+      "file": "Textures/plastic_broom_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_broom/plastic_broom_arm_1k.jpg",
+      "md5": "075614dcdda0b9756d32d4fe3377500f",
+      "size": 507260
+    },
+    {
+      "file": "Textures/plastic_broom_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_broom/plastic_broom_diff_1k.jpg",
+      "md5": "c8c519d746ece73d53253325e5a4a0eb",
+      "size": 265496
+    }
+  ]
+}

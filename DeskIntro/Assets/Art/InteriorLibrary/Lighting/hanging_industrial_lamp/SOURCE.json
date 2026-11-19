@@ -1,0 +1,56 @@
+{
+  "id": "hanging_industrial_lamp",
+  "category": "Lighting",
+  "name": "Hanging Industrial Lamp",
+  "polycount": 9530,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    549.6065020561218,
+    549.606442451477,
+    1355.3501134738326
+  ],
+  "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "hanging_industrial_lamp.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/hanging_industrial_lamp/hanging_industrial_lamp_1k.fbx",
+      "md5": "53b2fc5decaecbe9aec2f05d393f05a1",
+      "size": 329244
+    },
+    {
+      "file": "Textures/hanging_industrial_lamp_emissive_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_emissive_1k.jpg",
+      "md5": "a9e170515931ba022ec6436e188d360b",
+      "size": 40173
+    },
+    {
+      "file": "Textures/hanging_industrial_lamp_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_nor_gl_1k.jpg",
+      "md5": "6820f01127e747636024838f0bde0494",
+      "size": 753861
+    },
+    {
+      "file": "Textures/hanging_industrial_lamp_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_diff_1k.jpg",
+      "md5": "9931801f2ff2533c891105c7a41af39d",
+      "size": 708934
+    },
+    {
+      "file": "Textures/hanging_industrial_lamp_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_arm_1k.jpg",
+      "md5": "077f309d4ed9d38b19be1aa75462771e",
+      "size": 835394
+    },
+    {
+      "file": "Textures/hanging_industrial_lamp_glass_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_glass_nor_gl_1k.jpg",
+      "md5": "2e64e3e249137658baaa7cde64ad4def",
+      "size": 555604
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "GreenChair_01",
+  "category": "Furniture",
+  "name": "Green Chair 01",
+  "polycount": 4213,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    673.0944514274597,
+    664.3875539302826,
+    1058.5118799936026
+  ],
+  "source": "https://polyhaven.com/a/GreenChair_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "GreenChair_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/GreenChair_01/GreenChair_01_1k.fbx",
+      "md5": "cc4f1d611123a86f5dfd380907b73799",
+      "size": 226428
+    },
+    {
+      "file": "Textures/GreenChair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GreenChair_01/GreenChair_01_nor_gl_1k.jpg",
+      "md5": "19a8e67d3bf9153e9f68a28f1507aaee",
+      "size": 213507
+    },
+    {
+      "file": "Textures/GreenChair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GreenChair_01/GreenChair_01_diff_1k.jpg",
+      "md5": "7304f991bdcd2c534243bc7e86c62c43",
+      "size": 131727
+    },
+    {
+      "file": "Textures/GreenChair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GreenChair_01/GreenChair_01_arm_1k.jpg",
+      "md5": "b986c428c4db443ed08f7925a08531f1",
+      "size": 140947
+    }
+  ]
+}

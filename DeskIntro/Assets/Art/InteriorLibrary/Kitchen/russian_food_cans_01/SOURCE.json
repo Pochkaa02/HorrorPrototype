@@ -1,0 +1,44 @@
+{
+  "id": "russian_food_cans_01",
+  "category": "Kitchen",
+  "name": "Russian Food Cans 01",
+  "polycount": 1348,
+  "authors": {
+    "Kosan Aziz": "All"
+  },
+  "dimensions": [
+    142.3535794019699,
+    46.203918755054474,
+    84.89999175071716
+  ],
+  "source": "https://polyhaven.com/a/russian_food_cans_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "russian_food_cans_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/russian_food_cans_01/russian_food_cans_01_1k.fbx",
+      "md5": "35602fbedf78727c10892c3c615a951e",
+      "size": 61788
+    },
+    {
+      "file": "Textures/russian_food_cans_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/russian_food_cans_01/russian_food_cans_01_nor_gl_1k.jpg",
+      "md5": "db6a5bae2597e8970e2ddf7171d4613c",
+      "size": 362877
+    },
+    {
+      "file": "Textures/russian_food_cans_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/russian_food_cans_01/russian_food_cans_01_diff_1k.jpg",
+      "md5": "bc1110c0388b5451ce825d53134a33ef",
+      "size": 559914
+    },
+    {
+      "file": "Textures/russian_food_cans_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/russian_food_cans_01/russian_food_cans_01_arm_1k.jpg",
+      "md5": "3e11cb0857bf09ea7cee78f338b7e4c4",
+      "size": 541378
+    }
+  ]
+}

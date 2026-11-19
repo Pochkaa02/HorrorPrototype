@@ -1,0 +1,44 @@
+{
+  "id": "throw_pillows_01",
+  "category": "Decor",
+  "name": "Throw Pillows 01",
+  "polycount": 6362,
+  "authors": {
+    "Serhii Khromov": "All"
+  },
+  "dimensions": [
+    1021.5678811073303,
+    627.4925470352173,
+    450.1592831220478
+  ],
+  "source": "https://polyhaven.com/a/throw_pillows_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "throw_pillows_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/throw_pillows_01/throw_pillows_01_1k.fbx",
+      "md5": "da6f609c7406fd3e5871a9415ef6087e",
+      "size": 322092
+    },
+    {
+      "file": "Textures/throw_pillows_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_nor_gl_1k.jpg",
+      "md5": "0a57d294ef66db004709f76a961a5f7b",
+      "size": 404720
+    },
+    {
+      "file": "Textures/throw_pillows_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_diff_1k.jpg",
+      "md5": "8e140f48bf4a9c48ccca4ecc941bba19",
+      "size": 299887
+    },
+    {
+      "file": "Textures/throw_pillows_01_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_rough_1k.jpg",
+      "md5": "47b3576090f2b98a9d18bd9bbd5265ab",
+      "size": 339241
+    }
+  ]
+}

@@ -1,0 +1,1761 @@
+[
+  {
+    "id": "ArmChair_01",
+    "category": "Furniture",
+    "name": "Arm Chair 01",
+    "polycount": 5626,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      848.4309017658234,
+      765.7602727413177,
+      1065.087635157397
+    ]
+  },
+  {
+    "id": "ClassicNightstand_01",
+    "category": "Furniture",
+    "name": "Classic Nightstand 01",
+    "polycount": 2002,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      567.7522718906403,
+      424.192875623703,
+      699.9649838462041
+    ]
+  },
+  {
+    "id": "CoffeeTable_01",
+    "category": "Furniture",
+    "name": "Coffee Table 01",
+    "polycount": 10404,
+    "authors": {
+      "Fernando Quinn": "All"
+    },
+    "dimensions": [
+      1540.0111079216003,
+      972.847044467926,
+      523.237330140546
+    ]
+  },
+  {
+    "id": "GothicBed_01",
+    "category": "Furniture",
+    "name": "Gothic Bed 01",
+    "polycount": 18741,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      1493.751883506775,
+      2039.9999022483826,
+      1533.8402975614968
+    ]
+  },
+  {
+    "id": "GothicCabinet_01",
+    "category": "Furniture",
+    "name": "Gothic Cabinet 01",
+    "polycount": 12170,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      1719.1437482833862,
+      1128.6656260490417,
+      2360.900953424988
+    ]
+  },
+  {
+    "id": "GothicCommode_01",
+    "category": "Furniture",
+    "name": "Gothic Commode 01",
+    "polycount": 3897,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      1201.4026641845703,
+      580.6596577167511,
+      1212.042630148815
+    ]
+  },
+  {
+    "id": "GreenChair_01",
+    "category": "Furniture",
+    "name": "Green Chair 01",
+    "polycount": 4213,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      673.0944514274597,
+      664.3875539302826,
+      1058.5118799936026
+    ]
+  },
+  {
+    "id": "Ottoman_01",
+    "category": "Furniture",
+    "name": "Ottoman 01",
+    "polycount": 4240,
+    "authors": {
+      "Caspian Fortune": "All"
+    },
+    "dimensions": [
+      884.5577836036682,
+      621.1484670639038,
+      624.3239195573551
+    ]
+  },
+  {
+    "id": "Rockingchair_01",
+    "category": "Furniture",
+    "name": "Rockingchair 01",
+    "polycount": 11866,
+    "authors": {
+      "Jorge Camacho": "All"
+    },
+    "dimensions": [
+      708.1280946731567,
+      833.482027053833,
+      994.9284568428993
+    ]
+  },
+  {
+    "id": "SchoolChair_01",
+    "category": "Furniture",
+    "name": "School Chair 01",
+    "polycount": 5072,
+    "authors": {
+      "Ethan Place": "All"
+    },
+    "dimensions": [
+      565.8532977104187,
+      675.2548813819885,
+      1006.035539903678
+    ]
+  },
+  {
+    "id": "SchoolDesk_01",
+    "category": "Furniture",
+    "name": "School Desk 01",
+    "polycount": 4162,
+    "authors": {
+      "Ethan Place": "All"
+    },
+    "dimensions": [
+      711.7760181427002,
+      545.9675788879395,
+      882.6298794883769
+    ]
+  },
+  {
+    "id": "Shelf_01",
+    "category": "Furniture",
+    "name": "Shelf 01",
+    "polycount": 182,
+    "authors": {
+      "Gabriel Radić": "All"
+    },
+    "dimensions": [
+      1003.443717956543,
+      256.9795063869833,
+      2080.310344696045
+    ]
+  },
+  {
+    "id": "Sofa_01",
+    "category": "Furniture",
+    "name": "Sofa 01",
+    "polycount": 4101,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      1571.4675784111023,
+      658.0145359039307,
+      796.515051391907
+    ]
+  },
+  {
+    "id": "WoodenChair_01",
+    "category": "Furniture",
+    "name": "Wooden Chair 01",
+    "polycount": 19992,
+    "authors": {
+      "Jake Mobley": "All"
+    },
+    "dimensions": [
+      688.1728172302246,
+      658.4618389606476,
+      2273.514856118709
+    ]
+  },
+  {
+    "id": "WoodenTable_01",
+    "category": "Furniture",
+    "name": "Wooden Table 01",
+    "polycount": 952,
+    "authors": {
+      "Ethan Place": "All"
+    },
+    "dimensions": [
+      1799.6479272842407,
+      657.1746468544006,
+      548.8492709302584
+    ]
+  },
+  {
+    "id": "WoodenTable_02",
+    "category": "Furniture",
+    "name": "Wooden Table 02",
+    "polycount": 1514,
+    "authors": {
+      "Fran Calvente": "All"
+    },
+    "dimensions": [
+      300.67646503448486,
+      300.67646503448486,
+      417.6570537537643
+    ]
+  },
+  {
+    "id": "WoodenTable_03",
+    "category": "Furniture",
+    "name": "Wooden Table 03",
+    "polycount": 2298,
+    "authors": {
+      "Gabriel Radić": "All"
+    },
+    "dimensions": [
+      1326.8529176712036,
+      561.7093443870544,
+      830.0816416740417
+    ]
+  },
+  {
+    "id": "chinese_armchair",
+    "category": "Furniture",
+    "name": "Chinese Armchair",
+    "polycount": 2675,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      848.2747673988342,
+      788.6627614498138,
+      1587.4828653213626
+    ]
+  },
+  {
+    "id": "coffee_table_round_01",
+    "category": "Furniture",
+    "name": "Coffee Table Round 01",
+    "polycount": 4044,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1301.3009428977966,
+      1301.3015985488892,
+      491.0094439983368
+    ]
+  },
+  {
+    "id": "dining_chair_02",
+    "category": "Furniture",
+    "name": "Dining Chair 02",
+    "polycount": 22013,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      433.5707724094391,
+      576.4201134443283,
+      973.3776897192001
+    ]
+  },
+  {
+    "id": "dining_table",
+    "category": "Furniture",
+    "name": "Dining Table",
+    "polycount": 1048,
+    "authors": {
+      "Aron Łyczek": "All"
+    },
+    "dimensions": [
+      2255.895972251892,
+      1390.2360200881958,
+      876.989221200347
+    ]
+  },
+  {
+    "id": "drawer_cabinet",
+    "category": "Furniture",
+    "name": "Drawer Cabinet",
+    "polycount": 26406,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1141.0778760910034,
+      488.08445036411285,
+      1881.253957748413
+    ]
+  },
+  {
+    "id": "folding_wooden_stool",
+    "category": "Furniture",
+    "name": "Folding Wooden Stool",
+    "polycount": 6324,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      527.8338193893433,
+      547.0837950706482,
+      441.96850061416626
+    ]
+  },
+  {
+    "id": "gothic_coffee_table",
+    "category": "Furniture",
+    "name": "Gothic Coffee Table",
+    "polycount": 23836,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1443.0902004241943,
+      1443.0902004241943,
+      558.7729810795281
+    ]
+  },
+  {
+    "id": "metal_office_desk",
+    "category": "Furniture",
+    "name": "Metal Office Desk",
+    "polycount": 6898,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      2000.0003576278687,
+      947.2135305404663,
+      787.5000089406967
+    ]
+  },
+  {
+    "id": "mid_century_lounge_chair",
+    "category": "Furniture",
+    "name": "Mid Century Lounge Chair",
+    "polycount": 6148,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      1008.6143612861633,
+      1190.310776233673,
+      1169.0847246776136
+    ]
+  },
+  {
+    "id": "modern_arm_chair_01",
+    "category": "Furniture",
+    "name": "Modern Arm Chair 01",
+    "polycount": 8916,
+    "authors": {
+      "Vibrant Nordic": "All"
+    },
+    "dimensions": [
+      820.3444182872772,
+      986.5616858005524,
+      1022.8520567470696
+    ]
+  },
+  {
+    "id": "modern_coffee_table_01",
+    "category": "Furniture",
+    "name": "Modern Coffee Table 01",
+    "polycount": 4504,
+    "authors": {
+      "Amin": "All"
+    },
+    "dimensions": [
+      1201.8300294876099,
+      600.0000834465027,
+      389.99998569488525
+    ]
+  },
+  {
+    "id": "modern_coffee_table_02",
+    "category": "Furniture",
+    "name": "Modern Coffee Table 02",
+    "polycount": 13645,
+    "authors": {
+      "Amin": "All"
+    },
+    "dimensions": [
+      1199.1113424301147,
+      1199.6567845344543,
+      369.2496716976166
+    ]
+  },
+  {
+    "id": "modern_wooden_cabinet",
+    "category": "Furniture",
+    "name": "Modern Wooden Cabinet",
+    "polycount": 24976,
+    "authors": {
+      "Patrik Pangerl": "All"
+    },
+    "dimensions": [
+      2440.0004148483276,
+      520.0000107288361,
+      680.1425069570541
+    ]
+  },
+  {
+    "id": "old_bed_frame",
+    "category": "Furniture",
+    "name": "Old Bed Frame",
+    "polycount": 49990,
+    "authors": {
+      "Luca B": "All"
+    },
+    "dimensions": [
+      904.6578407287598,
+      2001.7260313034058,
+      1201.4837953575998
+    ]
+  },
+  {
+    "id": "painted_wooden_cabinet",
+    "category": "Furniture",
+    "name": "Painted Wooden Cabinet",
+    "polycount": 2227,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      1194.674551486969,
+      616.6356205940247,
+      1181.8697528215125
+    ]
+  },
+  {
+    "id": "painted_wooden_cabinet_02",
+    "category": "Furniture",
+    "name": "Painted Wooden Cabinet 02",
+    "polycount": 966,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      996.9334602355957,
+      729.429692029953,
+      2568.572537857108
+    ]
+  },
+  {
+    "id": "painted_wooden_chair_01",
+    "category": "Furniture",
+    "name": "Painted Wooden Chair 01",
+    "polycount": 724,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      431.75144493579865,
+      539.8241728544235,
+      956.4821355743334
+    ]
+  },
+  {
+    "id": "painted_wooden_nightstand",
+    "category": "Furniture",
+    "name": "Painted Wooden Nightstand",
+    "polycount": 470,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      504.5645833015442,
+      508.71600210666656,
+      615.5209708555738
+    ]
+  },
+  {
+    "id": "painted_wooden_shelves",
+    "category": "Furniture",
+    "name": "Painted Wooden Shelves",
+    "polycount": 524,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      511.115700006485,
+      367.09491535348883,
+      1125.072093855124
+    ]
+  },
+  {
+    "id": "painted_wooden_sofa",
+    "category": "Furniture",
+    "name": "Painted Wooden Sofa",
+    "polycount": 5826,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      2451.7107009887695,
+      787.3162031173706,
+      1281.0335159301758
+    ]
+  },
+  {
+    "id": "painted_wooden_stool",
+    "category": "Furniture",
+    "name": "Painted Wooden Stool",
+    "polycount": 676,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      384.83743369579315,
+      406.07430040836334,
+      578.9150850614533
+    ]
+  },
+  {
+    "id": "painted_wooden_table",
+    "category": "Furniture",
+    "name": "Painted Wooden Table",
+    "polycount": 600,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      2405.603766441345,
+      1136.9839906692505,
+      958.6371183395386
+    ]
+  },
+  {
+    "id": "round_wooden_table_01",
+    "category": "Furniture",
+    "name": "Round Wooden Table 01",
+    "polycount": 8640,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1399.3489742279053,
+      1399.3489146232605,
+      1005.0213932991028
+    ]
+  },
+  {
+    "id": "side_table_01",
+    "category": "Furniture",
+    "name": "Side Table 01",
+    "polycount": 2756,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      550.0000715255737,
+      450.00001788139343,
+      550.6622816901654
+    ]
+  },
+  {
+    "id": "side_table_tall_01",
+    "category": "Furniture",
+    "name": "Side Table Tall 01",
+    "polycount": 6408,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      383.98271799087524,
+      383.98271799087524,
+      761.1514969321433
+    ]
+  },
+  {
+    "id": "sofa_02",
+    "category": "Furniture",
+    "name": "Sofa 02",
+    "polycount": 2728,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      1807.1673512458801,
+      817.7513778209686,
+      709.4888985157013
+    ]
+  },
+  {
+    "id": "sofa_03",
+    "category": "Furniture",
+    "name": "Sofa 03",
+    "polycount": 8004,
+    "authors": {
+      "Fran Calvente": "All"
+    },
+    "dimensions": [
+      2731.17733001709,
+      925.0842034816742,
+      1118.2640366605483
+    ]
+  },
+  {
+    "id": "steel_frame_shelves_01",
+    "category": "Furniture",
+    "name": "Steel Frame Shelves 01",
+    "polycount": 4348,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      1097.4148511886597,
+      502.1176338195801,
+      2140.5010361922905
+    ]
+  },
+  {
+    "id": "steel_frame_shelves_03",
+    "category": "Furniture",
+    "name": "Steel Frame Shelves 03",
+    "polycount": 8396,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      2351.0769605636597,
+      721.2460935115814,
+      2311.832904815674
+    ]
+  },
+  {
+    "id": "vintage_cabinet_01",
+    "category": "Furniture",
+    "name": "Vintage Cabinet 01",
+    "polycount": 61096,
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "dimensions": [
+      2021.7604637145996,
+      669.8037981987,
+      2235.0515127764083
+    ]
+  },
+  {
+    "id": "vintage_day_bed",
+    "category": "Furniture",
+    "name": "Vintage Day Bed",
+    "polycount": 2715,
+    "authors": {
+      "Aron Łyczek": "All"
+    },
+    "dimensions": [
+      1972.5552201271057,
+      854.77614402771,
+      1127.3465404283343
+    ]
+  },
+  {
+    "id": "vintage_wooden_drawer_01",
+    "category": "Furniture",
+    "name": "Vintage Wooden Drawer 01",
+    "polycount": 5184,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      1715.1139974594116,
+      1006.912887096405,
+      1090.839296579361
+    ]
+  },
+  {
+    "id": "wooden_bookshelf_worn",
+    "category": "Furniture",
+    "name": "Wooden Bookshelf Worn",
+    "polycount": 10106,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1373.95179271698,
+      581.3020169734955,
+      2063.442051410675
+    ]
+  },
+  {
+    "id": "Chandelier_01",
+    "category": "Lighting",
+    "name": "Chandelier 01",
+    "polycount": 26860,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      746.4556992053986,
+      815.5497610569,
+      798.2709443223541
+    ]
+  },
+  {
+    "id": "Chandelier_02",
+    "category": "Lighting",
+    "name": "Chandelier 02",
+    "polycount": 21514,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      678.9563298225403,
+      619.0831661224365,
+      848.0727672576904
+    ]
+  },
+  {
+    "id": "Chandelier_03",
+    "category": "Lighting",
+    "name": "Chandelier 03",
+    "polycount": 29301,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      780.4270684719086,
+      785.4602336883545,
+      1040.6459806239354
+    ]
+  },
+  {
+    "id": "desk_lamp_arm_01",
+    "category": "Lighting",
+    "name": "Desk Lamp Arm 01",
+    "polycount": 25710,
+    "authors": {
+      "Yann Kervran": "Rigging",
+      "Kuutti Siitonen": "Modeling & texturing"
+    },
+    "dimensions": [
+      617.3093914985657,
+      408.02252292633057,
+      879.0190517902374
+    ]
+  },
+  {
+    "id": "hanging_industrial_lamp",
+    "category": "Lighting",
+    "name": "Hanging Industrial Lamp",
+    "polycount": 9530,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      549.6065020561218,
+      549.606442451477,
+      1355.3501134738326
+    ]
+  },
+  {
+    "id": "industrial_wall_lamp",
+    "category": "Lighting",
+    "name": "Industrial Wall Lamp",
+    "polycount": 4446,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      273.4608203172684,
+      140.37844325849136,
+      429.90660667419434
+    ]
+  },
+  {
+    "id": "industrial_wall_sconce",
+    "category": "Lighting",
+    "name": "Industrial Wall Sconce",
+    "polycount": 9826,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      150.348000228405,
+      251.5759002417326,
+      341.7818397283554
+    ]
+  },
+  {
+    "id": "lantern_chandelier_01",
+    "category": "Lighting",
+    "name": "Lantern Chandelier 01",
+    "polycount": 5971,
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "dimensions": [
+      579.170286655426,
+      574.6368169784546,
+      877.587977796793
+    ]
+  },
+  {
+    "id": "lightbulb_01",
+    "category": "Lighting",
+    "name": "Lightbulb 01",
+    "polycount": 4372,
+    "authors": {
+      "Josh Dean": "All"
+    },
+    "dimensions": [
+      59.98999997973442,
+      59.99000743031502,
+      100.28896853327751
+    ]
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "category": "Lighting",
+    "name": "Mounted Fluorescent Lights",
+    "polycount": 17820,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      912.1809005737305,
+      645.4365849494934,
+      35.35318718786584
+    ]
+  },
+  {
+    "id": "pull_chain_light_socket",
+    "category": "Lighting",
+    "name": "Pull Chain Light Socket",
+    "polycount": 10902,
+    "authors": {
+      "Josh Dean": "All"
+    },
+    "dimensions": [
+      110.2633886039257,
+      110.2633848786354,
+      165.41572205081323
+    ]
+  },
+  {
+    "id": "vintage_oil_lamp",
+    "category": "Lighting",
+    "name": "Vintage Oil Lamp",
+    "polycount": 7208,
+    "authors": {
+      "Monsta3D": "All"
+    },
+    "dimensions": [
+      219.9999988079071,
+      219.9999913573265,
+      801.6371909276536
+    ]
+  },
+  {
+    "id": "wooden_candlestick",
+    "category": "Lighting",
+    "name": "Wooden Candlestick",
+    "polycount": 3328,
+    "authors": {
+      "Josh Dean": "All"
+    },
+    "dimensions": [
+      98.3029305934906,
+      99.87897053360939,
+      219.74407136440277
+    ]
+  },
+  {
+    "id": "brass_candleholders",
+    "category": "Lighting",
+    "name": "Brass Candleholders",
+    "polycount": 41936,
+    "authors": {
+      "Tina": "All"
+    },
+    "dimensions": [
+      1052.9398620128632,
+      364.6823465824127,
+      835.2597653865814
+    ]
+  },
+  {
+    "id": "caged_hanging_light",
+    "category": "Lighting",
+    "name": "Caged Hanging Light",
+    "polycount": 22893,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1161.8340015411377,
+      314.8960471153259,
+      750.0966191291809
+    ]
+  },
+  {
+    "id": "Television_01",
+    "category": "Electronics",
+    "name": "Television 01",
+    "polycount": 1918,
+    "authors": {
+      "Gabriel Radić": "All"
+    },
+    "dimensions": [
+      599.9999642372131,
+      470.8106815814972,
+      456.84892892313655
+    ]
+  },
+  {
+    "id": "television_02",
+    "category": "Electronics",
+    "name": "Television 02",
+    "polycount": 2310,
+    "authors": {
+      "Benny Weimer": "All"
+    },
+    "dimensions": [
+      399.74847435951233,
+      350.19391775131226,
+      411.41476929375244
+    ]
+  },
+  {
+    "id": "boombox",
+    "category": "Electronics",
+    "name": "Boombox",
+    "polycount": 10168,
+    "authors": {
+      "Thomas Paul Mouilleron": "All"
+    },
+    "dimensions": [
+      723.7796187400818,
+      186.46465986967087,
+      470.10064125061035
+    ]
+  },
+  {
+    "id": "cassette_player",
+    "category": "Electronics",
+    "name": "Cassette Player",
+    "polycount": 4830,
+    "authors": {
+      "Oday Abuzaeed": "All"
+    },
+    "dimensions": [
+      129.46044653654099,
+      48.87990656585117,
+      236.81782186031342
+    ]
+  },
+  {
+    "id": "classic_laptop",
+    "category": "Electronics",
+    "name": "Classic Laptop",
+    "polycount": 14450,
+    "authors": {
+      "Arrangemonk": "All"
+    },
+    "dimensions": [
+      651.9346237182617,
+      485.9423041343689,
+      542.8108091000468
+    ]
+  },
+  {
+    "id": "ceiling_fan",
+    "category": "Electronics",
+    "name": "Ceiling Fan",
+    "polycount": 16356,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1462.9170894622803,
+      1462.9170894622803,
+      516.343355178833
+    ]
+  },
+  {
+    "id": "electric_stove",
+    "category": "Electronics",
+    "name": "Electric Stove",
+    "polycount": 13914,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      502.59482860565186,
+      647.6211845874786,
+      858.6971759796143
+    ]
+  },
+  {
+    "id": "gaming_console",
+    "category": "Electronics",
+    "name": "Gaming Console",
+    "polycount": 31710,
+    "authors": {
+      "Sean Buckley": "All"
+    },
+    "dimensions": [
+      325.0104486942291,
+      318.54312121868134,
+      100.2653255709447
+    ]
+  },
+  {
+    "id": "portable_cassette_player",
+    "category": "Electronics",
+    "name": "Portable Cassette Player",
+    "polycount": 13307,
+    "authors": {
+      "Mateusz Sadek": "All"
+    },
+    "dimensions": [
+      172.25529998540878,
+      39.671553298830986,
+      130.30561804771423
+    ]
+  },
+  {
+    "id": "vintage_electric_kettle",
+    "category": "Electronics",
+    "name": "Vintage Electric Kettle",
+    "polycount": 14838,
+    "authors": {
+      "SV Garip": "All"
+    },
+    "dimensions": [
+      320.89072465896606,
+      248.55303764343262,
+      304.7400116920471
+    ]
+  },
+  {
+    "id": "vintage_microwave",
+    "category": "Electronics",
+    "name": "Vintage Microwave",
+    "polycount": 8120,
+    "authors": {
+      "Adam Nekola": "All"
+    },
+    "dimensions": [
+      1073.7111568450928,
+      745.5552816390991,
+      525.8261561393738
+    ]
+  },
+  {
+    "id": "vintage_radio_transceiver",
+    "category": "Electronics",
+    "name": "Vintage Radio Transceiver",
+    "polycount": 42350,
+    "authors": {
+      "Mateusz Sadek": "All"
+    },
+    "dimensions": [
+      618.1803643703461,
+      417.8741127252579,
+      434.39279100857675
+    ]
+  },
+  {
+    "id": "wall_clock",
+    "category": "Electronics",
+    "name": "Wall Clock",
+    "polycount": 3658,
+    "authors": {
+      "PierreB3D": "All"
+    },
+    "dimensions": [
+      320.4909861087799,
+      47.2230945505423,
+      320.4909861087799
+    ]
+  },
+  {
+    "id": "alarm_clock_01",
+    "category": "Electronics",
+    "name": "Alarm Clock 01",
+    "polycount": 13006,
+    "authors": {
+      "Yann Kervran": "Rigging",
+      "James Ray Cock": "Modeling & Texturing"
+    },
+    "dimensions": [
+      227.71471738815308,
+      168.41959953308105,
+      174.15538430213928
+    ]
+  },
+  {
+    "id": "vintage_grandfather_clock_01",
+    "category": "Electronics",
+    "name": "Vintage Grandfather Clock 01",
+    "polycount": 12604,
+    "authors": {
+      "Yann Kervran": "Rigging",
+      "James Ray Cock": "Modeling & Texturing"
+    },
+    "dimensions": [
+      996.6365396976471,
+      795.2136099338531,
+      2190.5919313430786
+    ]
+  },
+  {
+    "id": "jug_01",
+    "category": "Kitchen",
+    "name": "Jug 01",
+    "polycount": 5770,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      275.3216624259949,
+      167.5262302160263,
+      211.31345149478875
+    ]
+  },
+  {
+    "id": "pot_enamel_01",
+    "category": "Kitchen",
+    "name": "Pot Enamel 01",
+    "polycount": 11416,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      262.93012499809265,
+      180.4744154214859,
+      178.26278507709503
+    ]
+  },
+  {
+    "id": "tea_set_01",
+    "category": "Kitchen",
+    "name": "Tea Set 01",
+    "polycount": 40296,
+    "authors": {
+      "James Ray Cock": "texturing",
+      "Rico Cilliers": "modeling",
+      "Jurita Burger": "graphic design"
+    },
+    "dimensions": [
+      918.4822738170624,
+      483.876571059227,
+      164.99304870376363
+    ]
+  },
+  {
+    "id": "wine_bottles_01",
+    "category": "Kitchen",
+    "name": "Wine Bottles 01",
+    "polycount": 28848,
+    "authors": {
+      "Rico Cilliers": "modeling",
+      "Jurita Burger": "graphic design"
+    },
+    "dimensions": [
+      676.3246953487396,
+      80.56290075182915,
+      331.367195234634
+    ]
+  },
+  {
+    "id": "wooden_bowl_01",
+    "category": "Kitchen",
+    "name": "Wooden Bowl 01",
+    "polycount": 14122,
+    "authors": {
+      "Oliver Harries": "All"
+    },
+    "dimensions": [
+      313.08163702487946,
+      309.1423809528351,
+      93.69255532510579
+    ]
+  },
+  {
+    "id": "wooden_bowl_02",
+    "category": "Kitchen",
+    "name": "Wooden Bowl 02",
+    "polycount": 4666,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      130.71347028017044,
+      124.53967705368996,
+      73.09794479806442
+    ]
+  },
+  {
+    "id": "wooden_cutting_board",
+    "category": "Kitchen",
+    "name": "Wooden Cutting Board",
+    "polycount": 3520,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      449.8896151781082,
+      246.6525286436081,
+      41.25304119224893
+    ]
+  },
+  {
+    "id": "wooden_spoon",
+    "category": "Kitchen",
+    "name": "Wooden Spoon",
+    "polycount": 6576,
+    "authors": {
+      "Ronnie Barter": "All"
+    },
+    "dimensions": [
+      86.66010573506355,
+      277.6350826025009,
+      25.113525800406933
+    ]
+  },
+  {
+    "id": "brass_pan_01",
+    "category": "Kitchen",
+    "name": "Brass Pan 01",
+    "polycount": 4340,
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "dimensions": [
+      191.2703588604927,
+      449.6646225452423,
+      52.509385510347784
+    ]
+  },
+  {
+    "id": "brass_pot_01",
+    "category": "Kitchen",
+    "name": "Brass Pot 01",
+    "polycount": 3760,
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "dimensions": [
+      301.94565653800964,
+      301.69259011745453,
+      290.94765486661345
+    ]
+  },
+  {
+    "id": "ceramic_pot",
+    "category": "Kitchen",
+    "name": "Ceramic Pot",
+    "polycount": 3592,
+    "authors": {
+      "Aron Łyczek": "All"
+    },
+    "dimensions": [
+      656.2502980232239,
+      501.7523765563965,
+      371.66545377112925
+    ]
+  },
+  {
+    "id": "russian_food_cans_01",
+    "category": "Kitchen",
+    "name": "Russian Food Cans 01",
+    "polycount": 1348,
+    "authors": {
+      "Kosan Aziz": "All"
+    },
+    "dimensions": [
+      142.3535794019699,
+      46.203918755054474,
+      84.89999175071716
+    ]
+  },
+  {
+    "id": "plastic_thermos",
+    "category": "Kitchen",
+    "name": "Plastic Thermos",
+    "polycount": 5514,
+    "authors": {
+      "PierreB3D": "All"
+    },
+    "dimensions": [
+      140.56628569960594,
+      109.29546505212784,
+      320.4147517681122
+    ]
+  },
+  {
+    "id": "antique_ceramic_vase_01",
+    "category": "Decor",
+    "name": "Antique Ceramic Vase 01",
+    "polycount": 9408,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      255.02996146678925,
+      255.02994656562805,
+      439.553053722193
+    ]
+  },
+  {
+    "id": "ceramic_vase_01",
+    "category": "Decor",
+    "name": "Ceramic Vase 01",
+    "polycount": 2548,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      204.87193763256073,
+      206.37669414281845,
+      401.379804010503
+    ]
+  },
+  {
+    "id": "ceramic_vase_02",
+    "category": "Decor",
+    "name": "Ceramic Vase 02",
+    "polycount": 2756,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      219.83815729618073,
+      221.4527726173401,
+      309.2874630820006
+    ]
+  },
+  {
+    "id": "fancy_picture_frame_01",
+    "category": "Decor",
+    "name": "Fancy Picture Frame 01",
+    "polycount": 938,
+    "authors": {
+      "Rob Tuytel": "Scan & Painting",
+      "Rico Cilliers": "modeling"
+    },
+    "dimensions": [
+      603.030264377594,
+      19.993074471130967,
+      464.12645280361176
+    ]
+  },
+  {
+    "id": "fancy_picture_frame_02",
+    "category": "Decor",
+    "name": "Fancy Picture Frame 02",
+    "polycount": 35102,
+    "authors": {
+      "Rob Tuytel": "Scan & Painting",
+      "Rico Cilliers": "modeling"
+    },
+    "dimensions": [
+      660.5590283870697,
+      89.04315833933651,
+      771.0452079772949
+    ]
+  },
+  {
+    "id": "hanging_picture_frame_01",
+    "category": "Decor",
+    "name": "Hanging Picture Frame 01",
+    "polycount": 2586,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      593.999981880188,
+      15.749315607536118,
+      840.999960899353
+    ]
+  },
+  {
+    "id": "hanging_picture_frame_02",
+    "category": "Decor",
+    "name": "Hanging Picture Frame 02",
+    "polycount": 3678,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      751.8134415149689,
+      33.07514381594956,
+      499.9999701976776
+    ]
+  },
+  {
+    "id": "standing_picture_frame_01",
+    "category": "Decor",
+    "name": "Standing Picture Frame 01",
+    "polycount": 1634,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      200.7998451590538,
+      100.2768762409687,
+      249.65811520814896
+    ]
+  },
+  {
+    "id": "ornate_mirror_01",
+    "category": "Decor",
+    "name": "Ornate Mirror 01",
+    "polycount": 14246,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      486.4957332611084,
+      25.958335027098656,
+      744.1554069519043
+    ]
+  },
+  {
+    "id": "throw_pillows_01",
+    "category": "Decor",
+    "name": "Throw Pillows 01",
+    "polycount": 6362,
+    "authors": {
+      "Serhii Khromov": "All"
+    },
+    "dimensions": [
+      1021.5678811073303,
+      627.4925470352173,
+      450.1592831220478
+    ]
+  },
+  {
+    "id": "mantel_clock_01",
+    "category": "Decor",
+    "name": "Mantel Clock 01",
+    "polycount": 29742,
+    "authors": {
+      "Yann Kervran": "Rigging",
+      "Rico Cilliers": "Modeling & Texturing"
+    },
+    "dimensions": [
+      483.6633503437042,
+      250.80496072769165,
+      160.9499454498291
+    ]
+  },
+  {
+    "id": "vintage_suitcase",
+    "category": "Decor",
+    "name": "Vintage Suitcase",
+    "polycount": 16474,
+    "authors": {
+      "Maximilian Schuster": "All"
+    },
+    "dimensions": [
+      1608.1829071044922,
+      239.17551338672638,
+      567.9050989929237
+    ]
+  },
+  {
+    "id": "carved_wooden_elephant",
+    "category": "Decor",
+    "name": "Carved Wooden Elephant",
+    "polycount": 2752,
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "dimensions": [
+      109.18296501040459,
+      57.556506246328354,
+      96.15053108427674
+    ]
+  },
+  {
+    "id": "marble_bust_01",
+    "category": "Decor",
+    "name": "Marble Bust 01",
+    "polycount": 17456,
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "dimensions": [
+      271.7496156692505,
+      299.713671207428,
+      514.9431824684143
+    ]
+  },
+  {
+    "id": "all_purpose_cleaner",
+    "category": "Clutter",
+    "name": "All Purpose Cleaner",
+    "polycount": 4624,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      156.8227931857109,
+      117.41002649068832,
+      319.7317017838941
+    ]
+  },
+  {
+    "id": "bleach_bottle",
+    "category": "Clutter",
+    "name": "Bleach Bottle",
+    "polycount": 4052,
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "dimensions": [
+      88.39113637804985,
+      61.21089309453964,
+      293.7394976615906
+    ]
+  },
+  {
+    "id": "binder_notebook",
+    "category": "Clutter",
+    "name": "Binder Notebook",
+    "polycount": 18077,
+    "authors": {
+      "DaDrood": "All"
+    },
+    "dimensions": [
+      584.0288400650024,
+      199.95832443237305,
+      25.289426557719707
+    ]
+  },
+  {
+    "id": "clipboard",
+    "category": "Clutter",
+    "name": "Clipboard",
+    "polycount": 6176,
+    "authors": {
+      "ProgrammerOnCoffee": "All"
+    },
+    "dimensions": [
+      228.6001443862915,
+      336.55010163784027,
+      41.990341851487756
+    ]
+  },
+  {
+    "id": "office_notepads",
+    "category": "Clutter",
+    "name": "Office Notepads",
+    "polycount": 666,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      1102.7901768684387,
+      659.8375737667084,
+      21.99999988079071
+    ]
+  },
+  {
+    "id": "stationery_supplies",
+    "category": "Clutter",
+    "name": "Stationery Supplies",
+    "polycount": 4412,
+    "authors": {
+      "Mateusz Sadek": "All"
+    },
+    "dimensions": [
+      301.8620014190674,
+      83.66207033395767,
+      164.34769332408905
+    ]
+  },
+  {
+    "id": "vintage_stapler",
+    "category": "Clutter",
+    "name": "Vintage Stapler",
+    "polycount": 4370,
+    "authors": {
+      "Mateusz Sadek": "All"
+    },
+    "dimensions": [
+      208.4641233086586,
+      47.41005226969719,
+      95.26899177581072
+    ]
+  },
+  {
+    "id": "medical_box",
+    "category": "Clutter",
+    "name": "Medical Box",
+    "polycount": 3718,
+    "authors": {
+      "Ulan Cabanilla": "All"
+    },
+    "dimensions": [
+      525.4814624786377,
+      350.16927123069763,
+      97.5121483206749
+    ]
+  },
+  {
+    "id": "dustpan",
+    "category": "Clutter",
+    "name": "Dustpan",
+    "polycount": 4332,
+    "authors": {
+      "Balen": "All"
+    },
+    "dimensions": [
+      332.10447430610657,
+      367.9768294095993,
+      100.31082824571058
+    ]
+  },
+  {
+    "id": "plastic_broom",
+    "category": "Clutter",
+    "name": "Plastic Broom",
+    "polycount": 18736,
+    "authors": {
+      "L": "All"
+    },
+    "dimensions": [
+      416.39260947704315,
+      566.5929764509201,
+      1197.52332335338
+    ]
+  },
+  {
+    "id": "plastic_container",
+    "category": "Clutter",
+    "name": "Plastic Container",
+    "polycount": 4070,
+    "authors": {
+      "PierreB3D": "All"
+    },
+    "dimensions": [
+      895.0786888599396,
+      626.3633966445923,
+      429.68997440377774
+    ]
+  },
+  {
+    "id": "plastic_crate_01",
+    "category": "Clutter",
+    "name": "Plastic Crate 01",
+    "polycount": 18320,
+    "authors": {
+      "PierreB3D": "All"
+    },
+    "dimensions": [
+      298.00063371658325,
+      408.00413489341736,
+      264.1694247722626
+    ]
+  },
+  {
+    "id": "plastic_crate_02",
+    "category": "Clutter",
+    "name": "Plastic Crate 02",
+    "polycount": 5840,
+    "authors": {
+      "Fabi_G": "All"
+    },
+    "dimensions": [
+      505.501389503479,
+      405.5013954639435,
+      254.08916175365448
+    ]
+  },
+  {
+    "id": "trashbag",
+    "category": "Clutter",
+    "name": "Trashbag",
+    "polycount": 4482,
+    "authors": {
+      "Benny Weimer": "All"
+    },
+    "dimensions": [
+      528.0700623989105,
+      462.893009185791,
+      574.9993845820427
+    ]
+  },
+  {
+    "id": "wicker_basket_01",
+    "category": "Clutter",
+    "name": "Wicker Basket 01",
+    "polycount": 22276,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      383.2242637872696,
+      295.01520097255707,
+      117.42293369024992
+    ]
+  },
+  {
+    "id": "wicker_basket_02",
+    "category": "Clutter",
+    "name": "Wicker Basket 02",
+    "polycount": 17850,
+    "authors": {
+      "Kuutti Siitonen": "All"
+    },
+    "dimensions": [
+      374.6650815010071,
+      270.6727311015129,
+      218.15226320177317
+    ]
+  },
+  {
+    "id": "wooden_broom",
+    "category": "Clutter",
+    "name": "Wooden Broom",
+    "polycount": 14258,
+    "authors": {
+      "Balen": "All"
+    },
+    "dimensions": [
+      490.23744463920593,
+      112.51410469412804,
+      1453.56784760952
+    ]
+  },
+  {
+    "id": "long_life_food",
+    "category": "Clutter",
+    "name": "Long Life Food",
+    "polycount": 4712,
+    "authors": {
+      "Mia Pecina Zorko": "All"
+    },
+    "dimensions": [
+      523.7634181976318,
+      113.55656012892723,
+      237.57458478212357
+    ]
+  }
+]

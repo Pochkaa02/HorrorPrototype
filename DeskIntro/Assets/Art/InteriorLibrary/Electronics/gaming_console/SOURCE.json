@@ -1,0 +1,50 @@
+{
+  "id": "gaming_console",
+  "category": "Electronics",
+  "name": "Gaming Console",
+  "polycount": 31710,
+  "authors": {
+    "Sean Buckley": "All"
+  },
+  "dimensions": [
+    325.0104486942291,
+    318.54312121868134,
+    100.2653255709447
+  ],
+  "source": "https://polyhaven.com/a/gaming_console",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "gaming_console.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/gaming_console/gaming_console_1k.fbx",
+      "md5": "a84ee287ae3363a4dee24c722b916c13",
+      "size": 732908
+    },
+    {
+      "file": "Textures/gaming_console_emissive_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gaming_console/gaming_console_emissive_1k.jpg",
+      "md5": "adebd040dd0686d41af98b64d13c36fa",
+      "size": 19784
+    },
+    {
+      "file": "Textures/gaming_console_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gaming_console/gaming_console_nor_gl_1k.jpg",
+      "md5": "bced09cb2baa2f9d099a23d673bb4be2",
+      "size": 412474
+    },
+    {
+      "file": "Textures/gaming_console_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gaming_console/gaming_console_diff_1k.jpg",
+      "md5": "fee5e52cdb2a0e4cc66de267fd8919f2",
+      "size": 456035
+    },
+    {
+      "file": "Textures/gaming_console_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gaming_console/gaming_console_arm_1k.jpg",
+      "md5": "f905dfcf9e79d2f0db773edec8873c12",
+      "size": 679186
+    }
+  ]
+}

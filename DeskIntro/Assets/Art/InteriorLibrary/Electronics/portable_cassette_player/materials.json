@@ -1,0 +1,62 @@
+{
+  "materials": [
+    {
+      "name": "portable_cassette_player",
+      "albedo": "Textures/portable_cassette_player_diff_1k.jpg",
+      "normal": "Textures/portable_cassette_player_nor_gl_1k.jpg",
+      "arm": "Textures/portable_cassette_player_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "portable_cassette_player_glass",
+      "albedo": "Textures/portable_cassette_player_diff_1k.jpg",
+      "normal": "Textures/portable_cassette_player_nor_gl_1k.jpg",
+      "arm": "Textures/portable_cassette_player_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "portable_cassette_player_lid",
+      "materials": [
+        "portable_cassette_player",
+        "portable_cassette_player_glass"
+      ]
+    },
+    {
+      "name": "portable_cassette_player",
+      "materials": [
+        "portable_cassette_player",
+        "portable_cassette_player_glass"
+      ]
+    },
+    {
+      "name": "portable_cassette_player_casette",
+      "materials": [
+        "portable_cassette_player"
+      ]
+    }
+  ]
+}

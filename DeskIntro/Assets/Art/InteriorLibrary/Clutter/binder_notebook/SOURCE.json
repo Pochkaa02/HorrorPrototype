@@ -1,0 +1,44 @@
+{
+  "id": "binder_notebook",
+  "category": "Clutter",
+  "name": "Binder Notebook",
+  "polycount": 18077,
+  "authors": {
+    "DaDrood": "All"
+  },
+  "dimensions": [
+    584.0288400650024,
+    199.95832443237305,
+    25.289426557719707
+  ],
+  "source": "https://polyhaven.com/a/binder_notebook",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "binder_notebook.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/binder_notebook/binder_notebook_1k.fbx",
+      "md5": "ec97e4d72114d1685b009250e7353fc8",
+      "size": 573404
+    },
+    {
+      "file": "Textures/binder_notebook_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/binder_notebook/binder_notebook_nor_gl_1k.jpg",
+      "md5": "51af6519e740f1e53d33b8eb09def5dd",
+      "size": 319694
+    },
+    {
+      "file": "Textures/binder_notebook_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/binder_notebook/binder_notebook_diff_1k.jpg",
+      "md5": "0c6bbb11b58934e7ed6b6a0729e20e8b",
+      "size": 533256
+    },
+    {
+      "file": "Textures/binder_notebook_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/binder_notebook/binder_notebook_arm_1k.jpg",
+      "md5": "825aa742d0d2083656d8ebe636cde087",
+      "size": 507028
+    }
+  ]
+}

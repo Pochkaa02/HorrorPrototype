@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "painted_wooden_nightstand",
+      "albedo": "Textures/painted_wooden_nightstand_diff_1k.jpg",
+      "normal": "Textures/painted_wooden_nightstand_nor_gl_1k.jpg",
+      "arm": "Textures/painted_wooden_nightstand_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "painted_wooden_nightstand",
+      "materials": [
+        "painted_wooden_nightstand"
+      ]
+    },
+    {
+      "name": "painted_wooden_nightstand_drawer",
+      "materials": [
+        "painted_wooden_nightstand"
+      ]
+    }
+  ]
+}

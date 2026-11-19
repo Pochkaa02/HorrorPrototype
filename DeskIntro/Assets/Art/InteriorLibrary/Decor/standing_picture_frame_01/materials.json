@@ -1,0 +1,68 @@
+{
+  "materials": [
+    {
+      "name": "standing_picture_frame_01_glass",
+      "albedo": "Textures/standing_picture_frame_01_diff_1k.jpg",
+      "normal": "Textures/standing_picture_frame_01_nor_gl_1k.jpg",
+      "arm": "Textures/standing_picture_frame_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "standing_picture_frame_01_artwork",
+      "albedo": "Textures/standing_picture_frame_01_artwork_diff_1k.jpg",
+      "normal": "Textures/standing_picture_frame_01_artwork_nor_gl_1k.jpg",
+      "arm": "Textures/standing_picture_frame_01_artwork_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "standing_picture_frame_01",
+      "albedo": "Textures/standing_picture_frame_01_diff_1k.jpg",
+      "normal": "Textures/standing_picture_frame_01_nor_gl_1k.jpg",
+      "arm": "Textures/standing_picture_frame_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "standing_picture_frame_01",
+      "materials": [
+        "standing_picture_frame_01_glass",
+        "standing_picture_frame_01_artwork",
+        "standing_picture_frame_01"
+      ]
+    }
+  ]
+}

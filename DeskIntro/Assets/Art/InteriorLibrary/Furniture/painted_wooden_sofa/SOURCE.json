@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_sofa",
+  "category": "Furniture",
+  "name": "Painted Wooden Sofa",
+  "polycount": 5826,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    2451.7107009887695,
+    787.3162031173706,
+    1281.0335159301758
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_sofa",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_sofa.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_sofa/painted_wooden_sofa_1k.fbx",
+      "md5": "129f01c20e28f8acaf381f0e5eda8954",
+      "size": 188988
+    },
+    {
+      "file": "Textures/painted_wooden_sofa_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_sofa/painted_wooden_sofa_nor_gl_1k.jpg",
+      "md5": "d63b547e22137b1cb1bdd2d02ebc1a24",
+      "size": 618152
+    },
+    {
+      "file": "Textures/painted_wooden_sofa_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_sofa/painted_wooden_sofa_diff_1k.jpg",
+      "md5": "cfd6c30bb84de70eac4762a2cce0b85e",
+      "size": 618261
+    },
+    {
+      "file": "Textures/painted_wooden_sofa_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_sofa/painted_wooden_sofa_arm_1k.jpg",
+      "md5": "039a05b49390d6851a8eac18a30a8fca",
+      "size": 674221
+    }
+  ]
+}

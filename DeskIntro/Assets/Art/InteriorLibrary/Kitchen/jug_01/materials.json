@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "jug_01",
+      "albedo": "Textures/jug_01_diff_1k.jpg",
+      "normal": "Textures/jug_01_nor_gl_1k.jpg",
+      "arm": "Textures/jug_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "jug_01",
+      "materials": [
+        "jug_01"
+      ]
+    }
+  ]
+}

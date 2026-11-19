@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "brass_pan_01",
+      "albedo": "Textures/brass_pan_01_diff_1k.jpg",
+      "normal": "Textures/brass_pan_01_nor_gl_1k.jpg",
+      "arm": "Textures/brass_pan_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "brass_pan_01",
+      "materials": [
+        "brass_pan_01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "gaming_console",
+      "albedo": "Textures/gaming_console_diff_1k.jpg",
+      "normal": "Textures/gaming_console_nor_gl_1k.jpg",
+      "arm": "Textures/gaming_console_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "gaming_console",
+      "materials": [
+        "gaming_console"
+      ]
+    },
+    {
+      "name": "gaming_console_lid",
+      "materials": [
+        "gaming_console"
+      ]
+    }
+  ]
+}

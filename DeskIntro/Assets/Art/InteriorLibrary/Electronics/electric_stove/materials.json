@@ -1,0 +1,157 @@
+{
+  "materials": [
+    {
+      "name": "electric_stove",
+      "albedo": "Textures/electric_stove_diff_1k.jpg",
+      "normal": "Textures/electric_stove_nor_gl_1k.jpg",
+      "arm": "Textures/electric_stove_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "electric_stove_glass",
+      "albedo": "Textures/electric_stove_diff_1k.jpg",
+      "normal": "Textures/electric_stove_nor_gl_1k.jpg",
+      "arm": "Textures/electric_stove_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "stovetop",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "sheet",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_bottom_attachment_left",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_bottom_rotator_left",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_top_rotator_left",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_top_attachment_left",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "grid",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "dial_1",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "handle_bottom_attachment",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "door_top",
+      "materials": [
+        "electric_stove",
+        "electric_stove_glass"
+      ]
+    },
+    {
+      "name": "dial_2",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "dial_3",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "dial_4",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "dial_5",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "dial_6",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_top_attachment_right",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_bottom_attachment_right",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_bottom_rotator_right",
+      "materials": [
+        "electric_stove"
+      ]
+    },
+    {
+      "name": "hinge_top_rotator_right",
+      "materials": [
+        "electric_stove"
+      ]
+    }
+  ]
+}

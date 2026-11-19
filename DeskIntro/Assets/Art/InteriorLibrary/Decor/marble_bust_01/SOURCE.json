@@ -1,0 +1,44 @@
+{
+  "id": "marble_bust_01",
+  "category": "Decor",
+  "name": "Marble Bust 01",
+  "polycount": 17456,
+  "authors": {
+    "Rico Cilliers": "All"
+  },
+  "dimensions": [
+    271.7496156692505,
+    299.713671207428,
+    514.9431824684143
+  ],
+  "source": "https://polyhaven.com/a/marble_bust_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "marble_bust_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/marble_bust_01/marble_bust_01_1k.fbx",
+      "md5": "f77bbd2689f5fea2a6e5be4e1629b2e3",
+      "size": 561052
+    },
+    {
+      "file": "Textures/marble_bust_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_nor_gl_1k.jpg",
+      "md5": "134149a7e8f142fcb605f0bde52b3ff6",
+      "size": 124627
+    },
+    {
+      "file": "Textures/marble_bust_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_diff_1k.jpg",
+      "md5": "aede40cc2b092d91a5f72598c911da4f",
+      "size": 160337
+    },
+    {
+      "file": "Textures/marble_bust_01_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_rough_1k.jpg",
+      "md5": "9fdff7b2b17d12fcc478de3021f561dd",
+      "size": 193918
+    }
+  ]
+}

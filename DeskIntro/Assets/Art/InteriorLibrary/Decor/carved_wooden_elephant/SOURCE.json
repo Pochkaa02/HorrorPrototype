@@ -1,0 +1,44 @@
+{
+  "id": "carved_wooden_elephant",
+  "category": "Decor",
+  "name": "Carved Wooden Elephant",
+  "polycount": 2752,
+  "authors": {
+    "Greg Zaal": "All"
+  },
+  "dimensions": [
+    109.18296501040459,
+    57.556506246328354,
+    96.15053108427674
+  ],
+  "source": "https://polyhaven.com/a/carved_wooden_elephant",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "carved_wooden_elephant.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/carved_wooden_elephant/carved_wooden_elephant_1k.fbx",
+      "md5": "b32fd2740e60a5d13541de3290ec3e65",
+      "size": 127196
+    },
+    {
+      "file": "Textures/carved_wooden_elephant_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/carved_wooden_elephant/carved_wooden_elephant_nor_gl_1k.jpg",
+      "md5": "5e512920c44490d06f5f0116b9dcaa6d",
+      "size": 564625
+    },
+    {
+      "file": "Textures/carved_wooden_elephant_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/carved_wooden_elephant/carved_wooden_elephant_diff_1k.jpg",
+      "md5": "40a5db4e497b0bd9df48800c5ff89376",
+      "size": 578022
+    },
+    {
+      "file": "Textures/carved_wooden_elephant_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/carved_wooden_elephant/carved_wooden_elephant_rough_1k.jpg",
+      "md5": "711a67787c1e0a1bd6fde82ac8c71aa6",
+      "size": 648726
+    }
+  ]
+}

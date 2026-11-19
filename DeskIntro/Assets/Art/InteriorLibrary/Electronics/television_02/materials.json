@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "television_02",
+      "albedo": "Textures/television_02_diff_1k.jpg",
+      "normal": "Textures/television_02_nor_gl_1k.jpg",
+      "arm": "Textures/television_02_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "television_02",
+      "materials": [
+        "television_02"
+      ]
+    }
+  ]
+}

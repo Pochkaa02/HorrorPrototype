@@ -1,0 +1,118 @@
+{
+  "materials": [
+    {
+      "name": "brass_candleholders_03",
+      "albedo": "Textures/brass_candleholders_03_diff_1k.jpg",
+      "normal": "Textures/brass_candleholders_03_nor_gl_1k.jpg",
+      "arm": "Textures/brass_candleholders_03_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "brass_candleholders_flame",
+      "albedo": "Textures/brass_candleholders_flame_diff_1k.jpg",
+      "normal": "",
+      "arm": "",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "brass_candleholders_02",
+      "albedo": "Textures/brass_candleholders_02_diff_1k.jpg",
+      "normal": "Textures/brass_candleholders_02_nor_gl_1k.jpg",
+      "arm": "Textures/brass_candleholders_02_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "brass_candleholders_candles",
+      "albedo": "Textures/brass_candleholders_candles_diff_1k.jpg",
+      "normal": "Textures/brass_candleholders_candles_nor_gl_1k.jpg",
+      "arm": "Textures/brass_candleholders_candles_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "brass_candleholders_01",
+      "albedo": "Textures/brass_candleholders_01_diff_1k.jpg",
+      "normal": "Textures/brass_candleholders_01_nor_gl_1k.jpg",
+      "arm": "Textures/brass_candleholders_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "brass_candleholder_03",
+      "materials": [
+        "brass_candleholders_03",
+        "brass_candleholders_flame"
+      ]
+    },
+    {
+      "name": "brass_candleholder_02",
+      "materials": [
+        "brass_candleholders_02",
+        "brass_candleholders_candles",
+        "brass_candleholders_flame"
+      ]
+    },
+    {
+      "name": "brass_candleholder_01",
+      "materials": [
+        "brass_candleholders_01",
+        "brass_candleholders_flame"
+      ]
+    }
+  ]
+}

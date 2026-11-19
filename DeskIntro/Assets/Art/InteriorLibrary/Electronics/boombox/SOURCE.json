@@ -1,0 +1,56 @@
+{
+  "id": "boombox",
+  "category": "Electronics",
+  "name": "Boombox",
+  "polycount": 10168,
+  "authors": {
+    "Thomas Paul Mouilleron": "All"
+  },
+  "dimensions": [
+    723.7796187400818,
+    186.46465986967087,
+    470.10064125061035
+  ],
+  "source": "https://polyhaven.com/a/boombox",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "boombox.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/boombox/boombox_1k.fbx",
+      "md5": "e66726f60aba814d9de1c40b21ac69d7",
+      "size": 368796
+    },
+    {
+      "file": "Textures/boombox_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_nor_gl_1k.jpg",
+      "md5": "e1f5256415729fe490c773df9025e648",
+      "size": 491377
+    },
+    {
+      "file": "Textures/boombox_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_diff_1k.jpg",
+      "md5": "9f1c66463f38afd0c6bbd2df200133c4",
+      "size": 471435
+    },
+    {
+      "file": "Textures/boombox_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_arm_1k.jpg",
+      "md5": "6ac0afa41b5df4c5c4e1672c3f561c15",
+      "size": 415692
+    },
+    {
+      "file": "Textures/boombox_speakers_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_speakers_diff_1k.jpg",
+      "md5": "8864d80c9109df1e1868e3624afadcd4",
+      "size": 638537
+    },
+    {
+      "file": "Textures/boombox_speakers_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_speakers_arm_1k.jpg",
+      "md5": "538e3be9297c7ce6dd99cebfdffab747",
+      "size": 717847
+    }
+  ]
+}

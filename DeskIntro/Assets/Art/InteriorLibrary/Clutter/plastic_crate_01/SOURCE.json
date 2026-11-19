@@ -1,0 +1,44 @@
+{
+  "id": "plastic_crate_01",
+  "category": "Clutter",
+  "name": "Plastic Crate 01",
+  "polycount": 18320,
+  "authors": {
+    "PierreB3D": "All"
+  },
+  "dimensions": [
+    298.00063371658325,
+    408.00413489341736,
+    264.1694247722626
+  ],
+  "source": "https://polyhaven.com/a/plastic_crate_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "plastic_crate_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/plastic_crate_01/plastic_crate_01_1k.fbx",
+      "md5": "ca5a4b230c6dc711a05be22ffc9ad022",
+      "size": 542572
+    },
+    {
+      "file": "Textures/plastic_crate_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_01/plastic_crate_01_nor_gl_1k.jpg",
+      "md5": "95f73143467ebbf4c55fb599269edc7b",
+      "size": 884228
+    },
+    {
+      "file": "Textures/plastic_crate_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_01/plastic_crate_01_diff_1k.jpg",
+      "md5": "0250b2750da634e95ef44b6ffb11681e",
+      "size": 518288
+    },
+    {
+      "file": "Textures/plastic_crate_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_01/plastic_crate_01_arm_1k.jpg",
+      "md5": "a0c021fba58dc9fb16df94b1fdda2308",
+      "size": 993636
+    }
+  ]
+}
