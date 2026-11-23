@@ -1,0 +1,745 @@
+{
+  "finishes": [
+    {
+      "name": "Wash_sage",
+      "label": "Wash_sage",
+      "color": [
+        0.18698850875884424,
+        0.2120443975022877,
+        0.15105804687051058,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_oak",
+      "label": "Wash_oak",
+      "color": [
+        0.5113978188848795,
+        0.2388279842720483,
+        0.08241420588845923,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_ink",
+      "label": "Wash_ink",
+      "color": [
+        0.025371276904734584,
+        0.016067700890886875,
+        0.013473396940142641,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_red",
+      "label": "Wash_red",
+      "color": [
+        0.37867625092984036,
+        0.05284162552287903,
+        0.026548682828472916,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_teal",
+      "label": "Wash_teal",
+      "color": [
+        0.04943345755590796,
+        0.1701383732233124,
+        0.1572807278900734,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_milk",
+      "label": "Wash_milk",
+      "color": [
+        0.8671355375209048,
+        0.7742273142184416,
+        0.5795466117825252,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_sand",
+      "label": "Wash_sand",
+      "color": [
+        0.7969165429079781,
+        0.505432468828216,
+        0.22331040834112742,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_blue",
+      "label": "Wash_blue",
+      "color": [
+        0.025371276904734584,
+        0.08021925873621505,
+        0.17677432164090326,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_berry",
+      "label": "Wash_berry",
+      "color": [
+        0.173439036332135,
+        0.00775102739766061,
+        0.0055217448502396585,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_wheat",
+      "label": "Wash_wheat",
+      "color": [
+        0.7742273142184416,
+        0.42590528570714575,
+        0.06190747560545576,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_metal",
+      "label": "Wash_metal",
+      "color": [
+        0.6320426176206414,
+        0.4647411349738896,
+        0.24680041960155044,
+        1
+      ],
+      "smoothness": 0.61,
+      "metallic": 0.54,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_steel",
+      "label": "Wash_steel",
+      "color": [
+        0.5295232224172772,
+        0.5731588750675233,
+        0.5731588750675233,
+        1
+      ],
+      "smoothness": 0.72,
+      "metallic": 0.58,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_iron",
+      "label": "Wash_iron",
+      "color": [
+        0.05459227728176034,
+        0.042987010162657116,
+        0.03423020656508195,
+        1
+      ],
+      "smoothness": 0.31,
+      "metallic": 0.45,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_lamp",
+      "label": "Wash_lamp",
+      "color": [
+        1.0,
+        0.598941789493296,
+        0.2195197180748679,
+        1
+      ],
+      "smoothness": 0.57,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        1.12,
+        0.6708148042324916,
+        0.24586208424385206
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_walnut",
+      "label": "Wash_walnut",
+      "color": [
+        0.18014428915439032,
+        0.05284162552287903,
+        0.017936433339950233,
+        1
+      ],
+      "smoothness": 0.37,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_rim",
+      "label": "Wash_rim",
+      "color": [
+        0.31118049905798434,
+        0.12752977781342206,
+        0.051122050056493396,
+        1
+      ],
+      "smoothness": 0.45,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_brass",
+      "label": "Wash_brass",
+      "color": [
+        0.5479935021969718,
+        0.31118049905798434,
+        0.09151835299891949,
+        1
+      ],
+      "smoothness": 0.59,
+      "metallic": 0.56,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_pages",
+      "label": "Wash_pages",
+      "color": [
+        0.6940805197968822,
+        0.5668097348966382,
+        0.3203815487918104,
+        1
+      ],
+      "smoothness": 0.19,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_enamel",
+      "label": "Wash_enamel",
+      "color": [
+        0.7592995506950911,
+        0.7011695015314021,
+        0.4995052766030301,
+        1
+      ],
+      "smoothness": 0.55,
+      "metallic": 0.12,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_soap",
+      "label": "Wash_soap",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.25,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_dial",
+      "label": "Wash_dial",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.34,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_cotton",
+      "label": "Wash_cotton",
+      "color": [
+        0.7969165429079781,
+        0.7011695015314021,
+        0.5113978188848795,
+        1
+      ],
+      "smoothness": 0.1,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_stripe",
+      "label": "Wash_stripe",
+      "color": [
+        0.05818717747368544,
+        0.17677432164090326,
+        0.1904628788224093,
+        1
+      ],
+      "smoothness": 0.1,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_reed",
+      "label": "Wash_reed",
+      "color": [
+        0.39408312608282897,
+        0.18354899846495082,
+        0.05459227728176034,
+        1
+      ],
+      "smoothness": 0.22,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_copper",
+      "label": "Wash_copper",
+      "color": [
+        0.25084023643640047,
+        0.09868919754109445,
+        0.03155139140022645,
+        1
+      ],
+      "smoothness": 0.45,
+      "metallic": 0.37,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_porcelain",
+      "label": "Wash_porcelain",
+      "color": [
+        0.6940805197968822,
+        0.6186857274987796,
+        0.4534564754857306,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_Bluing",
+      "label": "Wash_Bluing",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.25,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_Bleach",
+      "label": "Wash_Bleach",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.25,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_Starch",
+      "label": "Wash_Starch",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.25,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_ochre",
+      "label": "Wash_ochre",
+      "color": [
+        0.6800203421720954,
+        0.3250369625210763,
+        0.05818717747368544,
+        1
+      ],
+      "smoothness": 0.12,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_clay",
+      "label": "Wash_clay",
+      "color": [
+        0.48776520187781053,
+        0.09626612306333969,
+        0.027755279978126032,
+        1
+      ],
+      "smoothness": 0.12,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_olive",
+      "label": "Wash_olive",
+      "color": [
+        0.2195197180748679,
+        0.23099812432326744,
+        0.07805658995810189,
+        1
+      ],
+      "smoothness": 0.1,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_flax",
+      "label": "Wash_flax",
+      "color": [
+        0.7592995506950911,
+        0.6186857274987796,
+        0.39408312608282897,
+        1
+      ],
+      "smoothness": 0.09,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_basin",
+      "label": "Wash_basin",
+      "color": [
+        0.0370285141619602,
+        0.1668722718907655,
+        0.1572807278900734,
+        1
+      ],
+      "smoothness": 0.58,
+      "metallic": 0.16,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_cream",
+      "label": "Wash_cream",
+      "color": [
+        0.8122414898984895,
+        0.744530171266715,
+        0.5417983559501369,
+        1
+      ],
+      "smoothness": 0.55,
+      "metallic": 0.04,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_ivory",
+      "label": "Wash_ivory",
+      "color": [
+        0.6054842999109072,
+        0.4647411349738896,
+        0.25084023643640047,
+        1
+      ],
+      "smoothness": 0.24,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_rating",
+      "label": "Wash_rating",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.32,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_salt",
+      "label": "Wash_salt",
+      "color": [
+        0.907547199521614,
+        0.8671355375209048,
+        0.7667436168621613,
+        1
+      ],
+      "smoothness": 0.16,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Wash_octagon",
+      "label": "Wash_octagon",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    }
+  ]
+}

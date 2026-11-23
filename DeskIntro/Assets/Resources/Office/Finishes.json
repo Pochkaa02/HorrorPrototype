@@ -1,0 +1,593 @@
+{
+  "finishes": [
+    {
+      "name": "Studysage",
+      "label": "Studysage",
+      "color": [
+        0.18698850875884424,
+        0.2120443975022877,
+        0.15105804687051058,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyink",
+      "label": "Studyink",
+      "color": [
+        0.025371276904734584,
+        0.016067700890886875,
+        0.013473396940142641,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studygold",
+      "label": "Studygold",
+      "color": [
+        0.7226724536002546,
+        0.4423229488192018,
+        0.12752977781342206,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyred",
+      "label": "Studyred",
+      "color": [
+        0.37867625092984036,
+        0.05284162552287903,
+        0.026548682828472916,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyteal",
+      "label": "Studyteal",
+      "color": [
+        0.04943345755590796,
+        0.1701383732233124,
+        0.1572807278900734,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studymilk",
+      "label": "Studymilk",
+      "color": [
+        0.8671355375209048,
+        0.7742273142184416,
+        0.5795466117825252,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyleaf",
+      "label": "Studyleaf",
+      "color": [
+        0.18014428915439032,
+        0.17677432164090326,
+        0.05284162552287903,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studysand",
+      "label": "Studysand",
+      "color": [
+        0.7969165429079781,
+        0.505432468828216,
+        0.22331040834112742,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyrust",
+      "label": "Studyrust",
+      "color": [
+        0.25084023643640047,
+        0.04943345755590796,
+        0.009021491898012131,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyblue",
+      "label": "Studyblue",
+      "color": [
+        0.025371276904734584,
+        0.08021925873621505,
+        0.17677432164090326,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyberry",
+      "label": "Studyberry",
+      "color": [
+        0.173439036332135,
+        0.00775102739766061,
+        0.0055217448502396585,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studymoss",
+      "label": "Studymoss",
+      "color": [
+        0.08690125178766034,
+        0.08690125178766034,
+        0.013473396940142641,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studywheat",
+      "label": "Studywheat",
+      "color": [
+        0.7742273142184416,
+        0.42590528570714575,
+        0.06190747560545576,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studysteel",
+      "label": "Studysteel",
+      "color": [
+        0.5295232224172772,
+        0.5731588750675233,
+        0.5731588750675233,
+        1
+      ],
+      "smoothness": 0.72,
+      "metallic": 0.58,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyiron",
+      "label": "Studyiron",
+      "color": [
+        0.05459227728176034,
+        0.042987010162657116,
+        0.03423020656508195,
+        1
+      ],
+      "smoothness": 0.31,
+      "metallic": 0.45,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studylamp",
+      "label": "Studylamp",
+      "color": [
+        1.0,
+        0.598941789493296,
+        0.2195197180748679,
+        1
+      ],
+      "smoothness": 0.57,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        1.12,
+        0.6708148042324916,
+        0.24586208424385206
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyoven",
+      "label": "Studyoven",
+      "color": [
+        0.013473396940142641,
+        0.026548682828472916,
+        0.03561436968491877,
+        1
+      ],
+      "smoothness": 0.86,
+      "metallic": 0.28,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studywalnut",
+      "label": "Studywalnut",
+      "color": [
+        0.18014428915439032,
+        0.05284162552287903,
+        0.017936433339950233,
+        1
+      ],
+      "smoothness": 0.37,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyrim",
+      "label": "Studyrim",
+      "color": [
+        0.31118049905798434,
+        0.12752977781342206,
+        0.051122050056493396,
+        1
+      ],
+      "smoothness": 0.45,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studybrass",
+      "label": "Studybrass",
+      "color": [
+        0.5479935021969718,
+        0.31118049905798434,
+        0.09151835299891949,
+        1
+      ],
+      "smoothness": 0.59,
+      "metallic": 0.56,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyvelour",
+      "label": "Studyvelour",
+      "color": [
+        0.08021925873621505,
+        0.08464151072542946,
+        0.03423020656508195,
+        1
+      ],
+      "smoothness": 0.06,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studypages",
+      "label": "Studypages",
+      "color": [
+        0.6940805197968822,
+        0.5668097348966382,
+        0.3203815487918104,
+        1
+      ],
+      "smoothness": 0.19,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyboy",
+      "label": "Studyboy",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.31,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyphoto",
+      "label": "Studyphoto",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.31,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyhide",
+      "label": "Studyhide",
+      "color": [
+        0.1904628788224093,
+        0.05284162552287903,
+        0.02201299491933654,
+        1
+      ],
+      "smoothness": 0.47,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studykilim",
+      "label": "Studykilim",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.08,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyinventory",
+      "label": "Studyinventory",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.15,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studycarton",
+      "label": "Studycarton",
+      "color": [
+        0.37867625092984036,
+        0.20109572962134564,
+        0.08690125178766034,
+        1
+      ],
+      "smoothness": 0.12,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studygreen",
+      "label": "Studygreen",
+      "color": [
+        0.004116177093282753,
+        0.07805658995810189,
+        0.06003160713631323,
+        1
+      ],
+      "smoothness": 0.65,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studytape",
+      "label": "Studytape",
+      "color": [
+        0.5113978188848795,
+        0.3157627437363971,
+        0.14497212559723088,
+        1
+      ],
+      "smoothness": 0.45,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Studyplaid",
+      "label": "Studyplaid",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.1,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    }
+  ]
+}

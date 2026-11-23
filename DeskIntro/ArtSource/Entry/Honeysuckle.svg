@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 512 512">
+<defs>
+<g id="leaf" fill="#666">
+<path d="M0 0 Q-20 -15 -9 -35 Q-6 -47 0 -58 Q9 -39 10 -30 Q17 -14 0 0Z"/>
+<path d="M0 0 Q1 -23 -1 -46" stroke="#ddd" stroke-width="1.7" fill="none"/>
+</g>
+<g id="flower">
+<g fill="#454545">
+<path d="M0 -4 C-26 -22 -12 -37 0 -24 C12 -37 26 -22 0 -4 M4 0 C22 -26 37 -12 24 0 C37 12 22 26 4 0 M0 4 C26 22 12 37 0 24 C-12 37 -26 22 0 4 M-4 0 C-22 26 -37 12 -24 0 C-37 -12 -22 -26 -4 0"/>
+<circle r="5"/>
+</g>
+</g>
+<g id="sprig">
+<path d="M0 0 Q-38 -19 -43 -54 T-87 -99 M-43 -54 Q-72 -55 -85 -32 Q-100 -18 -109 -34 Q-113 -46 -103 -45" stroke="#777" fill="none" stroke-width="2.8"/>
+<use xlink:href="#leaf" transform="translate(-30 -25) rotate(-77) scale(.72)"/>
+<use xlink:href="#leaf" transform="translate(-43 -51) rotate(23) scale(.65)"/>
+<use xlink:href="#leaf" transform="translate(-53 -80) rotate(-70) scale(.55)"/>
+<use xlink:href="#flower" transform="translate(-87 -99) scale(.54)"/>
+<circle fill="#555" cx="-103" cy="-45" r="3"/>
+</g>
+<g id="motif">
+<use xlink:href="#sprig"/><use xlink:href="#sprig" transform="scale(-1 1)"/>
+<use xlink:href="#sprig" transform="scale(1 -1)"/><use xlink:href="#sprig" transform="scale(-1 -1)"/>
+<use xlink:href="#flower"/>
+<use xlink:href="#leaf" transform="translate(0 -36) scale(.64)"/>
+<use xlink:href="#leaf" transform="translate(0 36) rotate(180) scale(.64)"/>
+</g></defs>
+<rect width="512" height="512" fill="white"/>
+<use xlink:href="#motif" transform="translate(128 128)"/><use xlink:href="#motif" transform="translate(384 384)"/>
+<use xlink:href="#flower" transform="translate(384 128) scale(.42)"/><use xlink:href="#flower" transform="translate(128 384) scale(.42)"/>
+</svg>
