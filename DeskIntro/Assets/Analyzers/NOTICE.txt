@@ -1,0 +1,8 @@
+Microsoft.Unity.Analyzers 1.28.0
+Source: https://www.nuget.org/packages/Microsoft.Unity.Analyzers/1.28.0
+Repository: https://github.com/microsoft/Microsoft.Unity.Analyzers
+License: MIT
+Installed from the official NuGet package; enabled through the RoslynAnalyzer asset label.
+
+Unity Test Framework 1.6.0 and Code Coverage 1.3.0 are used with Unity 6000.3.28f1.
+Embedded packages keep their original Unity license and notices.
