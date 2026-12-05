@@ -1,0 +1,78 @@
+{
+  "tests": {
+    "editmode": {
+      "total": "45",
+      "passed": "45",
+      "failed": "0",
+      "skipped": "0",
+      "duration": "1,3649863",
+      "end-time": "2026-12-28 11:09:03Z"
+    },
+    "playmode": {
+      "total": "7",
+      "passed": "7",
+      "failed": "0",
+      "skipped": "0",
+      "duration": "17,8872805",
+      "end-time": "2026-12-28 11:11:18Z"
+    }
+  },
+  "coverage": {
+    "available": true,
+    "percent": 75.4,
+    "scope": "All MotherHouse.Runtime; inactive game scripts are included.",
+    "covered_lines": 4239,
+    "coverable_lines": 5621,
+    "method_percent": 79.8,
+    "target_percent": 100,
+    "full_coverage_reached": false,
+    "classes": {
+      "CleaningProgress": 94.4,
+      "CleanupTrash": 0,
+      "DebrisSweep": 83.3,
+      "DeskComputer": 93.2,
+      "DeskDrawer": 98.6,
+      "DeskFreeWalk": 87.5,
+      "DeskInteraction": 35.7,
+      "DeskShulker": 0,
+      "DeskVhsEffect": 25.9,
+      "DeskWallPosters": 88.8,
+      "DownloadedHouseModels": 97.2,
+      "EpisodeAudio": 89.5,
+      "EpisodeCheckpoint": 100,
+      "EpisodeDirector": 88.9,
+      "EpisodeDoorRig": 100,
+      "EpisodeEntryMenu": 36.1,
+      "EpisodeProfiler": 88.2,
+      "EpisodeRuntimeProbe": 0,
+      "EpisodeSave": 80.7,
+      "EpisodeViewmodel": 92.2,
+      "HallArtDirection": 99.4,
+      "HouseArchitecture": 75.5,
+      "HouseBlockout": 100,
+      "HouseCleaningMission": 87.5,
+      "HouseCleaningTarget": 100,
+      "HouseContactShadows": 64.2,
+      "HouseDoorArt": 100,
+      "HouseInteriorLayout": 0,
+      "HouseInteriorPlacement": 0,
+      "HouseTravel": 94.4,
+      "IntroShot": 42,
+      "IntroSubtitles": 36.3,
+      "JsonCheckpointStorage": 90.3,
+      "OccludedWorldLabel": 0,
+      "PhoneNotifications": 81.4,
+      "PlatformCleanup": 0,
+      "RoomFurnishings": 98.2,
+      "StoryInventory": 95.8,
+      "WinterWindow": 99.1
+    }
+  },
+  "profile": {},
+  "analysis": {
+    "analyzer": "Microsoft.Unity.Analyzers 1.28.0",
+    "canary_detected": true,
+    "other_errors": [],
+    "report": "analysis.sarif"
+  }
+}

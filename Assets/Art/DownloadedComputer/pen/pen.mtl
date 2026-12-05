@@ -1,0 +1,66 @@
+# Blender 5.2.0 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl pen_body_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd pen_body_basecolor.jpg
+map_Pm pen_body_metallic-pen_body_roughness_metallic.jpg
+map_Pr pen_body_metallic-pen_body_roughness_roughness.jpg
+map_Bump -bm 1.000000 pen_body_normal.jpg
+
+newmtl pen_cap1_lid_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd pen_cap1_lid_basecolor.jpg
+map_Pm pen_cap1_lid_metallic-pen_cap1_lid_roughness_metallic.jpg
+map_Pr pen_cap1_lid_metallic-pen_cap1_lid_roughness_roughness.jpg
+map_Bump -bm 1.000000 pen_cap1_lid_normal.jpg
+
+newmtl pen_cap2_lid_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd pen_cap2_lid_basecolor.jpg
+map_Pm pen_cap2_lid_metallic-pen_cap2_lid_roughness_metallic.jpg
+map_Pr pen_cap2_lid_metallic-pen_cap2_lid_roughness_roughness.jpg
+map_Bump -bm 1.000000 pen_cap2_lid_normal.jpg
+
+newmtl pen_click_key_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd pen_click_key_basecolor.jpg
+map_Pr pen_click_key_metallic-pen_click_key_roughness_roughness.jpg
+map_Bump -bm 1.000000 pen_click_key_normal.jpg

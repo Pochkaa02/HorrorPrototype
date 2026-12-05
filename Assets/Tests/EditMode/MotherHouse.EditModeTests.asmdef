@@ -1,0 +1,16 @@
+{
+  "name": "MotherHouse.EditModeTests",
+  "rootNamespace": "",
+  "references": [
+    "MotherHouse.Runtime"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}
