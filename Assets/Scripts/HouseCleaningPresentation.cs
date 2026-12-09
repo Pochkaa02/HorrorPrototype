@@ -116,7 +116,7 @@ public sealed partial class HouseCleaningMission
     void BuildCleaning()
     {
         Physics.SyncTransforms();
-        Vector3[] positions = {new Vector3(-.8f, 0, -3.5f), new Vector3(-1.1f, 0, -.8f), new Vector3(-3f, 0, -4.4f), new Vector3(-5.8f, 0, -1.4f), new Vector3(-3.81f, 0, 1.28f), new Vector3(-3.09f, 0, 4.32f), new Vector3(-1.1f, 0, 5.1f), new Vector3(1.5f, 0, 3.65f), new Vector3(1.8f, 0, 1.35f), new Vector3(1.8f, 0, 0), new Vector3(4.49f, 0, .53f), new Vector3(5.6f, 0, 3.31f), new Vector3(5f, 0, -3.8f)};
+        Vector3[] positions = {new Vector3(-.8f, 0, -3.5f), new Vector3(-1.1f, 0, -.8f), new Vector3(-3.07f, 0, -3.69f), new Vector3(-5.8f, 0, -1.4f), new Vector3(-3.81f, 0, 1.28f), new Vector3(-3.09f, 0, 4.32f), new Vector3(-1.1f, 0, 5.1f), new Vector3(1.5f, 0, 3.65f), new Vector3(1.8f, 0, 1.35f), new Vector3(1.8f, 0, 0), new Vector3(4.49f, 0, .53f), new Vector3(5.6f, 0, 3.31f), new Vector3(5f, 0, -3.8f)};
         for (int i = 0; i < positions.Length; i++)
         {
             Vector3 paperPosition = positions[i];
@@ -262,22 +262,31 @@ public sealed partial class HouseCleaningMission
     {
         get
         {
-            if (Ended)
-                return "Вступление завершено";
-            if (Director != null && Director.EndingStarted)
-                return "Прислушайтесь…";
-            if (!DoorUnlocked)
-                return "Открыть мамин дом";
-            if (!cellarUnlocked && cellarKeyTaken) return "Отпереть дверь подвала";
-            if (!cellarKeyTaken && cellarDoorTried) return "Поискать ключ среди писем в столовой";
-            if (!boxExamined && !HasBroom && !HasMop)
-                return transform.position.y < -1 ? "Осмотреть шкатулку" : "Осмотреть дом и спуститься в подвал";
-            if (!HasBroom || !HasMop)
-                return "Найти веник и швабру в подсобке";
-            if (CleaningComplete && Director.EventMask == 31)
-                return "Вернуть инструменты в подсобку";
+            if (Ended) return "Конец";
+            if (Director != null && Director.EndingStarted) return "Прислушайтесь…";
+            if (!DoorUnlocked) return "Открыть мамин дом";
+            if (!MirrorSeen) return "Проверить зеркало в туалете у лестницы";
+            if (!boxExamined || (DiaryRead && !BoxWound))
+            {
+                if (cellarMailMoved && !cellarKeyTaken) return "Взять ключ из блюдца";
+                if (!cellarKeyTaken && cellarDoorTried) return "Сдвинуть письма на столе в столовой";
+                if (!cellarUnlocked) return cellarKeyTaken ? "Отпереть дверь подвала" : "Проверить дверь подвала в холле";
+                if (BoxUnlocked) return "Завести шкатулку в подвале";
+                return DiaryRead ? "Открыть шкатулку в подвале" : "Осмотреть шкатулку в подвале";
+            }
+            if (!DiaryRead) return "Найти дневник у кровати в спальне";
+            if (ToolsReturned) return "Вернуться к зеркалу у лестницы";
+            if (!HasBroom || !HasMop) return "Взять веник и швабру в подсобке";
+            if (CanReturnTools) return "Вернуть инструменты в подсобку";
             if (CleaningComplete)
-                return "Осмотрите прихожую. В доме что-то слышно.";
+            {
+                if (Director.EventMask == 3) return "Выйти в холл и отойти от подсобки";
+                if (Director.EventMask == 7) return "Отойти от кресла и посмотреть на кухню";
+                if (Director.EventMask == 15) return "Повернуться спиной ко входной двери";
+                return "Остановитесь в холле. Прислушайтесь.";
+            }
+            if (targets.Exists(t => !t.Collected && t.Id.StartsWith("trace-", System.StringComparison.Ordinal)))
+                return "Стереть мокрые следы у входа";
             return "Подготовить дом к продаже";
         }
     }
@@ -303,11 +312,15 @@ public sealed partial class HouseCleaningMission
             case HouseCleaningKind.CellarKey:
                 return "E  ·  взять ключ от подвала";
             case HouseCleaningKind.MusicBox:
-                return "E  ·  осмотреть шкатулку";
+                return BoxWound ? "E  ·  прислушаться" : "E  ·  осмотреть шкатулку";
+            case HouseCleaningKind.Diary:
+                return "E  ·  прочитать дневник Марты";
+            case HouseCleaningKind.Mirror:
+                return MirrorSeen ? "E  ·  посмотреть в зеркало" : "E  ·  отодвинуть ткань";
             case HouseCleaningKind.Note:
                 return "E  ·  прочитать записку";
             case HouseCleaningKind.ToolRack:
-                return CleaningComplete && Director.EventMask == 31 ? "E  ·  поставить инструменты на место" : "";
+                return CanReturnTools ? "E  ·  поставить инструменты на место" : "";
             default:
                 return !HasBroom || !HasMop ? "Сначала найдите инструменты" : hovered.Kind == HouseCleaningKind.Rubbish ? "E  ·  подобрать бумагу" : hovered.Kind == HouseCleaningKind.Debris ? "Удерживайте E  ·  подмести" : "Удерживайте E  ·  оттереть пятно";
         }
@@ -338,6 +351,25 @@ public sealed partial class HouseCleaningMission
         GUI.color = previous;
     }
 
+    GUIStyle diaryText, diaryHead, diaryDate;
+    void DrawDiary(float width)
+    {
+        Color ink = new Color(.16f, .105f, .064f);
+        diaryText ??= new GUIStyle(body) {fontSize = 21, normal = {textColor = ink}};
+        diaryHead ??= new GUIStyle(small) {fontSize = 16, normal = {textColor = ink}};
+        diaryDate ??= new GUIStyle(title) {normal = {textColor = new Color(.42f, .16f, .095f)}};
+        float left = width * .5f - 358;
+        Box(new Rect(0, 0, width, 900), new Color(.004f, .004f, .004f, .81f));
+        Box(new Rect(left + 8, 82, 716, 721), new Color(.29f, .21f, .125f));
+        Box(new Rect(left, 76, 716, 718), new Color(.84f, .766f, .627f));
+        Box(new Rect(left + 40, 76, 1, 718), new Color(.57f, .27f, .19f, .6f));
+        GUI.Label(new Rect(left + 68, 120, 600, 32), "ИЗ ДНЕВНИКА МАРТЫ", diaryHead);
+        GUI.Label(new Rect(left + 68, 154, 600, 55), "3 ноября", diaryDate);
+        Box(new Rect(left + 68, 217, 578, 1), new Color(.33f, .24f, .15f, .55f));
+        GUI.Label(new Rect(left + 68, 238, 582, 525), reading.Description, diaryText);
+        GUI.Label(new Rect(left, 817, 716, 38), "E / ESC  ·  отложить листок", hint);
+    }
+
     void OnGUI()
     {
         if (!initialized)
@@ -347,16 +379,24 @@ public sealed partial class HouseCleaningMission
         float scale = Screen.height / 900f;
         float width = Screen.width / scale;
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
-        if (!Ended)
+        if (!Ended && !ReadingNote && !Paused)
         {
-            Box(new Rect(26, 25, 500, 112), new Color(.025f, .025f, .022f, .78f));
-            GUI.Label(new Rect(42, 36, 470, 25), "MOTHER HOUSE  /  ВЕЧЕР", small);
-            GUI.Label(new Rect(42, 62, 470, 35), Objective, body);
+            Box(new Rect(26, 25, 565, 112), new Color(.025f, .025f, .022f, .78f));
+            Box(new Rect(26, 25, 3, 112), new Color(.72f, .56f, .34f));
+            GUI.Label(new Rect(42, 36, 520, 25), ToolsReturned ? "MOTHER HOUSE  /  НОЧЬ" : "MOTHER HOUSE  /  ВЕЧЕР", small);
+            GUI.Label(new Rect(42, 62, 537, 39), Objective, body);
             string counters = HasBroom && HasMop ? $"Бумага {CleanedRubbish}/{TotalRubbish}    Сор {CleanedDebris}/{TotalDebris}    Пятна {CleanedDust}/{TotalDust}" : $"Веник: {(HasBroom ? "взят" : "—")}    Швабра: {(HasMop ? "взята" : "—")}";
-            if (boxExamined || HasBroom || HasMop) GUI.Label(new Rect(42, 103, 470, 28), counters, small);
-            if (!Paused && !ReadingNote && !Director.EndingStarted)
+            if (!Director.EndingStarted)
+            {
+                string extra = ToolsReturned ? "" : BoxWound || HasBroom || HasMop ? counters :
+                    DiaryRead ? "Дневник   /   3 ноября" : "";
+                GUI.Label(new Rect(42, 102, 360, 28), extra, small);
+                GUI.Label(new Rect(413, 102, 170, 28), "Q  ·  путь к цели", small);
+            }
+            if (!Director.EndingStarted)
             {
                 Box(new Rect(width / 2 - 2, 448, 4, 4), hovered != null ? new Color(.9f, .78f, .5f, .9f) : new Color(1, 1, 1, .5f));
+                DrawGuidance(width);
                 string text = Hint();
                 if (!string.IsNullOrEmpty(text))
                 {
@@ -372,27 +412,31 @@ public sealed partial class HouseCleaningMission
             }
 
             if (Time.unscaledTime < captionUntil)
-                GUI.Label(new Rect(width / 2 - 430, 790, 860, 65), caption, hint);
+            {
+                Box(new Rect(width / 2 - 445, 775, 890, 79), new Color(.018f, .017f, .015f, .75f));
+                GUI.Label(new Rect(width / 2 - 430, 782, 860, 65), caption, hint);
+            }
             if (Time.unscaledTime < saveNoticeUntil)
-                GUI.Label(new Rect(width - 230, 860, 200, 25), saveNotice, small);
+                GUI.Label(new Rect(width - 250, 860, 240, 30), saveNotice, small);
         }
 
-        if (ReadingNote && reading.Kind == HouseCleaningKind.MusicBox)
+        if (ReadingNote && !Paused)
         {
-            Box(new Rect(width / 2 - 360, 676, 720, 174), new Color(.04f,.035f,.03f,.87f));
-            GUI.Label(new Rect(width / 2 - 335, 689, 670, 26), "МУЗЫКАЛЬНАЯ ШКАТУЛКА", small);
-            GUI.Label(new Rect(width / 2 - 335, 724, 670, 85), reading.Description, body);
-            GUI.Label(new Rect(width / 2 - 335, 818, 670, 26), "E / ESC  ·  закончить осмотр", small);
-        }
-        else if (ReadingNote)
-        {
-            Box(new Rect(0, 0, width, 900), new Color(0, 0, 0, .8f));
-            Box(new Rect(width / 2 - 300, 150, 600, 580), new Color(.16f, .15f, .12f, .98f));
-            GUI.Label(new Rect(width / 2 - 260, 185, 520, 48), "ЗАПИСКА", title);
-            GUI.Label(new Rect(width / 2 - 260, 255, 520, 380), reading.Description, body);
-            GUI.Label(new Rect(width / 2 - 260, 666, 520, 36), "E / ESC  ·  закончить осмотр", small);
+            if (reading.Kind == HouseCleaningKind.MusicBox) DrawBoxUI();
+            else if (reading.Kind == HouseCleaningKind.Mirror)
+            {
+                if (!InFinalMirror && inspectionTime >= .95f)
+                {
+                    Box(new Rect(width / 2 - 256, 793, 512, 53), new Color(.02f, .02f, .019f, .84f));
+                    GUI.Label(new Rect(width / 2 - 254, 802, 508, 34), "E / ESC  ·  отойти от зеркала", hint);
+                }
+            }
+            else DrawDiary(width);
         }
 
+        float black = Ended ? 1 : Director.Blackout;
+        if (black > 0)
+            Box(new Rect(0, 0, width, 900), new Color(0, 0, 0, black));
         if (Paused)
         {
             Box(new Rect(0, 0, width, 900), new Color(.01f, .012f, .014f, .92f));
@@ -413,18 +457,29 @@ public sealed partial class HouseCleaningMission
                 }
             }
 
-            GUI.Label(new Rect(width / 2 - 170, 550, 400, 90), "WASD — ходьба · Shift — бег\nE — взаимодействие · Esc — пауза", small);
+            if (Time.unscaledTime < saveNoticeUntil)
+                GUI.Label(new Rect(width / 2 - 170, 635, 400, 40), saveNotice, small);
+            GUI.Label(new Rect(width / 2 - 170, 550, 400, 90), "WASD — ходьба · Shift — бег\nE — взаимодействие · Esc — пауза\nУдерживайте Q, чтобы увидеть путь", small);
         }
 
-        float black = Ended ? 1 : Director.Blackout;
-        if (black > 0)
-            Box(new Rect(0, 0, width, 900), new Color(0, 0, 0, black));
         if (Ended)
         {
-            GUI.Label(new Rect(width / 2 - 240, 350, 520, 70), "Кто-то вошёл в дом.", title);
-            GUI.Label(new Rect(width / 2 - 240, 425, 520, 40), "КОНЕЦ ВСТУПЛЕНИЯ", small);
-            if (GUI.Button(new Rect(width / 2 - 170, 540, 340, 45), "Новая игра", button))
+            float x = width * .5f;
+            GUI.Label(new Rect(x - 230, 250, 500, 35), "ДОМ МАТЕРИ    /    01:30", small);
+            Box(new Rect(x - 230, 294, 460, 1), new Color(.58f, .44f, .29f));
+            GUI.Label(new Rect(x - 230, 323, 510, 110), "Утром риелтору позвонил Эван.\nПопросил снять дом с продажи.", body);
+            GUI.Label(new Rect(x - 230, 438, 520, 60), "«Мама передумала».", title);
+            GUI.Label(new Rect(x - 230, 517, 500, 35), "КОНЕЦ    /    MOTHER HOUSE", small);
+            if (GUI.Button(new Rect(x - 230, 605, 220, 45), "Новая игра", button))
                 EpisodeEntryMenu.Restart();
+            if (GUI.Button(new Rect(x + 10, 605, 220, 45), "Выход", button))
+            {
+#if UNITY_EDITOR
+                UnityEditor.EditorApplication.isPlaying = false;
+#else
+                Application.Quit();
+#endif
+            }
         }
 
         GUI.matrix = previous;

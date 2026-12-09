@@ -34,13 +34,13 @@ public sealed class CheckpointStorageTests
     {
         string previousDirectory = Path.Combine(directory, "previous");
         var previous = new JsonCheckpointStorage(previousDirectory);
-        Assert.That(previous.Write(new EpisodeCheckpoint{playSeconds = 23, boxExamined = true}), Is.True);
+        Assert.That(previous.Write(new EpisodeCheckpoint{playSeconds = 23, diaryRead = true}), Is.True);
         Assert.That(previous.Write(new EpisodeCheckpoint{playSeconds = 40}), Is.True);
         File.WriteAllText(previous.FilePath, "{broken");
         Assert.That(storage.ImportOnce(previousDirectory), Is.True);
         Assert.That(storage.Load(out var imported), Is.True);
         Assert.That(imported.playSeconds, Is.EqualTo(23));
-        Assert.That(imported.boxExamined, Is.True);
+        Assert.That(imported.diaryRead, Is.True);
         Assert.That(File.ReadAllText(previous.FilePath), Is.EqualTo("{broken"));
         storage.Delete();
         var restarted = new JsonCheckpointStorage(directory);

@@ -14,7 +14,9 @@ public enum HouseCleaningKind
     CellarDoor,
     CellarMail,
     CellarKey,
-    MusicBox
+    MusicBox,
+    Mirror,
+    Diary
 }
 
 public sealed class HouseCleaningTarget : MonoBehaviour

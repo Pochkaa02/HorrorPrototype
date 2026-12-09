@@ -7,18 +7,6 @@ public sealed partial class HouseCleaningMission
     [SerializeField] BoxCollider cellarStool;
     Vector3 seatedViewPosition;
     Quaternion seatedViewRotation;
-    void FinishInspection()
-    {
-        if (reading.Kind == HouseCleaningKind.MusicBox)
-        {
-            view.transform.localPosition = seatedViewPosition;
-            view.transform.localRotation = seatedViewRotation;
-        }
-
-        reading = null;
-        walk?.SetCursorLocked(true);
-    }
-
     void BuildCellar()
     {
         var room = new GameObject("Cellar").transform;

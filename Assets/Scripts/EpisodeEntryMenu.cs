@@ -79,7 +79,7 @@ public sealed class EpisodeEntryMenu : MonoBehaviour
         GUI.color = old;
         float x = Screen.width / 2f - 190, y = Screen.height / 2f - 150;
         GUI.Label(new Rect(x, y, 380, 65), Application.productName.ToUpperInvariant(), title);
-        GUI.Label(new Rect(x, y + 60, 380, 45), "Сохранённая игра", text);
+        GUI.Label(new Rect(x, y + 60, 380, 45), "Бета-версия  /  Сохранённая игра", text);
         if (GUI.Button(new Rect(x, y + 130, 380, 55), "Продолжить", button))
         {
             ContinueSaved();

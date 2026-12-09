@@ -5,25 +5,25 @@
       "passed": "45",
       "failed": "0",
       "skipped": "0",
-      "duration": "1,3649863",
-      "end-time": "2026-12-28 11:09:03Z"
+      "duration": "0,3485402",
+      "end-time": "2026-12-28 11:04:17Z"
     },
     "playmode": {
-      "total": "7",
-      "passed": "7",
+      "total": "11",
+      "passed": "11",
       "failed": "0",
       "skipped": "0",
-      "duration": "17,8872805",
-      "end-time": "2026-12-28 11:11:18Z"
+      "duration": "27,7836571",
+      "end-time": "2026-12-28 11:05:21Z"
     }
   },
   "coverage": {
     "available": true,
-    "percent": 75.4,
+    "percent": 73.5,
     "scope": "All MotherHouse.Runtime; inactive game scripts are included.",
-    "covered_lines": 4239,
-    "coverable_lines": 5621,
-    "method_percent": 79.8,
+    "covered_lines": 4941,
+    "coverable_lines": 6716,
+    "method_percent": 80.1,
     "target_percent": 100,
     "full_coverage_reached": false,
     "classes": {
@@ -38,10 +38,10 @@
       "DeskVhsEffect": 25.9,
       "DeskWallPosters": 88.8,
       "DownloadedHouseModels": 97.2,
-      "EpisodeAudio": 89.5,
+      "EpisodeAudio": 90,
       "EpisodeCheckpoint": 100,
-      "EpisodeDirector": 88.9,
-      "EpisodeDoorRig": 100,
+      "EpisodeDirector": 92.6,
+      "EpisodeDoorRig": 94.3,
       "EpisodeEntryMenu": 36.1,
       "EpisodeProfiler": 88.2,
       "EpisodeRuntimeProbe": 0,
@@ -50,7 +50,7 @@
       "HallArtDirection": 99.4,
       "HouseArchitecture": 75.5,
       "HouseBlockout": 100,
-      "HouseCleaningMission": 87.5,
+      "HouseCleaningMission": 82.2,
       "HouseCleaningTarget": 100,
       "HouseContactShadows": 64.2,
       "HouseDoorArt": 100,
@@ -63,12 +63,19 @@
       "OccludedWorldLabel": 0,
       "PhoneNotifications": 81.4,
       "PlatformCleanup": 0,
-      "RoomFurnishings": 98.2,
+      "RoomFurnishings": 94.6,
       "StoryInventory": 95.8,
-      "WinterWindow": 99.1
+      "WinterWindow": 97.6
     }
   },
-  "profile": {},
+  "profile": {
+    "frames": 300,
+    "editor_measurement": true,
+    "main_thread_counter_available": true,
+    "memory_counter_available": true,
+    "median_frame_ms": 0.31419360637664795,
+    "p95_frame_ms": 0.7578940391540527
+  },
   "analysis": {
     "analyzer": "Microsoft.Unity.Analyzers 1.28.0",
     "canary_detected": true,

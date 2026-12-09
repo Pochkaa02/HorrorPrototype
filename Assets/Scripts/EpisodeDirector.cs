@@ -6,6 +6,7 @@ public sealed class EpisodeDirector : MonoBehaviour
     HouseCleaningMission mission;
     Camera view;
     EpisodeAudio episodeAudio;
+    static readonly int[] Thresholds = {2, 6, 12, 20, 28};
     float quietSeconds, sinceEvent = 18, endingClock;
     Vector3 previousPosition;
     Transform chair;
@@ -32,8 +33,10 @@ public sealed class EpisodeDirector : MonoBehaviour
     {
         get
         {
+            if (mission != null && mission.StoryTension > 0) return mission.StoryTension;
             if (EndingStarted)
-                return Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.6f, 5.1f, endingClock)) * (1 - Blackout);
+                return Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.6f, 5.1f, endingClock))
+                    * (1 - Mathf.InverseLerp(5.3f, EntranceDuration, endingClock));
 
             // Трубы остаются бытовым звуком. Остальные события дают короткий импульс.
             float peak = EventMask switch
@@ -51,7 +54,9 @@ public sealed class EpisodeDirector : MonoBehaviour
     }
 
     public float EndingSeconds => endingClock;
-    public float Blackout => EndingStarted ? Mathf.InverseLerp(7.5f, 9.5f, endingClock) : 0;
+    const float EntranceDuration = 7.5f;
+    public bool IntruderInside => endingClock >= EntranceDuration;
+    public float Blackout => mission != null ? mission.StoryBlackout : 0;
     public void Initialize(HouseCleaningMission owner, int savedEvents = 0, bool returned = false, float endingSeconds = 0)
     {
         mission = owner;
@@ -61,8 +66,8 @@ public sealed class EpisodeDirector : MonoBehaviour
         sinceEvent = 18;
         VisionTime = 0;
         previousPosition = transform.position;
-        EndingStarted = returned;
-        endingClock = endingSeconds;
+        endingClock = returned ? Mathf.Min(endingSeconds, EntranceDuration) : 0;
+        EndingStarted = returned && !IntruderInside;
         chair = owner.MarthaChair;
         player = owner.GetComponentInParent<CharacterController>();
         chairBody = chair == null ? null : chair.GetComponent<BoxCollider>();
@@ -108,9 +113,10 @@ public sealed class EpisodeDirector : MonoBehaviour
 
     public void Advance(float dt)
     {
-        if (mission == null || mission.Paused || mission.ReadingNote || mission.Ended)
-            return;
+        if (mission == null || mission.Paused || mission.Ended) return;
+        if (mission.ReadingNote && !mission.InFinalMirror) return;
         VisionTime += Mathf.Max(0, dt);
+        if (mission.InFinalMirror || IntruderInside) return;
         if (EndingStarted)
         {
             Ending(dt);
@@ -123,8 +129,8 @@ public sealed class EpisodeDirector : MonoBehaviour
         quietSeconds = distance < .015f ? quietSeconds + dt : 0;
         int count = mission.CleanedCount;
         int next = (EventMask & 1) == 0 ? 0 : (EventMask & 2) == 0 ? 1 : (EventMask & 4) == 0 ? 2 : (EventMask & 8) == 0 ? 3 : (EventMask & 16) == 0 ? 4 : -1;
-        int[] thresholds = {2, 6, 12, 20, 28};
-        if (next < 0 || count < thresholds[next] || sinceEvent < 12)
+        if (mission.StoryBusy || transform.position.y < .5f) return;
+        if (next < 0 || count < Thresholds[next] || sinceEvent < (mission.CleaningComplete ? 4f : 12f))
             return;
         if (next == 1 && quietSeconds < 1.1f)
             return;
@@ -172,7 +178,7 @@ public sealed class EpisodeDirector : MonoBehaviour
     {
         for (int i = 0; i < 4; i++)
         {
-            while (mission.Paused)
+            while (mission.Paused || mission.ReadingNote)
                 yield return null;
             episodeAudio.Cue("wood", new Vector3(1.2f + i * .25f, 4.5f, 4.7f - i * .4f), .4f, .82f + i * .03f);
             yield return new WaitForSeconds(.62f);
@@ -181,7 +187,7 @@ public sealed class EpisodeDirector : MonoBehaviour
 
     public void StartEnding()
     {
-        if (EndingStarted)
+        if (EndingStarted || IntruderInside)
             return;
         EndingStarted = true;
         endingClock = 0;
@@ -207,10 +213,16 @@ public sealed class EpisodeDirector : MonoBehaviour
         if (before < 5 && endingClock >= 5)
         {
             episodeAudio.Cue("wood", new Vector3(-.9f, 1.3f, -4.5f), .48f, .6f);
-            mission.FrontDoor.Ajar(.13f);
+            mission.FrontDoor.Set(true);
         }
 
-        if (endingClock >= 10)
-            mission.FinishEpisode();
+        if (endingClock >= EntranceDuration)
+        {
+            endingClock = EntranceDuration;
+            EndingStarted = false;
+            episodeAudio.Cue("glass", new Vector3(-.2f, 1.5f, 4.99f), .46f, .72f);
+            mission.Caption("Стекло звякнуло за дверью у лестницы. Там же никого не было.", 6);
+            mission.SaveNow();
+        }
     }
 }

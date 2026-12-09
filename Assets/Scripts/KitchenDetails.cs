@@ -3,6 +3,22 @@ using UnityEngine.Rendering;
 
 public sealed partial class HouseCleaningMission
 {
+    // Один меш содержит отделку нескольких рядов шкафов, объединённую по материалу.
+    void ShiftCabinetTrim(MeshFilter filter, Bounds movingRun, Vector3 offset)
+    {
+        var mesh = Instantiate(filter.sharedMesh);
+        var vertices = mesh.vertices;
+        var localOffset = filter.transform.InverseTransformVector(offset);
+        for (int i = 0; i < vertices.Length; i++)
+            if (movingRun.Contains(filter.transform.TransformPoint(vertices[i])))
+                vertices[i] += localOffset;
+
+        mesh.vertices = vertices;
+        mesh.RecalculateBounds();
+        filter.sharedMesh = mesh;
+        meshes.Add(mesh);
+    }
+
     void BuildKitchenDetails(Transform kitchen)
     {
         var details = Instantiate(Resources.Load<GameObject>(KitchenSetFolder + "Details"), root.transform, false).transform;
@@ -21,8 +37,8 @@ public sealed partial class HouseCleaningMission
         // Рабочая поверхность под часами заканчивается перед плитой.
         AlongWall("Kitchen base cabinet south", 5.24f);
         AlongWall("South kitchen counter", 5.24f);
-        AlongWall("Kitchen base cabinet north", 5.84f);
-        AlongWall("North kitchen counter", 5.84f);
+        var endCabinet = AlongWall("Kitchen base cabinet north", 5.84f);
+        var endCounter = AlongWall("North kitchen counter", 5.84f);
         OnCounter("Worn wooden cutting board", 5.81f, -.44f, 81);
         OnCounter("Dining table pitcher", 5.49f, -.62f, 26);
         OnCounter("Large kitchen tin", 5.13f, -.64f, 5);
@@ -50,6 +66,43 @@ public sealed partial class HouseCleaningMission
         kitchen.Find("Milk glass dining pendant").gameObject.SetActive(false);
         var joinery = Instantiate(Resources.Load<GameObject>(KitchenSetFolder + "Joinery"), kitchen, false);
         ApplyKitchenMaterials(joinery.transform, "Joinery");
+        // Сдвигаем нижний ряд вдоль стены вместе с техникой и утварью.
+        var lowerRunOffset = Vector3.forward * .12f;
+        string[] lowerRun =
+        {
+            "Kitchen base cabinet south", "Kitchen sink cabinet", "Kitchen base cabinet north",
+            "South kitchen counter", "Counter with sink cutout", "North kitchen counter",
+            "Chrome sink faucet", "Stainless steel sink", "Sink drain plug", "Mug left in the sink",
+            "Draining rack", "First plate in the rack", "Second plate in the rack",
+            "Used drinking glass", "Second drinking glass", "Ceramic utensil holder",
+            "Timber utensil 1", "Timber utensil 2", "Timber utensil 3",
+            "Worn wooden cutting board", "Spoon on the cutting board", "Small paper carton",
+            "Vintage electric stove", "Blue enamel saucepan", "Old metal kettle"
+        };
+        var movingRun = kitchen.Find("Counter with sink cutout").GetComponent<MeshRenderer>().bounds;
+        movingRun.Encapsulate(kitchen.Find("Kitchen base cabinet south").GetComponent<MeshRenderer>().bounds);
+        movingRun.Encapsulate(kitchen.Find("Kitchen base cabinet north").GetComponent<MeshRenderer>().bounds);
+        // Небольшой запас под ручки, выступающие за корпус.
+        movingRun.Expand(.08f);
+        foreach (var name in lowerRun)
+            kitchen.Find(name).position += lowerRunOffset;
+
+        details.Find("PropSinkSet").position += lowerRunOffset;
+        details.Find("PropDishLiquid").position += lowerRunOffset;
+        foreach (Transform piece in joinery.transform)
+        {
+            if (piece.name.StartsWith("CedarPlus Joinery ", System.StringComparison.Ordinal))
+                ShiftCabinetTrim(piece.GetComponent<MeshFilter>(), movingRun, lowerRunOffset);
+            else if (piece.name.StartsWith("CedarPlus Range ", System.StringComparison.Ordinal)
+                || piece.name.StartsWith("CedarPlus Sink ", System.StringComparison.Ordinal)
+                || piece.name.StartsWith("CedarPlus Enamel kettle ", System.StringComparison.Ordinal)
+                || piece.name.StartsWith("CedarPlus Tea towel ", System.StringComparison.Ordinal))
+                piece.position += lowerRunOffset;
+        }
+
+        var stove = kitchen.Find("Vintage electric stove").GetComponent<MeshRenderer>().bounds;
+        FillCorner(endCabinet, stove, "Corner base cabinet");
+        FillCorner(endCounter, stove, "Corner countertop");
         foreach (var renderer in joinery.GetComponentsInChildren<MeshRenderer>())
             if (renderer.name.StartsWith("CedarPlus Pleated glass pendant", System.StringComparison.Ordinal))
                 renderer.shadowCastingMode = ShadowCastingMode.Off;
@@ -61,15 +114,15 @@ public sealed partial class HouseCleaningMission
         blocker.center = binBounds.center;
         blocker.size = binBounds.size;
 
-        SurfaceMark("WaterMarks", new Vector3(6.308f, 1.0304f, 1.66f), .17f, .14f);
-        SurfaceMark("WaterMarks", new Vector3(6.283f, 1.0304f, .909f), .14f, .15f);
+        SurfaceMark("WaterMarks", new Vector3(6.308f, 1.0304f, 1.66f) + lowerRunOffset, .17f, .14f);
+        SurfaceMark("WaterMarks", new Vector3(6.283f, 1.0304f, .909f) + lowerRunOffset, .14f, .15f);
         SurfaceMark("Scuffs", new Vector3(4.94f, .1305f, 1.85f), .5f, .81f);
         SurfaceMark("Scuffs", new Vector3(4.12f, .1305f, -.33f), .62f, .74f);
         SurfaceMark("Scuffs", new Vector3(3.62f, 1.0305f, 1.46f), .31f, .38f);
 
         Audio.KitchenLoop(details, "ClockTick", new Vector3(5.73f, 2.02f, -.74f), .16f, 4.4f);
         Audio.KitchenLoop(details, "Compressor", new Vector3(3.68f, .47f, -.29f), .075f, 3.8f);
-        Audio.KitchenLoop(details, "SinkDrops", new Vector3(6.52f, 1f, 1.30f), .24f, 4.8f);
+        Audio.KitchenLoop(details, "SinkDrops", new Vector3(6.52f, 1f, 1.30f) + lowerRunOffset, .24f, 4.8f);
 
         void Place(string model, float x, float y, float z, float yaw)
         {
@@ -90,13 +143,34 @@ public sealed partial class HouseCleaningMission
             item.position += normal * (wall + .0075f - Vector3.Dot(frame.bounds.center, normal));
         }
 
-        void AlongWall(string model, float x)
+        Transform AlongWall(string model, float x)
         {
             var copy = Instantiate(kitchen.Find(model), details, false);
             copy.name = "South wall " + model;
             var bounds = copy.GetComponent<MeshRenderer>().bounds;
             copy.RotateAround(bounds.center, Vector3.up, 90);
             copy.position += new Vector3(x, bounds.center.y, -.79f + bounds.extents.x) - bounds.center;
+            return copy;
+        }
+
+        void FillCorner(Transform endModule, Bounds stove, string name)
+        {
+            const float stoveClearance = .025f;
+            var bounds = endModule.GetComponent<MeshRenderer>().bounds;
+            float left = bounds.max.x;
+            float right = stove.max.x;
+            float back = bounds.min.z;
+            float front = Mathf.Min(bounds.max.z, stove.min.z - stoveClearance);
+            if (right <= left || front <= back)
+                return;
+
+            var corner = new GameObject(name).transform;
+            corner.SetParent(details, false);
+            corner.SetPositionAndRotation(bounds.center, Quaternion.identity);
+            Instantiate(endModule, corner, true);
+            corner.localScale = new Vector3(
+                (right - left) / bounds.size.x, 1f, (front - back) / bounds.size.z);
+            corner.position = new Vector3((left + right) * .5f, bounds.center.y, (back + front) * .5f);
         }
 
         void OnCounter(string model, float x, float z, float yaw)

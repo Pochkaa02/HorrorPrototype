@@ -21,6 +21,7 @@ public sealed class EpisodeAudio : MonoBehaviour
         clips["tile"] = Resources.Load<AudioClip>("EpisodeAudio/footstep_concrete_000");
         clips["wood"] = Resources.Load<AudioClip>("EpisodeAudio/impactWood_heavy_000");
         clips["pipe"] = Resources.Load<AudioClip>("EpisodeAudio/impactMetal_medium_000");
+        clips["glass"] = Resources.Load<AudioClip>("EpisodeAudio/impactGlass_heavy_000");
         clips["key"] = Resources.Load<AudioClip>("EpisodeAudio/impactMetal_medium_002");
         clips["paper"] = Noise("Paper rustle", .5f, 0);
         clips["sweep"] = Noise("Dry bristle stroke", .85f, 1);

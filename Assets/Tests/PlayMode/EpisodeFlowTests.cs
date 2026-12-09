@@ -61,8 +61,8 @@ public sealed class EpisodeFlowTests
     static List<Vector3> CheckReachable(HouseCleaningMission mission, CharacterController player)
     {
         Physics.SyncTransforms();
-        const float step = .2f;
-        const int size = 87;
+        const float step = .05f;
+        const int size = 345;
         var visited = new HashSet<Vector2Int>();
         var queue = new Queue<Vector2Int>();
         Vector2Int Grid(Vector3 p) => new Vector2Int(Mathf.RoundToInt((p.x + 8.6f) / step), Mathf.RoundToInt((p.z + 8.6f) / step));
@@ -72,7 +72,7 @@ public sealed class EpisodeFlowTests
             if (g.x < 0 || g.y < 0 || g.x >= size || g.y >= size)
                 return false;
             var p = World(g);
-            return !Physics.OverlapCapsule(p + Vector3.up * .32f, p + Vector3.up * 1.4f, .28f, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore).Any(c => c != player);
+            return !Physics.OverlapCapsule(p + Vector3.up * .32f, p + Vector3.up * 1.4f, player.radius, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore).Any(c => c != player);
         }
 
         var start = Grid(HouseBlockout.EntrySpawn);
@@ -93,18 +93,20 @@ public sealed class EpisodeFlowTests
             }
         }
 
+        CollectionAssert.Contains(visited, Grid(new Vector3(-4.6f, 0, -3.2f)), "Passage at the foot of the bed");
+        CollectionAssert.Contains(visited, Grid(new Vector3(-3.6f, 0, -4.4f)), "Passage between bed and dresser");
         var failures = new List<string>();
         foreach (var t in mission.Targets.Where(t => Dirt(t) || t.Kind == HouseCleaningKind.Broom || t.Kind == HouseCleaningKind.Mop))
         {
             var g = Grid(t.transform.position);
             bool reachable = visited.Contains(g);
-            // Standing within one metre is sufficient to clean or pick up a wall-side item.
+            // Standing within 80 cm is sufficient to clean or pick up a wall-side item.
             if (!reachable)
-                reachable = visited.Any(v => (v - g).sqrMagnitude <= 16);
+                reachable = visited.Any(v => (v - g).sqrMagnitude * step * step <= .8f * .8f);
             if (!reachable)
             {
                 var p = t.transform.position;
-                var obstacles = Physics.OverlapCapsule(p + Vector3.up * .32f, p + Vector3.up * 1.4f, .28f);
+                var obstacles = Physics.OverlapCapsule(p + Vector3.up * .32f, p + Vector3.up * 1.4f, player.radius);
                 failures.Add(t.Id + " at " + p + ": " + string.Join(", ", obstacles.Select(c => c.transform.parent != null ? c.transform.parent.name : c.name)));
             }
         }
@@ -444,6 +446,235 @@ public sealed class EpisodeFlowTests
     }
 
     [UnityTest]
+    public IEnumerator StoryTargets_AimUnlockCancelWindAndRestore()
+    {
+        StoryInventory.CollectHouseKeys();
+        HouseTravel.Enter(false);
+        yield return null;
+        yield return null;
+        var mission = Object.FindFirstObjectByType<HouseCleaningMission>();
+        HouseCleaningTarget Target(HouseCleaningKind kind) => mission.Targets.Single(t => t.Kind == kind);
+        void Use(HouseCleaningKind kind) => mission.Step(Target(kind), true, false, .01f);
+        var walk = mission.GetComponentInParent<DeskFreeWalk>();
+        void Aim(HouseCleaningKind kind, Vector3 feet)
+        {
+            var item = Target(kind);
+            walk.RestorePose(feet, 0, 0);
+            mission.transform.LookAt(item.transform);
+            Physics.SyncTransforms();
+            Assert.AreSame(item, mission.FindTarget(), "Aim at " + item.Id + " " + item.transform.position);
+        }
+
+        Use(HouseCleaningKind.Door);
+        Assert.AreEqual(HouseCleaningKind.Mirror, mission.GuidanceTarget().Kind);
+        Aim(HouseCleaningKind.Mirror, new Vector3(-.98f, .15f, 4.77f));
+        var initial = mission.transform.localPosition;
+        Use(HouseCleaningKind.Mirror);
+        mission.AdvanceInspection(1.15f);
+        Assert.IsTrue(mission.InputBlocked);
+        mission.FinishInspection();
+        Assert.AreEqual(initial, mission.transform.localPosition);
+        Assert.IsTrue(mission.MirrorSeen);
+        Use(HouseCleaningKind.CellarDoor);
+        Assert.AreSame(Target(HouseCleaningKind.CellarMail), mission.GuidanceTarget());
+        Use(HouseCleaningKind.CellarMail);
+        Assert.AreSame(Target(HouseCleaningKind.CellarKey), mission.GuidanceTarget());
+        Use(HouseCleaningKind.CellarKey);
+        Use(HouseCleaningKind.CellarDoor);
+        Aim(HouseCleaningKind.Diary, new Vector3(-3.66f, .15f, -4.51f));
+        Use(HouseCleaningKind.Diary);
+        Assert.IsTrue(mission.DiaryRead);
+        mission.FinishInspection();
+        Aim(HouseCleaningKind.MusicBox, new Vector3(0, -3.9f, -.6f));
+        float pitch = Mathf.DeltaAngle(0, mission.transform.localEulerAngles.x);
+        Use(HouseCleaningKind.MusicBox);
+        Assert.IsFalse(mission.TryBoxCode(null));
+        Assert.IsFalse(mission.TryBoxCode("31x"));
+        Assert.IsFalse(mission.TryBoxCode("113"));
+        mission.WindBox(true, 8);
+        Assert.IsFalse(mission.BoxUnlocked || mission.BoxWound);
+        Assert.IsTrue(mission.TryBoxCode("311"));
+        Assert.IsTrue(EpisodeSave.Load(out var saved));
+        Assert.AreEqual(pitch, saved.pitch, .01f);
+        mission.WindBox(true, 1.75f);
+        mission.WindBox(false, .8f);
+        Assert.IsFalse(mission.BoxWound);
+        mission.FinishInspection();
+        mission.PersistenceEnabled = false;
+        HouseTravel.Enter(true);
+        yield return null;
+        yield return null;
+        mission = Object.FindFirstObjectByType<HouseCleaningMission>();
+        Assert.IsTrue(mission.DiaryRead && mission.BoxUnlocked && mission.MirrorSeen && !mission.BoxWound);
+        Assert.AreSame(Target(HouseCleaningKind.MusicBox), mission.GuidanceTarget());
+        Use(HouseCleaningKind.MusicBox);
+        mission.WindBox(true, 2.2f);
+        Assert.IsTrue(mission.BoxWound && !mission.ReadingNote);
+        Assert.IsTrue(EpisodeSave.Load(out saved) && saved.boxWound);
+        Assert.AreEqual(HouseCleaningKind.Broom, mission.GuidanceTarget().Kind);
+        Use(HouseCleaningKind.MusicBox);
+        Assert.IsFalse(mission.ReadingNote, "Cannot wind twice");
+    }
+
+    [UnityTest]
+    public IEnumerator PreviousVersionEnding_StillAllowsNewStoryWithoutRepeatingTheCleanup()
+    {
+        var ids = new List<string>();
+        foreach (var prefix in new[] {"paper-", "dust-", "debris-"})
+            for (int i = 0; i < 13; i++) ids.Add(prefix + i);
+        ids.AddRange(new[] {"trace-0", "trace-1", "trace-2"});
+        var previous = new EpisodeCheckpoint
+        {
+            unlocked = true, broom = true, mop = true, toolsReturned = true, ended = true,
+            events = 31, cleaned = ids.ToArray(), playerPosition = new Vector3(-.9f, .15f, -3.8f),
+            endingSeconds = 10.1f
+        };
+        Assert.IsTrue(EpisodeSave.Write(previous));
+        StoryInventory.CollectHouseKeys();
+        HouseTravel.Enter(true);
+        yield return null;
+        yield return null;
+        var mission = Object.FindFirstObjectByType<HouseCleaningMission>();
+        Assert.IsTrue(mission.ToolsReturned && mission.CleaningComplete && !mission.Ended);
+        Assert.AreEqual(42, mission.CleanedCount);
+        Assert.IsTrue(mission.Director.IntruderInside);
+        void Use(HouseCleaningKind kind) => mission.Step(mission.Targets.Single(t => t.Kind == kind), true, false, .01f);
+        Use(HouseCleaningKind.Mirror);
+        Assert.IsFalse(mission.InFinalMirror);
+        mission.AdvanceInspection(1);
+        mission.FinishInspection();
+        Use(HouseCleaningKind.CellarMail);
+        Use(HouseCleaningKind.CellarKey);
+        Use(HouseCleaningKind.CellarDoor);
+        Use(HouseCleaningKind.Diary);
+        mission.FinishInspection();
+        Use(HouseCleaningKind.MusicBox);
+        Assert.IsTrue(mission.TryBoxCode("311"));
+        mission.WindBox(true, 4);
+        Use(HouseCleaningKind.Mirror);
+        Assert.IsTrue(mission.InFinalMirror);
+        mission.AdvanceInspection(5.3f);
+        Assert.IsTrue(mission.Ended);
+    }
+
+    [UnityTest]
+    public IEnumerator KitchenCorner_ContinuesCounterWithoutTouchingStove()
+    {
+        var intro = new GameObject("Intro camera").AddComponent<Camera>();
+        DeskFreeWalk.Begin(intro);
+        var mission = Object.FindFirstObjectByType<HouseCleaningMission>();
+        Assert.That(mission, Is.Not.Null);
+        mission.PersistenceEnabled = false;
+        mission.Initialize(false);
+        yield return null;
+
+        CheckKitchenCorner();
+    }
+
+    [UnityTest]
+    public IEnumerator MotherHouse_BedroomAndKitchenAreAccessible()
+    {
+        StoryInventory.CollectHouseKeys();
+        HouseTravel.Enter(false);
+        yield return null;
+        yield return null;
+        var mission = Object.FindFirstObjectByType<HouseCleaningMission>();
+        Assert.IsTrue(mission.UsesSceneLayout);
+        mission.PersistenceEnabled = false;
+        var bedroom = GameObject.Find("Rooms/MotherBedroom/Martha bedroom");
+        Assert.IsNotNull(bedroom);
+        Assert.AreEqual(21, bedroom.GetComponentsInChildren<MeshRenderer>().Length);
+        Assert.AreEqual(6, bedroom.GetComponentsInChildren<BoxCollider>().Length);
+        Assert.AreEqual(3, bedroom.GetComponentsInChildren<Light>().Length);
+        Assert.AreEqual(1, Object.FindObjectsByType<Transform>(FindObjectsSortMode.None)
+            .Count(t => t.name == "Martha bedroom"));
+        CheckKitchenCorner();
+        mission.Step(mission.Targets.Single(t => t.Id == "front-door"), true, false, .01f);
+        Assert.IsTrue(mission.DoorUnlocked);
+        Assert.IsTrue(mission.UtilityDoor.Open);
+        foreach (var door in mission.Targets.Where(t => t.Kind == HouseCleaningKind.UtilityDoor && t.Id != "utility-door"))
+            mission.Step(door, true, false, .01f);
+        yield return new WaitForSeconds(1f);
+        var player = mission.GetComponentInParent<CharacterController>();
+        CheckReachable(mission, player);
+        var walk = player.GetComponent<DeskFreeWalk>();
+        walk.RestorePose(new Vector3(-3.85f, .15f, -4.5f), 0, 0);
+        for (int i = 0; i < 22; i++)
+            player.Move(Vector3.forward * .05f);
+        for (int i = 0; i < 20; i++)
+            player.Move(Vector3.left * .05f);
+        Assert.That(player.transform.position.z, Is.EqualTo(-3.4f).Within(.08f));
+        Assert.That(player.transform.position.x, Is.EqualTo(-4.85f).Within(.08f));
+    }
+
+    static void CheckKitchenCorner()
+    {
+        var kitchen = GameObject.Find("Kitchen and dining additions").transform;
+        var original = Resources.Load<GameObject>("KitchenSet/MotherHouseKitchenAndDiningSet");
+        var stoveModel = original.transform.Find("Vintage electric stove");
+        var stoveObject = kitchen.Find("Vintage electric stove");
+        Assert.That(stoveObject.localPosition.z - stoveModel.localPosition.z, Is.EqualTo(.12f).Within(.002f));
+        var stove = stoveObject.GetComponent<MeshRenderer>().bounds;
+
+        var details = GameObject.Find("Kitchen everyday props").transform;
+        var counter = details.Find("South wall North kitchen counter").GetComponent<MeshRenderer>().bounds;
+        var corner = details.Find("Corner countertop");
+        Assert.That(corner, Is.Not.Null);
+        var extension = corner.GetComponentInChildren<MeshRenderer>().bounds;
+
+        Assert.That(extension.min.x, Is.EqualTo(counter.max.x).Within(.002f));
+        Assert.That(extension.max.y, Is.EqualTo(counter.max.y).Within(.002f));
+        Assert.That(extension.max.z, Is.LessThan(stove.min.z));
+        Assert.That(GameObject.Find("Corner base cabinet").GetComponentInChildren<BoxCollider>(), Is.Not.Null);
+        var originalJoinery = Resources.Load<GameObject>("KitchenSet/Joinery");
+        var installedJoinery = kitchen.Find(originalJoinery.name + "(Clone)");
+        Assert.That(installedJoinery, Is.Not.Null);
+        int upperVertices = 0;
+        int lowerVertices = 0;
+        int westVertices = 0;
+        int southVertices = 0;
+        foreach (var originalTrim in originalJoinery.GetComponentsInChildren<MeshFilter>())
+        {
+            if (!originalTrim.name.StartsWith("CedarPlus Joinery ", System.StringComparison.Ordinal))
+                continue;
+
+            var installedTrim = installedJoinery.Find(originalTrim.name).GetComponent<MeshFilter>();
+            var originalVertices = originalTrim.sharedMesh.vertices;
+            var installedVertices = installedTrim.sharedMesh.vertices;
+            Assert.That(installedVertices.Length, Is.EqualTo(originalVertices.Length));
+            for (int i = 0; i < originalVertices.Length; i++)
+            {
+                var before = originalTrim.transform.TransformPoint(originalVertices[i]);
+                var after = installedTrim.transform.TransformPoint(installedVertices[i]);
+                if (before.y > 1.5f)
+                {
+                    Assert.That(Vector3.Distance(after, before), Is.LessThan(.002f));
+                    upperVertices++;
+                }
+                else if (before.y < 1.1f && before.x < 4f)
+                {
+                    Assert.That(Vector3.Distance(after, before), Is.LessThan(.002f), "West cabinet trim");
+                    westVertices++;
+                }
+                else if (before.y < 1.1f && before.x < 6.1f && before.z < .1f)
+                {
+                    Assert.That(Vector3.Distance(after, before), Is.LessThan(.002f), "South cabinet trim");
+                    southVertices++;
+                }
+                else if (before.y < 1.1f && before.x > 6.25f && before.z > .4f)
+                {
+                    Assert.That(Vector3.Distance(after, before + Vector3.forward * .12f), Is.LessThan(.002f), "Sink run trim");
+                    lowerVertices++;
+                }
+            }
+        }
+        Assert.That(upperVertices, Is.Positive);
+        Assert.That(lowerVertices, Is.Positive);
+        Assert.That(westVertices, Is.Positive);
+        Assert.That(southVertices, Is.Positive);
+    }
+
+    [UnityTest]
     public IEnumerator EntireEpisode_KeysCleaningEventsSaveReloadAndEnding()
     {
         // Static state is reset by Unity's Play Mode domain reload.
@@ -467,6 +698,21 @@ public sealed class EpisodeFlowTests
             Assert.IsTrue(source.loop);
             Assert.AreEqual(1f, source.spatialBlend);
         }
+        var bedroom = GameObject.Find("Martha bedroom");
+        Assert.IsNotNull(bedroom);
+        Assert.AreEqual(21, bedroom.GetComponentsInChildren<MeshRenderer>().Length);
+        var furniture = bedroom.GetComponentsInChildren<BoxCollider>();
+        Assert.AreEqual(6, furniture.Length);
+        foreach (var item in furniture)
+        {
+            Assert.That(item.bounds.min.z, Is.GreaterThan(-5.87f), item.name);
+            Assert.That(item.bounds.max.z, Is.LessThan(-2.28f), item.name);
+            Assert.That(item.bounds.min.x, Is.GreaterThan(-6.87f), item.name);
+            Assert.That(item.bounds.max.x, Is.LessThan(-2.09f), item.name);
+        }
+        var bowl = bedroom.transform.Find("Bedroom 07 Diary bowl").GetComponent<Renderer>();
+        Assert.That(bowl.bounds.center.z, Is.LessThan(-5f));
+        Assert.That(bowl.bounds.center.x, Is.GreaterThan(-4f));
         var entryProps = GameObject.Find("Entry props");
         Assert.IsNotNull(entryProps);
         var entryMeshes = entryProps.GetComponentsInChildren<MeshRenderer>();
@@ -711,6 +957,26 @@ public sealed class EpisodeFlowTests
         mission.PersistenceEnabled = false;
         var rack = mission.Targets.First(t => t.Kind == HouseCleaningKind.ToolRack);
         mission.Step(rack, true, false, .01f);
+        Check(!mission.ToolsReturned, "Do not skip Martha's story when cleaning is finished first");
+        void Use(HouseCleaningKind kind) => mission.Step(mission.Targets.Single(t => t.Kind == kind), true, false, .01f);
+        Use(HouseCleaningKind.Mirror);
+        mission.AdvanceInspection(1.1f);
+        mission.FinishInspection();
+        Use(HouseCleaningKind.CellarMail);
+        Use(HouseCleaningKind.CellarKey);
+        Use(HouseCleaningKind.CellarDoor);
+        Use(HouseCleaningKind.MusicBox);
+        Assert.IsFalse(mission.TryBoxCode("311"), "The player has not found the clue");
+        mission.FinishInspection();
+        Assert.AreEqual(HouseCleaningKind.Diary, mission.GuidanceTarget().Kind);
+        Use(HouseCleaningKind.Diary);
+        mission.FinishInspection();
+        Use(HouseCleaningKind.MusicBox);
+        Assert.IsTrue(mission.TryBoxCode("311"));
+        mission.WindBox(true, 4);
+        Assert.IsTrue(mission.BoxWound);
+        Assert.AreSame(rack, mission.GuidanceTarget());
+        mission.Step(rack, true, false, .01f);
         Check(mission.ToolsReturned && mission.Director.EndingStarted && !mission.Ended, "Returning tools does not start finale");
         Assert.AreEqual(0f, mission.Director.VisionTension);
         mission.Director.Advance(4);
@@ -723,6 +989,20 @@ public sealed class EpisodeFlowTests
         Check(!mission.Ended, "Finale ended early");
         mission.Director.Advance(7);
         Assert.AreEqual(0f, mission.Director.VisionTension);
+        Assert.IsTrue(mission.Director.IntruderInside && !mission.Ended);
+        Assert.AreEqual(HouseCleaningKind.Mirror, mission.GuidanceTarget().Kind);
+        Use(HouseCleaningKind.Mirror);
+        Assert.IsTrue(mission.InFinalMirror);
+        mission.AdvanceInspection(3.4f);
+        mission.FinishInspection();
+        Assert.IsTrue(mission.InFinalMirror, "E must not skip the last encounter");
+        mission.SetPaused(true);
+        mission.AdvanceInspection(12);
+        Assert.IsFalse(mission.Ended);
+        mission.SetPaused(false);
+        mission.AdvanceInspection(1.5f);
+        Assert.Greater(mission.Director.Blackout, .2f);
+        mission.AdvanceInspection(.5f);
         Check(mission.Ended && mission.Complete, "Finale never ends");
         Check(mission.Audio.PlayedCues > 0, "Foley not connected");
         mission.PersistenceEnabled = true;

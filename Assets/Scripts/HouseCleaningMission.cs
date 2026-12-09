@@ -196,6 +196,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
             BindScene();
         else
             GenerateLayout(house);
+        SetupStory();
         BeginEpisode(restore);
     }
 
@@ -218,6 +219,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
         BuildKitchenAndDiningSet();
         BuildLivingRoom();
         BuildOffice();
+        BuildBedroom();
         BuildCellar();
         BuildPantry();
         BuildBathrooms();
@@ -290,7 +292,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
         }
 
         Director.Initialize(this, saved.events, saved.toolsReturned, saved.endingSeconds);
-        boxExamined = saved.boxExamined;
+        RestoreStory(saved);
         cellarUnlocked = saved.cellarUnlocked || boxExamined || saved.playerPosition.y < -.5f;
         cellarKeyTaken = saved.cellarKeyTaken || cellarUnlocked;
         cellarDoorTried = saved.cellarDoorTried;
@@ -300,7 +302,8 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
         HasBroom = saved.broom;
         HasMop = saved.mop;
         ToolsReturned = saved.toolsReturned;
-        Ended = saved.ended;
+        // Сохранение старой версии заканчивалось у двери. Даём доиграть сюжет.
+        Ended = saved.ended && BoxWound && MirrorSeen;
         playSeconds = saved.playSeconds;
         FrontDoor.Set(saved.unlocked && saved.frontDoorOpen, true);
         UtilityDoor.Set(saved.utilityOpen, true);
@@ -385,7 +388,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
         {
             if (t == null || t.Collected || !t.gameObject.activeInHierarchy)
                 continue;
-            if (t.Kind == HouseCleaningKind.ToolRack && (!CleaningComplete || Director.EventMask != 31 || ToolsReturned))
+            if (t.Kind == HouseCleaningKind.ToolRack && !CanReturnTools)
                 continue;
             var c = t.GetComponent<BoxCollider>();
             var b = c.bounds;
@@ -426,7 +429,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
     public void Step(HouseCleaningTarget target, bool pressed, bool holding, float dt)
     {
         using var sample = MissionStepMarker.Auto();
-        if (!initialized || InputBlocked || Director.EndingStarted)
+        if (!initialized || InputBlocked || (Director.EndingStarted && target?.Kind != HouseCleaningKind.UtilityDoor))
             return;
         if (pickupLatched && hovered != null && !hovered.Collected && hovered.Kind == HouseCleaningKind.Rubbish)
             target = hovered;
@@ -477,36 +480,22 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
             return;
         }
 
-        if (target.Kind == HouseCleaningKind.MusicBox && pressed)
+        if (target.Kind == HouseCleaningKind.MusicBox || target.Kind == HouseCleaningKind.Diary ||
+            target.Kind == HouseCleaningKind.Mirror || target.Kind == HouseCleaningKind.Note)
         {
-            boxExamined = true;
-            SaveNow();
-            seatedViewPosition = view.transform.localPosition;
-            seatedViewRotation = view.transform.localRotation;
-            Vector3 focus = target.transform.position - Vector3.up * .035f;
-            view.transform.position = focus + new Vector3(-.20f, .19f, .45f);
-            view.transform.LookAt(focus);
-        }
-        if (target.Kind == HouseCleaningKind.Note || target.Kind == HouseCleaningKind.MusicBox)
-        {
-            if (pressed)
-            {
-                reading = target;
-                walk?.SetCursorLocked(false);
-                Audio.Cue("paper", transform.position, .25f);
-            }
-
+            if (pressed) BeginInspection(target);
             return;
         }
 
         if (target.Kind == HouseCleaningKind.ToolRack)
         {
-            if (pressed && CleaningComplete && Director.EventMask == 31 && !ToolsReturned)
+            if (pressed && CanReturnTools)
             {
                 ToolsReturned = true;
                 foreach (var t in targets.Where(t => t.Kind == HouseCleaningKind.Broom || t.Kind == HouseCleaningKind.Mop))
                     t.gameObject.SetActive(true);
                 ResetWork();
+                EndEarlierScares();
                 Director.StartEnding();
                 SaveNow();
             }
@@ -568,32 +557,20 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
     {
         if (!initialized)
             return;
+        if (Ended) return;
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if (ReadingNote)
-            {
-                FinishInspection();
-            }
-            else if (!Ended)
-            {
-                SetPaused(!Paused);
-            }
-
+            if (ReadingNote && !Paused && !InFinalMirror) FinishInspection();
+            else SetPaused(!Paused);
             return;
         }
-
+        if (Paused) return;
         if (ReadingNote)
         {
-            if (Input.GetKeyDown(KeyCode.E))
-            {
-                FinishInspection();
-            }
-
+            AdvanceInspection(Time.deltaTime);
             return;
         }
 
-        if (Paused || Ended)
-            return;
         AnimateLaundry(Time.deltaTime);
         playSeconds += Time.deltaTime;
         SetClockPose();
@@ -601,6 +578,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
         FrontDoor.Tick(Time.deltaTime);
         foreach (var rig in interiorDoors.Values)
             rig.Tick(Time.deltaTime);
+        AdvanceStory(Time.deltaTime);
         Director.Advance(Time.deltaTime);
         Audio.Work(hovered?.Kind, IsWorking);
         viewmodel.Animate(HasBroom && HasMop ? hovered?.Kind : null, IsWorking, ToolsReturned, Time.deltaTime, hovered != null ? (Vector3? )hovered.transform.position : null, Progress);
@@ -616,7 +594,8 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
     {
         Paused = value;
         ResetWork();
-        walk?.SetCursorLocked(!value);
+        walk?.SetCursorLocked(!value && !ReadingNote);
+        PauseStory(value);
         Audio.Pause(value);
         if (value)
             SaveNow(false);
@@ -654,7 +633,20 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
 
         lastSaveFailure = null;
         var p = player.transform;
-        var data = new EpisodeCheckpoint{cellarMailMoved = cellarMailMoved, cellarKeyTaken = cellarKeyTaken, cellarUnlocked = cellarUnlocked, cellarDoorTried = cellarDoorTried, boxExamined = boxExamined, unlocked = DoorUnlocked, frontDoorOpen = FrontDoor.Open, utilityOpen = UtilityDoor.Open, broom = HasBroom, mop = HasMop, toolsReturned = ToolsReturned, ended = Ended, ajarInteriorDoors = interiorDoors.Where(pair => pair.Value.IsRestingAjar).Select(pair => pair.Key.Id).ToArray(), closedInteriorDoors = interiorDoors.Where(pair => pair.Value != UtilityDoor && !pair.Value.Open).Select(pair => pair.Key.Id).ToArray(), events = Director.EventMask, cleaned = targets.Where(t => IsDirt(t) && t.Collected).Select(t => t.Id).ToArray(), playerPosition = p.position, yaw = p.eulerAngles.y, pitch = Mathf.DeltaAngle(0, view.transform.localEulerAngles.x), playSeconds = playSeconds, endingSeconds = Director.EndingSeconds};
+        var data = new EpisodeCheckpoint
+        {
+            cellarMailMoved = cellarMailMoved, cellarKeyTaken = cellarKeyTaken, cellarUnlocked = cellarUnlocked,
+            cellarDoorTried = cellarDoorTried, boxExamined = boxExamined, diaryRead = DiaryRead,
+            boxUnlocked = BoxUnlocked, boxWound = BoxWound, mirrorSeen = MirrorSeen, cellarFigureSeen = cellarFigureSeen,
+            unlocked = DoorUnlocked, frontDoorOpen = FrontDoor.Open, utilityOpen = UtilityDoor.Open,
+            broom = HasBroom, mop = HasMop, toolsReturned = ToolsReturned, ended = Ended,
+            ajarInteriorDoors = interiorDoors.Where(pair => pair.Value.IsRestingAjar).Select(pair => pair.Key.Id).ToArray(),
+            closedInteriorDoors = interiorDoors.Where(pair => pair.Value != UtilityDoor && !pair.Value.Open).Select(pair => pair.Key.Id).ToArray(),
+            events = Director.EventMask, cleaned = targets.Where(t => IsDirt(t) && t.Collected).Select(t => t.Id).ToArray(),
+            playerPosition = p.position, yaw = p.eulerAngles.y,
+            pitch = Mathf.DeltaAngle(0, ReadingNote ? seatedViewRotation.eulerAngles.x : view.transform.localEulerAngles.x),
+            playSeconds = playSeconds, endingSeconds = Director.EndingSeconds
+        };
         bool ok = EpisodeSave.Write(data);
         if (notify || !ok)
         {
@@ -701,6 +693,7 @@ public sealed partial class HouseCleaningMission : MonoBehaviour
 
     void OnDestroy()
     {
+        ReleaseMirror();
         if (root != null)
             Destroy(root);
         foreach (var m in materials)

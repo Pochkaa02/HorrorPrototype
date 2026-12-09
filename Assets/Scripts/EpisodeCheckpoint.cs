@@ -8,6 +8,7 @@ public sealed class EpisodeCheckpoint
     public int version = 2;
     public bool unlocked, frontDoorOpen, utilityOpen, broom, mop, toolsReturned, ended;
     public bool boxExamined, cellarMailMoved, cellarKeyTaken, cellarUnlocked, cellarDoorTried;
+    public bool diaryRead, mirrorSeen, boxUnlocked, boxWound, cellarFigureSeen;
     public int events;
     public string[] closedInteriorDoors = Array.Empty<string>();
     public string[] ajarInteriorDoors = Array.Empty<string>();
