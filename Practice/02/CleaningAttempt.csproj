@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="CleaningAttempt.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Checks/*.cs" />
+    <Compile Include="../../Assets/Scripts/CleaningProgress.cs" Link="CleaningProgress.cs" />
+  </ItemGroup>
+</Project>
