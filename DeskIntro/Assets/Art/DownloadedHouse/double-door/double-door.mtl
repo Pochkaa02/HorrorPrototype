@@ -1,0 +1,80 @@
+# Blender 5.2.0 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl double-door_body_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd double-door_body_basecolor.jpg
+map_Pm double-door_body_metallic-double-door_body_roughness_metallic.jpg
+map_Pr double-door_body_metallic-double-door_body_roughness_roughness.jpg
+map_Bump -bm 1.000000 double-door_body_normal.jpg
+
+newmtl double-door_pane_l_mat_x
+Kd 0.723055 0.879622 0.904661
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.220000
+illum 9
+Pr 0.050000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl double-door_pane_r_mat_x
+Kd 0.723055 0.879622 0.904661
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.220000
+illum 9
+Pr 0.050000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl double-door_wing_left_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd double-door_wing_left_basecolor.jpg
+map_Pm double-door_wing_left_metallic-double-door_wing_left_roughness_metallic.jpg
+map_Pr double-door_wing_left_metallic-double-door_wing_left_roughness_roughness.jpg
+map_Bump -bm 1.000000 double-door_wing_left_normal.jpg
+
+newmtl double-door_wing_right_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd double-door_wing_right_basecolor.jpg
+map_Pm double-door_wing_right_metallic-double-door_wing_right_roughness_metallic.jpg
+map_Pr double-door_wing_right_metallic-double-door_wing_right_roughness_roughness.jpg
+map_Bump -bm 1.000000 double-door_wing_right_normal.jpg

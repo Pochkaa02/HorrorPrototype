@@ -1,0 +1,4 @@
+Original model: Innerscene
+Source: https://www.innerscene.com/tools/library/3d-parts/panel-panel-entry-door-c7a6a51c
+License: CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Original geometry and PBR maps retained. Coordinate conversion: glTF right-handed to Unity left-handed (Z reflection and winding reversal).
