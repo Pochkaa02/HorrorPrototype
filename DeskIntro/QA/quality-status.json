@@ -1,0 +1,83 @@
+{
+  "tests": {
+    "editmode": {
+      "total": "39",
+      "passed": "39",
+      "failed": "0",
+      "skipped": "0",
+      "duration": "0.3193992",
+      "end-time": "2026-12-14 15:19:00Z"
+    },
+    "playmode": {
+      "total": "5",
+      "passed": "5",
+      "failed": "0",
+      "skipped": "0",
+      "duration": "7.2975898",
+      "end-time": "2026-12-14 15:19:47Z"
+    }
+  },
+  "coverage": {
+    "available": true,
+    "percent": 73,
+    "scope": "All DeskIntro.Runtime; inactive game scripts are included.",
+    "covered_lines": 3606,
+    "coverable_lines": 4935,
+    "method_percent": 77.8,
+    "target_percent": 100,
+    "full_coverage_reached": false,
+    "classes": {
+      "CleaningProgress": 94.4,
+      "CleanupTrash": 0,
+      "DebrisSweep": 83.3,
+      "DeskComputer": 93.2,
+      "DeskDrawer": 98.6,
+      "DeskFreeWalk": 87.4,
+      "DeskInteraction": 35.7,
+      "DeskIntroShot": 50.6,
+      "DeskIntroSubtitles": 36.3,
+      "DeskShulker": 0,
+      "DeskVhsEffect": 22.2,
+      "DeskWallPosters": 88.8,
+      "DownloadedHouseModels": 97.1,
+      "EpisodeAudio": 88.1,
+      "EpisodeCheckpoint": 100,
+      "EpisodeDirector": 92.8,
+      "EpisodeDoorRig": 100,
+      "EpisodeEntryMenu": 34.7,
+      "EpisodeProfiler": 88.2,
+      "EpisodeRuntimeProbe": 0,
+      "EpisodeSave": 100,
+      "EpisodeViewmodel": 92.2,
+      "HallArtDirection": 99.4,
+      "HouseArchitecture": 74.2,
+      "HouseBlockout": 100,
+      "HouseCleaningMission": 84.3,
+      "HouseCleaningTarget": 100,
+      "HouseDoorArt": 100,
+      "HouseInteriorLayout": 0,
+      "HouseInteriorPlacement": 0,
+      "JsonCheckpointStorage": 91.3,
+      "OccludedWorldLabel": 0,
+      "PhoneNotifications": 81.4,
+      "PlatformCleanup": 0,
+      "RoomFurnishings": 98.2,
+      "StoryInventory": 95.8,
+      "WinterWindow": 99.1
+    }
+  },
+  "profile": {
+    "frames": 300,
+    "editor_measurement": true,
+    "main_thread_counter_available": true,
+    "memory_counter_available": true,
+    "median_frame_ms": 0.31344953179359436,
+    "p95_frame_ms": 0.3858772814273834
+  },
+  "analysis": {
+    "analyzer": "Microsoft.Unity.Analyzers 1.28.0",
+    "canary_detected": true,
+    "other_errors": [],
+    "report": "analysis.sarif"
+  }
+}
