@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "carved_wooden_elephant",
+      "albedo": "Textures/carved_wooden_elephant_diff_1k.jpg",
+      "normal": "Textures/carved_wooden_elephant_nor_gl_1k.jpg",
+      "arm": "Textures/carved_wooden_elephant_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "carved_wooden_elephant",
+      "materials": [
+        "carved_wooden_elephant"
+      ]
+    }
+  ]
+}

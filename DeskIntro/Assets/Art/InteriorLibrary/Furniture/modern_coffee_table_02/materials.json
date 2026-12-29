@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "modern_coffee_table_02_base",
+      "albedo": "Textures/modern_coffee_table_02_base_diff_1k.jpg",
+      "normal": "Textures/modern_coffee_table_02_base_nor_gl_1k.jpg",
+      "arm": "Textures/modern_coffee_table_02_base_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "modern_coffee_table_02_wood",
+      "albedo": "Textures/modern_coffee_table_02_wood_diff_1k.jpg",
+      "normal": "Textures/modern_coffee_table_02_wood_nor_gl_1k.jpg",
+      "arm": "Textures/modern_coffee_table_02_wood_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "modern_coffee_table_02",
+      "materials": [
+        "modern_coffee_table_02_base",
+        "modern_coffee_table_02_wood"
+      ]
+    }
+  ]
+}

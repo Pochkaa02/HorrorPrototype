@@ -1,0 +1,73 @@
+{
+  "materials": [
+    {
+      "name": "cassette_player_body",
+      "albedo": "Textures/cassette_player_body_diff_1k.jpg",
+      "normal": "Textures/cassette_player_body_nor_gl_1k.jpg",
+      "arm": "Textures/cassette_player_body_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "cassette_player_flap",
+      "albedo": "Textures/cassette_player_body_diff_1k.jpg",
+      "normal": "Textures/cassette_player_body_nor_gl_1k.jpg",
+      "arm": "Textures/cassette_player_body_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "cassette_player_tape",
+      "albedo": "Textures/cassette_player_tape_orangeblue_diff_1k.jpg",
+      "normal": "Textures/cassette_player_tape_nor_gl_1k.jpg",
+      "arm": "Textures/cassette_player_tape_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "cassette_player_body",
+      "materials": [
+        "cassette_player_body",
+        "cassette_player_flap"
+      ]
+    },
+    {
+      "name": "cassette_player_tape",
+      "materials": [
+        "cassette_player_tape"
+      ]
+    }
+  ]
+}

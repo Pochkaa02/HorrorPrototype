@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "pull_chain_light_socket",
+      "albedo": "Textures/pull_chain_light_socket_diff_1k.jpg",
+      "normal": "Textures/pull_chain_light_socket_nor_gl_1k.jpg",
+      "arm": "Textures/pull_chain_light_socket_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "pull_chain_light_socket",
+      "materials": [
+        "pull_chain_light_socket"
+      ]
+    },
+    {
+      "name": "pull_chain_light_socket_chain",
+      "materials": [
+        "pull_chain_light_socket"
+      ]
+    }
+  ]
+}

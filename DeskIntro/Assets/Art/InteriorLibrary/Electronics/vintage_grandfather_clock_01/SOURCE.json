@@ -1,0 +1,51 @@
+{
+  "id": "vintage_grandfather_clock_01",
+  "category": "Electronics",
+  "name": "Vintage Grandfather Clock 01",
+  "polycount": 12604,
+  "authors": {
+    "Yann Kervran": "Rigging",
+    "James Ray Cock": "Modeling & Texturing"
+  },
+  "dimensions": [
+    996.6365396976471,
+    795.2136099338531,
+    2190.5919313430786
+  ],
+  "source": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_grandfather_clock_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.fbx",
+      "md5": "ff5af5e771c97b8049aabc98842d1c0a",
+      "size": 349164
+    },
+    {
+      "file": "Textures/vintage_grandfather_clock_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_nor_gl_1k.jpg",
+      "md5": "59d8c7699450fe8fb995defdda657911",
+      "size": 639744
+    },
+    {
+      "file": "Textures/vintage_grandfather_clock_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_diff_1k.jpg",
+      "md5": "8cbc3cc8f787da9ab3f251ee2be1ad25",
+      "size": 628931
+    },
+    {
+      "file": "Textures/vintage_grandfather_clock_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_arm_1k.jpg",
+      "md5": "3ec5c1e3facd0cdad5fb8879eabd26b3",
+      "size": 748415
+    },
+    {
+      "file": "Textures/vintage_grandfather_clock_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_diff_1k.jpg",
+      "md5": "8cbc3cc8f787da9ab3f251ee2be1ad25",
+      "size": 628931
+    }
+  ]
+}

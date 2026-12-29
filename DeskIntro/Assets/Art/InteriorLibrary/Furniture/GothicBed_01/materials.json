@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "GothicBed_01",
+      "albedo": "Textures/GothicBed_01_diff_1k.jpg",
+      "normal": "Textures/GothicBed_01_nor_gl_1k.jpg",
+      "arm": "Textures/GothicBed_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "GothicBed_01",
+      "materials": [
+        "GothicBed_01"
+      ]
+    }
+  ]
+}

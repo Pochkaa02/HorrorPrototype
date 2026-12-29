@@ -1,0 +1,44 @@
+{
+  "id": "wooden_cutting_board",
+  "category": "Kitchen",
+  "name": "Wooden Cutting Board",
+  "polycount": 3520,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    449.8896151781082,
+    246.6525286436081,
+    41.25304119224893
+  ],
+  "source": "https://polyhaven.com/a/wooden_cutting_board",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_cutting_board.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_cutting_board/wooden_cutting_board_1k.fbx",
+      "md5": "130b28e45cab405b77d2d86e74451d9d",
+      "size": 129596
+    },
+    {
+      "file": "Textures/wooden_cutting_board_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_nor_gl_1k.jpg",
+      "md5": "c57c50618d604c9a742847f4333f3058",
+      "size": 677881
+    },
+    {
+      "file": "Textures/wooden_cutting_board_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_diff_1k.jpg",
+      "md5": "11be431e04b3a108eb74d3dd0559a9a4",
+      "size": 788732
+    },
+    {
+      "file": "Textures/wooden_cutting_board_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_arm_1k.jpg",
+      "md5": "b391b4029d163e0bde43096d7b39013d",
+      "size": 401619
+    }
+  ]
+}

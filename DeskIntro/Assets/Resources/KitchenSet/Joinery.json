@@ -1,0 +1,497 @@
+{
+  "finishes": [
+    {
+      "name": "CedarPluswood",
+      "label": "CedarPluswood",
+      "color": [
+        0.2976526404492112,
+        0.09626612306333969,
+        0.027755279978126032,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal057",
+      "normalScale": 0.32
+    },
+    {
+      "name": "CedarPlussage",
+      "label": "CedarPlussage",
+      "color": [
+        0.18698850875884424,
+        0.2120443975022877,
+        0.15105804687051058,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal057",
+      "normalScale": 0.32
+    },
+    {
+      "name": "CedarPlusedge",
+      "label": "CedarPlusedge",
+      "color": [
+        0.39929329990267437,
+        0.3392233349353267,
+        0.18698850875884424,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusoak",
+      "label": "CedarPlusoak",
+      "color": [
+        0.5113978188848795,
+        0.2388279842720483,
+        0.08241420588845923,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal057",
+      "normalScale": 0.32
+    },
+    {
+      "name": "CedarPlusink",
+      "label": "CedarPlusink",
+      "color": [
+        0.025371276904734584,
+        0.016067700890886875,
+        0.013473396940142641,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusgold",
+      "label": "CedarPlusgold",
+      "color": [
+        0.7226724536002546,
+        0.4423229488192018,
+        0.12752977781342206,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusred",
+      "label": "CedarPlusred",
+      "color": [
+        0.37867625092984036,
+        0.05284162552287903,
+        0.026548682828472916,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal142",
+      "normalScale": 0.68
+    },
+    {
+      "name": "CedarPlusteal",
+      "label": "CedarPlusteal",
+      "color": [
+        0.04943345755590796,
+        0.1701383732233124,
+        0.1572807278900734,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal092",
+      "normalScale": 0.23
+    },
+    {
+      "name": "CedarPlusmilk",
+      "label": "CedarPlusmilk",
+      "color": [
+        0.8671355375209048,
+        0.7742273142184416,
+        0.5795466117825252,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal092",
+      "normalScale": 0.23
+    },
+    {
+      "name": "CedarPlusleaf",
+      "label": "CedarPlusleaf",
+      "color": [
+        0.18014428915439032,
+        0.17677432164090326,
+        0.05284162552287903,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlussand",
+      "label": "CedarPlussand",
+      "color": [
+        0.7969165429079781,
+        0.505432468828216,
+        0.22331040834112742,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusrust",
+      "label": "CedarPlusrust",
+      "color": [
+        0.25084023643640047,
+        0.04943345755590796,
+        0.009021491898012131,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusblue",
+      "label": "CedarPlusblue",
+      "color": [
+        0.025371276904734584,
+        0.08021925873621505,
+        0.17677432164090326,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal092",
+      "normalScale": 0.23
+    },
+    {
+      "name": "CedarPlusberry",
+      "label": "CedarPlusberry",
+      "color": [
+        0.173439036332135,
+        0.00775102739766061,
+        0.0055217448502396585,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusmoss",
+      "label": "CedarPlusmoss",
+      "color": [
+        0.08690125178766034,
+        0.08690125178766034,
+        0.013473396940142641,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPluswheat",
+      "label": "CedarPluswheat",
+      "color": [
+        0.7742273142184416,
+        0.42590528570714575,
+        0.06190747560545576,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusmetal",
+      "label": "CedarPlusmetal",
+      "color": [
+        0.6320426176206414,
+        0.4647411349738896,
+        0.24680041960155044,
+        1
+      ],
+      "smoothness": 0.61,
+      "metallic": 0.54,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlussteel",
+      "label": "CedarPlussteel",
+      "color": [
+        0.5295232224172772,
+        0.5731588750675233,
+        0.5731588750675233,
+        1
+      ],
+      "smoothness": 0.72,
+      "metallic": 0.58,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusiron",
+      "label": "CedarPlusiron",
+      "color": [
+        0.05459227728176034,
+        0.042987010162657116,
+        0.03423020656508195,
+        1
+      ],
+      "smoothness": 0.31,
+      "metallic": 0.45,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusglass",
+      "label": "CedarPlusglass",
+      "color": [
+        0.4819522370506978,
+        0.7667436168621613,
+        0.7226724536002546,
+        0.19
+      ],
+      "smoothness": 0.83,
+      "metallic": 0.08,
+      "alphaMode": "BLEND",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusglint",
+      "label": "CedarPlusglint",
+      "color": [
+        0.9157501292792527,
+        1.0,
+        1.0,
+        0.33
+      ],
+      "smoothness": 0.91,
+      "metallic": 0.15,
+      "alphaMode": "BLEND",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPluslamp",
+      "label": "CedarPluslamp",
+      "color": [
+        1.0,
+        0.598941789493296,
+        0.2195197180748679,
+        1
+      ],
+      "smoothness": 0.57,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        1.12,
+        0.6708148042324916,
+        0.24586208424385206
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPluslinen",
+      "label": "CedarPluslinen",
+      "color": [
+        0.8591735696585323,
+        0.7592995506950911,
+        0.5542270877660852,
+        1
+      ],
+      "smoothness": 0.08,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "",
+      "normalMap": "Normal142",
+      "normalScale": 0.68
+    },
+    {
+      "name": "CedarPlusoven",
+      "label": "CedarPlusoven",
+      "color": [
+        0.013473396940142641,
+        0.026548682828472916,
+        0.03561436968491877,
+        1
+      ],
+      "smoothness": 0.86,
+      "metallic": 0.28,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "CedarPlusWeave",
+      "label": "CedarPlusWeave",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "smoothness": 0.09,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": "Detail0b92124997",
+      "normalMap": "Normal142",
+      "normalScale": 0.68
+    }
+  ]
+}

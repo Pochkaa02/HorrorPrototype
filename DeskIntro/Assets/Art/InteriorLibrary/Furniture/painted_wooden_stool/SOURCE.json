@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_stool",
+  "category": "Furniture",
+  "name": "Painted Wooden Stool",
+  "polycount": 676,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    384.83743369579315,
+    406.07430040836334,
+    578.9150850614533
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_stool",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_stool.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_stool/painted_wooden_stool_1k.fbx",
+      "md5": "96de63882c7ad4e5a9f3b3c0c9a67cee",
+      "size": 42508
+    },
+    {
+      "file": "Textures/painted_wooden_stool_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_nor_gl_1k.jpg",
+      "md5": "4518ff0d1d7dbf0c5cc2d06777e92a97",
+      "size": 489911
+    },
+    {
+      "file": "Textures/painted_wooden_stool_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_diff_1k.jpg",
+      "md5": "3118c86c770a6907d0347276deebd96c",
+      "size": 607519
+    },
+    {
+      "file": "Textures/painted_wooden_stool_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_arm_1k.jpg",
+      "md5": "9ffee9bb29a95f4ef24efb415b14f0b6",
+      "size": 751171
+    }
+  ]
+}

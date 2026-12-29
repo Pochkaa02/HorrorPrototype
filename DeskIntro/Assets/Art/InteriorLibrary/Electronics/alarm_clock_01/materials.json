@@ -1,0 +1,67 @@
+{
+  "materials": [
+    {
+      "name": "alarm_clock_01",
+      "albedo": "Textures/alarm_clock_01_diff_1k.jpg",
+      "normal": "Textures/alarm_clock_01_nor_gl_1k.jpg",
+      "arm": "Textures/alarm_clock_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "alarm_clock_01_Glass",
+      "albedo": "Textures/alarm_clock_01_diff_1k.jpg",
+      "normal": "Textures/alarm_clock_01_nor_gl_1k.jpg",
+      "arm": "Textures/alarm_clock_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "alarm_clock_01",
+      "materials": [
+        "alarm_clock_01",
+        "alarm_clock_01_Glass"
+      ]
+    },
+    {
+      "name": "houd_hand",
+      "materials": [
+        "alarm_clock_01"
+      ]
+    },
+    {
+      "name": "minute_hand",
+      "materials": [
+        "alarm_clock_01"
+      ]
+    },
+    {
+      "name": "second_hand",
+      "materials": [
+        "alarm_clock_01"
+      ]
+    }
+  ]
+}

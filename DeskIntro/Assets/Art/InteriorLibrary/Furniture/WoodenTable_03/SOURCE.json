@@ -1,0 +1,44 @@
+{
+  "id": "WoodenTable_03",
+  "category": "Furniture",
+  "name": "Wooden Table 03",
+  "polycount": 2298,
+  "authors": {
+    "Gabriel Radić": "All"
+  },
+  "dimensions": [
+    1326.8529176712036,
+    561.7093443870544,
+    830.0816416740417
+  ],
+  "source": "https://polyhaven.com/a/WoodenTable_03",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "WoodenTable_03.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/WoodenTable_03/WoodenTable_03_1k.fbx",
+      "md5": "5a599df454849beab8307bb73f63025c",
+      "size": 101532
+    },
+    {
+      "file": "Textures/WoodenTable_03_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_03/WoodenTable_03_nor_gl_1k.jpg",
+      "md5": "e1f3bc98701e2023e04693a161a1f19e",
+      "size": 127455
+    },
+    {
+      "file": "Textures/WoodenTable_03_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_03/WoodenTable_03_diff_1k.jpg",
+      "md5": "ecae62b62687a36123e7bbd839cb60cb",
+      "size": 154264
+    },
+    {
+      "file": "Textures/WoodenTable_03_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_03/WoodenTable_03_arm_1k.jpg",
+      "md5": "8660444d93aa788ec5358fe9a7a10476",
+      "size": 228450
+    }
+  ]
+}

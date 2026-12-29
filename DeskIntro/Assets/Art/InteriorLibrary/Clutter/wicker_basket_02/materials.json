@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "name": "wicker_basket_02",
+      "albedo": "Textures/wicker_basket_02_diff_1k.jpg",
+      "normal": "Textures/wicker_basket_02_nor_gl_1k.jpg",
+      "arm": "Textures/wicker_basket_02_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "wicker_basket_02_base",
+      "materials": [
+        "wicker_basket_02"
+      ]
+    },
+    {
+      "name": "wicker_basket_02_lid",
+      "materials": [
+        "wicker_basket_02"
+      ]
+    }
+  ]
+}

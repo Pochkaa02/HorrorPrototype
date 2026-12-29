@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "modern_coffee_table_01",
+      "albedo": "Textures/modern_coffee_table_01_diff_1k.jpg",
+      "normal": "Textures/modern_coffee_table_01_nor_gl_1k.jpg",
+      "arm": "Textures/modern_coffee_table_01_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "modern_coffee_table_01",
+      "materials": [
+        "modern_coffee_table_01"
+      ]
+    }
+  ]
+}

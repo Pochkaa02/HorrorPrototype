@@ -1,0 +1,62 @@
+{
+  "id": "vintage_radio_transceiver",
+  "category": "Electronics",
+  "name": "Vintage Radio Transceiver",
+  "polycount": 42350,
+  "authors": {
+    "Mateusz Sadek": "All"
+  },
+  "dimensions": [
+    618.1803643703461,
+    417.8741127252579,
+    434.39279100857675
+  ],
+  "source": "https://polyhaven.com/a/vintage_radio_transceiver",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_radio_transceiver.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_radio_transceiver/vintage_radio_transceiver_1k.fbx",
+      "md5": "47d22f941fa46bf2d1f3c297ba5bc649",
+      "size": 1530908
+    },
+    {
+      "file": "Textures/vintage_radio_transceiver_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_nor_gl_1k.jpg",
+      "md5": "854e6576a2f1e61ca311071baa89a435",
+      "size": 575198
+    },
+    {
+      "file": "Textures/vintage_radio_transceiver_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_diff_1k.jpg",
+      "md5": "368967f76872933710e77959659bda95",
+      "size": 754292
+    },
+    {
+      "file": "Textures/vintage_radio_transceiver_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_arm_1k.jpg",
+      "md5": "0bd1286f0c4cebbea0f3498e4453f72e",
+      "size": 943816
+    },
+    {
+      "file": "Textures/vintage_radio_transceiver_accessories_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_accessories_nor_gl_1k.jpg",
+      "md5": "f61ff0918376a7f7a0b40ab3ccbc20ef",
+      "size": 591038
+    },
+    {
+      "file": "Textures/vintage_radio_transceiver_accessories_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_accessories_diff_1k.jpg",
+      "md5": "858f7c7cf0c1ab38457b4dc70abbd82b",
+      "size": 739039
+    },
+    {
+      "file": "Textures/vintage_radio_transceiver_accessories_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_accessories_arm_1k.jpg",
+      "md5": "1951d58a87ae545213f642a0f4b30148",
+      "size": 932225
+    }
+  ]
+}

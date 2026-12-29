@@ -1,0 +1,42 @@
+{
+  "materials": [
+    {
+      "name": "russian_food_cans_01",
+      "albedo": "Textures/russian_food_cans_01_diff_1k.jpg",
+      "normal": "Textures/russian_food_cans_01_nor_gl_1k.jpg",
+      "arm": "Textures/russian_food_cans_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "russian_food_cans_01_salt_box",
+      "materials": [
+        "russian_food_cans_01"
+      ]
+    },
+    {
+      "name": "russian_food_cans_01_can_cond",
+      "materials": [
+        "russian_food_cans_01"
+      ]
+    },
+    {
+      "name": "russian_food_cans_01_can_fish",
+      "materials": [
+        "russian_food_cans_01"
+      ]
+    }
+  ]
+}

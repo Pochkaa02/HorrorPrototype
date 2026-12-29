@@ -1,0 +1,80 @@
+{
+  "id": "cassette_player",
+  "category": "Electronics",
+  "name": "Cassette Player",
+  "polycount": 4830,
+  "authors": {
+    "Oday Abuzaeed": "All"
+  },
+  "dimensions": [
+    129.46044653654099,
+    48.87990656585117,
+    236.81782186031342
+  ],
+  "source": "https://polyhaven.com/a/cassette_player",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "cassette_player.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/cassette_player/cassette_player_1k.fbx",
+      "md5": "e98063d7d61c6a1058877f2617bbf2b3",
+      "size": 233212
+    },
+    {
+      "file": "Textures/cassette_player_body_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_body_nor_gl_1k.jpg",
+      "md5": "ba648a99c4aa40ea0aac365a49864505",
+      "size": 138542
+    },
+    {
+      "file": "Textures/cassette_player_body_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_body_diff_1k.jpg",
+      "md5": "c59b047a7a4d0ab3bb806d4ad4fa0fcb",
+      "size": 92420
+    },
+    {
+      "file": "Textures/cassette_player_body_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_body_arm_1k.jpg",
+      "md5": "5ddc73de05f808c0e79669a0c4851c17",
+      "size": 180349
+    },
+    {
+      "file": "Textures/cassette_player_body_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_body_nor_gl_1k.jpg",
+      "md5": "ba648a99c4aa40ea0aac365a49864505",
+      "size": 138542
+    },
+    {
+      "file": "Textures/cassette_player_body_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_body_diff_1k.jpg",
+      "md5": "c59b047a7a4d0ab3bb806d4ad4fa0fcb",
+      "size": 92420
+    },
+    {
+      "file": "Textures/cassette_player_body_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_body_arm_1k.jpg",
+      "md5": "5ddc73de05f808c0e79669a0c4851c17",
+      "size": 180349
+    },
+    {
+      "file": "Textures/cassette_player_tape_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_tape_nor_gl_1k.jpg",
+      "md5": "e7bdf4c1098a1ea44567a90f6e82cac1",
+      "size": 119871
+    },
+    {
+      "file": "Textures/cassette_player_tape_orangeblue_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_tape_orangeblue_diff_1k.jpg",
+      "md5": "03062c000139772b84233434f74f1387",
+      "size": 155829
+    },
+    {
+      "file": "Textures/cassette_player_tape_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cassette_player/cassette_player_tape_arm_1k.jpg",
+      "md5": "4468d4aa2833be4b2d5cd4159ea59014",
+      "size": 102646
+    }
+  ]
+}

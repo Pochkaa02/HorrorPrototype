@@ -1,0 +1,44 @@
+{
+  "id": "wooden_bowl_01",
+  "category": "Kitchen",
+  "name": "Wooden Bowl 01",
+  "polycount": 14122,
+  "authors": {
+    "Oliver Harries": "All"
+  },
+  "dimensions": [
+    313.08163702487946,
+    309.1423809528351,
+    93.69255532510579
+  ],
+  "source": "https://polyhaven.com/a/wooden_bowl_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_bowl_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_bowl_01/wooden_bowl_01_1k.fbx",
+      "md5": "8d90d858cbdab9bdf6ed7b483bc6dda7",
+      "size": 651404
+    },
+    {
+      "file": "Textures/wooden_bowl_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_nor_gl_1k.jpg",
+      "md5": "ba2691b4cc8cfdbbd8ff5c5ae9bfadbc",
+      "size": 597196
+    },
+    {
+      "file": "Textures/wooden_bowl_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_diff_1k.jpg",
+      "md5": "64626044995a55e0525dbf8ad1388914",
+      "size": 450565
+    },
+    {
+      "file": "Textures/wooden_bowl_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_arm_1k.jpg",
+      "md5": "3bdbd9a9f73108f6a6b6c9a248aa1eb9",
+      "size": 451613
+    }
+  ]
+}

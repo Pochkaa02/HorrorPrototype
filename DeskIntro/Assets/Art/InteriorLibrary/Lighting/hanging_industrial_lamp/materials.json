@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "hanging_industrial_lamp",
+      "albedo": "Textures/hanging_industrial_lamp_diff_1k.jpg",
+      "normal": "Textures/hanging_industrial_lamp_nor_gl_1k.jpg",
+      "arm": "Textures/hanging_industrial_lamp_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "hanging_industrial_lamp_glass",
+      "albedo": "",
+      "normal": "Textures/hanging_industrial_lamp_glass_nor_gl_1k.jpg",
+      "arm": "",
+      "ao": "",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.10000000149011612,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "hanging_industrial_lamp",
+      "materials": [
+        "hanging_industrial_lamp",
+        "hanging_industrial_lamp_glass"
+      ]
+    }
+  ]
+}

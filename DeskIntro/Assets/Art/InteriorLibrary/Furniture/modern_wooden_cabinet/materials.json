@@ -1,0 +1,42 @@
+{
+  "materials": [
+    {
+      "name": "modern_wooden_cabinet",
+      "albedo": "Textures/modern_wooden_cabinet_diff_1k.jpg",
+      "normal": "Textures/modern_wooden_cabinet_nor_gl_1k.jpg",
+      "arm": "Textures/modern_wooden_cabinet_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "modern_wooden_cabinet_body",
+      "materials": [
+        "modern_wooden_cabinet"
+      ]
+    },
+    {
+      "name": "modern_wooden_cabinet_door_l",
+      "materials": [
+        "modern_wooden_cabinet"
+      ]
+    },
+    {
+      "name": "modern_wooden_cabinet_door_r",
+      "materials": [
+        "modern_wooden_cabinet"
+      ]
+    }
+  ]
+}

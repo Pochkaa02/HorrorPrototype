@@ -1,0 +1,132 @@
+{
+  "materials": [
+    {
+      "name": "vintage_radio_transceiver",
+      "albedo": "Textures/vintage_radio_transceiver_diff_1k.jpg",
+      "normal": "Textures/vintage_radio_transceiver_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_radio_transceiver_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "vintage_radio_transceiver_accessories",
+      "albedo": "Textures/vintage_radio_transceiver_accessories_diff_1k.jpg",
+      "normal": "Textures/vintage_radio_transceiver_accessories_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_radio_transceiver_accessories_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_radio_transceiver",
+      "materials": [
+        "vintage_radio_transceiver"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_dial",
+      "materials": [
+        "vintage_radio_transceiver"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_cable",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_antenna",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_antenna_plug_a",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_antenna_plug_b",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_microphone",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_microphone_plug",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_morse_key_arm",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_morse_key_base",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_morse_key_plug",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_speaker",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_speaker_plug",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_cables",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    },
+    {
+      "name": "vintage_radio_transceiver_cable_curve",
+      "materials": [
+        "vintage_radio_transceiver_accessories"
+      ]
+    }
+  ]
+}

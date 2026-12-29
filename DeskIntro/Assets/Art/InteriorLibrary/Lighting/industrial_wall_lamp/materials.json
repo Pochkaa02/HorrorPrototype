@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "industrial_wall_lamp",
+      "albedo": "Textures/industrial_wall_lamp_diff_1k.jpg",
+      "normal": "Textures/industrial_wall_lamp_nor_gl_1k.jpg",
+      "arm": "Textures/industrial_wall_lamp_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "industrial_wall_lamp_glass",
+      "albedo": "Textures/industrial_wall_lamp_glass_diff_1k.jpg",
+      "normal": "Textures/industrial_wall_lamp_glass_nor_gl_1k.jpg",
+      "arm": "Textures/industrial_wall_lamp_glass_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "industrial_wall_lamp",
+      "materials": [
+        "industrial_wall_lamp",
+        "industrial_wall_lamp_glass"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "industrial_wall_lamp",
+  "category": "Lighting",
+  "name": "Industrial Wall Lamp",
+  "polycount": 4446,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    273.4608203172684,
+    140.37844325849136,
+    429.90660667419434
+  ],
+  "source": "https://polyhaven.com/a/industrial_wall_lamp",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "industrial_wall_lamp.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/industrial_wall_lamp/industrial_wall_lamp_1k.fbx",
+      "md5": "1ba52267e8001c8bfae808b97611fd04",
+      "size": 153356
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_emissive_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_emissive_1k.jpg",
+      "md5": "32a123a424debe690c0bde4dc0ddeab0",
+      "size": 62349
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_nor_gl_1k.jpg",
+      "md5": "e1b1f9f223e26c4631418a338f1fe08f",
+      "size": 673018
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_diff_1k.jpg",
+      "md5": "fec1b0755dccb02b19b6a386169460cc",
+      "size": 669629
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_arm_1k.jpg",
+      "md5": "10de18cfac3070f42bc4fcd79d3993f4",
+      "size": 753080
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_glass_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_glass_nor_gl_1k.jpg",
+      "md5": "05d60c2d147a240b347023e01df7129f",
+      "size": 585913
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_glass_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_glass_diff_1k.jpg",
+      "md5": "3b92d16c0f316b2648e2c4dbd0ed4776",
+      "size": 316099
+    },
+    {
+      "file": "Textures/industrial_wall_lamp_glass_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_glass_arm_1k.jpg",
+      "md5": "8e7922054b07fcf58beb8009f88db049",
+      "size": 570850
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "wooden_spoon",
+  "category": "Kitchen",
+  "name": "Wooden Spoon",
+  "polycount": 6576,
+  "authors": {
+    "Ronnie Barter": "All"
+  },
+  "dimensions": [
+    86.66010573506355,
+    277.6350826025009,
+    25.113525800406933
+  ],
+  "source": "https://polyhaven.com/a/wooden_spoon",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_spoon.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_spoon/wooden_spoon_1k.fbx",
+      "md5": "5293407b8a3957c9fed9fada72ae9315",
+      "size": 220572
+    },
+    {
+      "file": "Textures/wooden_spoon_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_spoon/wooden_spoon_nor_gl_1k.jpg",
+      "md5": "58102c37108c8220bc1c6346e8eebeba",
+      "size": 851908
+    },
+    {
+      "file": "Textures/wooden_spoon_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_spoon/wooden_spoon_diff_1k.jpg",
+      "md5": "1ba18740c602184511f4e0816ac3828b",
+      "size": 416433
+    },
+    {
+      "file": "Textures/wooden_spoon_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_spoon/wooden_spoon_arm_1k.jpg",
+      "md5": "bb1e09d3e3b9bb49b4297acd1c095cdd",
+      "size": 550279
+    }
+  ]
+}

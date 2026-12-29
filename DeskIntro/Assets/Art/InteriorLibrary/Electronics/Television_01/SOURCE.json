@@ -1,0 +1,44 @@
+{
+  "id": "Television_01",
+  "category": "Electronics",
+  "name": "Television 01",
+  "polycount": 1918,
+  "authors": {
+    "Gabriel Radić": "All"
+  },
+  "dimensions": [
+    599.9999642372131,
+    470.8106815814972,
+    456.84892892313655
+  ],
+  "source": "https://polyhaven.com/a/Television_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "Television_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/Television_01/Television_01_1k.fbx",
+      "md5": "3abf6b33cc956c0c42c6e7f88e30bdb2",
+      "size": 79228
+    },
+    {
+      "file": "Textures/Television_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Television_01/Television_01_nor_gl_1k.jpg",
+      "md5": "3adb4f6549cc69edf82ccd8daa8e13cd",
+      "size": 144808
+    },
+    {
+      "file": "Textures/Television_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Television_01/Television_01_diff_1k.jpg",
+      "md5": "bf1b3d0563c279557acfed2402c421b1",
+      "size": 102231
+    },
+    {
+      "file": "Textures/Television_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Television_01/Television_01_arm_1k.jpg",
+      "md5": "b83392294cc663520e448f698b86da56",
+      "size": 190774
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "materials": [
+    {
+      "name": "metal_office_desk",
+      "albedo": "Textures/metal_office_desk_diff_1k.jpg",
+      "normal": "Textures/metal_office_desk_nor_gl_1k.jpg",
+      "arm": "Textures/metal_office_desk_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "metal_office_desk_drawer_06",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_tray_01",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_drawer_04",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_drawer_03",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_drawer_05",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_drawer_02",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_drawer_01",
+      "materials": [
+        "metal_office_desk"
+      ]
+    },
+    {
+      "name": "metal_office_desk_tray_02",
+      "materials": [
+        "metal_office_desk"
+      ]
+    }
+  ]
+}

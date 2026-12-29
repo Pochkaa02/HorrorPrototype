@@ -1,0 +1,44 @@
+{
+  "id": "WoodenTable_01",
+  "category": "Furniture",
+  "name": "Wooden Table 01",
+  "polycount": 952,
+  "authors": {
+    "Ethan Place": "All"
+  },
+  "dimensions": [
+    1799.6479272842407,
+    657.1746468544006,
+    548.8492709302584
+  ],
+  "source": "https://polyhaven.com/a/WoodenTable_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "WoodenTable_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/WoodenTable_01/WoodenTable_01_1k.fbx",
+      "md5": "c2f6ac1ede5d6dad15f4abaecb92ddff",
+      "size": 53372
+    },
+    {
+      "file": "Textures/WoodenTable_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_01/WoodenTable_01_nor_gl_1k.jpg",
+      "md5": "ac08715658eaf47e6df70a6026231fd2",
+      "size": 151350
+    },
+    {
+      "file": "Textures/WoodenTable_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_01/WoodenTable_01_diff_1k.jpg",
+      "md5": "be2bf3134566e1280412d191bd6657f8",
+      "size": 160147
+    },
+    {
+      "file": "Textures/WoodenTable_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_01/WoodenTable_01_arm_1k.jpg",
+      "md5": "266842045283ef1ea475386172e8aa2f",
+      "size": 198099
+    }
+  ]
+}

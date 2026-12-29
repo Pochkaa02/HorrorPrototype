@@ -1,0 +1,44 @@
+{
+  "id": "all_purpose_cleaner",
+  "category": "Clutter",
+  "name": "All Purpose Cleaner",
+  "polycount": 4624,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    156.8227931857109,
+    117.41002649068832,
+    319.7317017838941
+  ],
+  "source": "https://polyhaven.com/a/all_purpose_cleaner",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "all_purpose_cleaner.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/all_purpose_cleaner/all_purpose_cleaner_1k.fbx",
+      "md5": "15599daa13f580d0086aa37643df20c0",
+      "size": 161052
+    },
+    {
+      "file": "Textures/all_purpose_cleaner_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/all_purpose_cleaner/all_purpose_cleaner_nor_gl_1k.jpg",
+      "md5": "6ab9c098fa44bc8c7228a3eec7ca21ba",
+      "size": 146701
+    },
+    {
+      "file": "Textures/all_purpose_cleaner_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/all_purpose_cleaner/all_purpose_cleaner_diff_1k.jpg",
+      "md5": "12f1d13a4dbbb0ddddd190cc7c3ed95d",
+      "size": 355694
+    },
+    {
+      "file": "Textures/all_purpose_cleaner_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/all_purpose_cleaner/all_purpose_cleaner_arm_1k.jpg",
+      "md5": "1565e255630205029322614f8e661407",
+      "size": 432313
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "hanging_picture_frame_02",
+  "category": "Decor",
+  "name": "Hanging Picture Frame 02",
+  "polycount": 3678,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    751.8134415149689,
+    33.07514381594956,
+    499.9999701976776
+  ],
+  "source": "https://polyhaven.com/a/hanging_picture_frame_02",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "hanging_picture_frame_02.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/hanging_picture_frame_02/hanging_picture_frame_02_1k.fbx",
+      "md5": "ab609300f9ca366c08dc4050ab8996df",
+      "size": 152044
+    },
+    {
+      "file": "Textures/hanging_picture_frame_02_artwork_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_artwork_nor_gl_1k.jpg",
+      "md5": "5682ebd5c7acef6af307013b707affb0",
+      "size": 45035
+    },
+    {
+      "file": "Textures/hanging_picture_frame_02_artwork_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_artwork_diff_1k.jpg",
+      "md5": "4cc4caf766c1889ae5d7e8c71acbe19b",
+      "size": 138383
+    },
+    {
+      "file": "Textures/hanging_picture_frame_02_artwork_roughness_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_artwork_roughness_1k.jpg",
+      "md5": "ffe5f1805a7219ce745c950b71115bec",
+      "size": 74142
+    },
+    {
+      "file": "Textures/hanging_picture_frame_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_nor_gl_1k.jpg",
+      "md5": "bc686a415608ae66bd88f70d081fd572",
+      "size": 56776
+    },
+    {
+      "file": "Textures/hanging_picture_frame_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_diff_1k.jpg",
+      "md5": "906c164baad3f02b67244998b7558a9c",
+      "size": 146402
+    },
+    {
+      "file": "Textures/hanging_picture_frame_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_arm_1k.jpg",
+      "md5": "01e09bbe488c7a2953b5a207fdf192ca",
+      "size": 113780
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_shelves",
+  "category": "Furniture",
+  "name": "Painted Wooden Shelves",
+  "polycount": 524,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    511.115700006485,
+    367.09491535348883,
+    1125.072093855124
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_shelves",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_shelves.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_shelves/painted_wooden_shelves_1k.fbx",
+      "md5": "f24ef7b2a507e95b259670823ba48b6d",
+      "size": 41548
+    },
+    {
+      "file": "Textures/painted_wooden_shelves_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_shelves/painted_wooden_shelves_nor_gl_1k.jpg",
+      "md5": "2a1f2f0dd9fd556ca8809fd7a133bf3d",
+      "size": 843073
+    },
+    {
+      "file": "Textures/painted_wooden_shelves_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_shelves/painted_wooden_shelves_diff_1k.jpg",
+      "md5": "42dc5354c0626a2e13619f8df6fc260f",
+      "size": 509573
+    },
+    {
+      "file": "Textures/painted_wooden_shelves_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_shelves/painted_wooden_shelves_arm_1k.jpg",
+      "md5": "e97521e691aa2c5c15fa5634e7bdef8a",
+      "size": 734506
+    }
+  ]
+}

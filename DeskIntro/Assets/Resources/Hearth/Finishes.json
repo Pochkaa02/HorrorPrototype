@@ -1,0 +1,232 @@
+{
+  "finishes": [
+    {
+      "name": "Home_sage",
+      "label": "Home_sage",
+      "color": [
+        0.18698850875884424,
+        0.2120443975022877,
+        0.15105804687051058,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_gold",
+      "label": "Home_gold",
+      "color": [
+        0.7226724536002546,
+        0.4423229488192018,
+        0.12752977781342206,
+        1
+      ],
+      "smoothness": 0.28,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_teal",
+      "label": "Home_teal",
+      "color": [
+        0.04943345755590796,
+        0.1701383732233124,
+        0.1572807278900734,
+        1
+      ],
+      "smoothness": 0.43,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_metal",
+      "label": "Home_metal",
+      "color": [
+        0.6320426176206414,
+        0.4647411349738896,
+        0.24680041960155044,
+        1
+      ],
+      "smoothness": 0.61,
+      "metallic": 0.54,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_iron",
+      "label": "Home_iron",
+      "color": [
+        0.05459227728176034,
+        0.042987010162657116,
+        0.03423020656508195,
+        1
+      ],
+      "smoothness": 0.31,
+      "metallic": 0.45,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_lamp",
+      "label": "Home_lamp",
+      "color": [
+        1.0,
+        0.598941789493296,
+        0.2195197180748679,
+        1
+      ],
+      "smoothness": 0.57,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        1.12,
+        0.6708148042324916,
+        0.24586208424385206
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_walnut",
+      "label": "Home_walnut",
+      "color": [
+        0.18014428915439032,
+        0.05284162552287903,
+        0.017936433339950233,
+        1
+      ],
+      "smoothness": 0.37,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_rim",
+      "label": "Home_rim",
+      "color": [
+        0.31118049905798434,
+        0.12752977781342206,
+        0.051122050056493396,
+        1
+      ],
+      "smoothness": 0.45,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_brass",
+      "label": "Home_brass",
+      "color": [
+        0.5479935021969718,
+        0.31118049905798434,
+        0.09151835299891949,
+        1
+      ],
+      "smoothness": 0.59,
+      "metallic": 0.56,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_cotton",
+      "label": "Home_cotton",
+      "color": [
+        0.7969165429079781,
+        0.7011695015314021,
+        0.5113978188848795,
+        1
+      ],
+      "smoothness": 0.1,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_denim",
+      "label": "Home_denim",
+      "color": [
+        0.06190747560545576,
+        0.13609854973720245,
+        0.19751643144034023,
+        1
+      ],
+      "smoothness": 0.2,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    },
+    {
+      "name": "Home_porcelain",
+      "label": "Home_porcelain",
+      "color": [
+        1.0,
+        0.8751375823652049,
+        0.6592239918133873,
+        1
+      ],
+      "smoothness": 0.61,
+      "metallic": 0,
+      "alphaMode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseMap": ""
+    }
+  ]
+}

@@ -1,0 +1,1138 @@
+{
+  "finishes": [
+    {
+      "label": "Beech",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail000"
+    },
+    {
+      "label": "Cedar Walnut",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail5418c5f078",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail001"
+    },
+    {
+      "label": "Cedar Oat",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detaileba1c926b5",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail002"
+    },
+    {
+      "label": "Cedar Lake",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detailc2812c4eac",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail003"
+    },
+    {
+      "label": "Cedar Steel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail134623f82b",
+      "metallic": 0.35,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail004"
+    },
+    {
+      "label": "Coffee",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail005"
+    },
+    {
+      "label": "Coffee",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail006"
+    },
+    {
+      "label": "Cedar Steel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail134623f82b",
+      "metallic": 0.35,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail007"
+    },
+    {
+      "label": "Cedar Charcoal",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail5ae1df7cf4",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail008"
+    },
+    {
+      "label": "Cedar Lake",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detailc2812c4eac",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail009"
+    },
+    {
+      "label": "Cedar Flax",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail1defbcb5c1",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail010"
+    },
+    {
+      "label": "Juniper enamel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.6899999976158142,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail011"
+    },
+    {
+      "label": "Cedar Check",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail052963a001",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail012"
+    },
+    {
+      "label": "Oxblood",
+      "color": [
+        0.3199999928474426,
+        0.0430000014603138,
+        0.02500000037252903,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail013"
+    },
+    {
+      "label": "Cedar Steel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail134623f82b",
+      "metallic": 0.35,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail014"
+    },
+    {
+      "label": "List",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail68644c0987",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail015"
+    },
+    {
+      "label": "Cedar Steel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail134623f82b",
+      "metallic": 0.35,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail016"
+    },
+    {
+      "label": "Coffee",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail017"
+    },
+    {
+      "label": "Oxblood",
+      "color": [
+        0.3199999928474426,
+        0.0430000014603138,
+        0.02500000037252903,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail018"
+    },
+    {
+      "label": "Scouring fibre",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detaile97753b146",
+      "metallic": 0,
+      "smoothness": 0.06000000238418579,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail019"
+    },
+    {
+      "label": "Cedar Rose",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detaild376148065",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail020"
+    },
+    {
+      "label": "Ochre foam",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detaile97753b146",
+      "metallic": 0,
+      "smoothness": 0.07999998331069946,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail021"
+    },
+    {
+      "label": "Cedar Porcelain",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detaildc2caac2be",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail022"
+    },
+    {
+      "label": "Cedar Marine",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail867a96bac5",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail023"
+    },
+    {
+      "label": "Coffee",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail024"
+    },
+    {
+      "label": "Oxblood",
+      "color": [
+        0.3199999928474426,
+        0.0430000014603138,
+        0.02500000037252903,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail025"
+    },
+    {
+      "label": "Cedar Steel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail134623f82b",
+      "metallic": 0.35,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail026"
+    },
+    {
+      "label": "Clock",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail6b86357621",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail027"
+    },
+    {
+      "label": "Cedar Merlot",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detailc26c5a71a2",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail028"
+    },
+    {
+      "label": "Dial",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail53852822d3",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail029"
+    },
+    {
+      "label": "Rubber",
+      "color": [
+        0.08399999886751175,
+        0.05700000002980232,
+        0.03999999910593033,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail030"
+    },
+    {
+      "label": "Honey ivory",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail031"
+    },
+    {
+      "label": "Coffee",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail032"
+    },
+    {
+      "label": "Memo",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail23970ddf13",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail033"
+    },
+    {
+      "label": "Cedar Charcoal",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail5ae1df7cf4",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail034"
+    },
+    {
+      "label": "Beech",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail035"
+    },
+    {
+      "label": "Cedar Steel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail134623f82b",
+      "metallic": 0.35,
+      "smoothness": 0.38,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail036"
+    },
+    {
+      "label": "Antique nickel.001",
+      "color": [
+        0.4699999988079071,
+        0.36000001430511475,
+        0.2199999988079071,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0.7799999713897705,
+      "smoothness": 0.7100000083446503,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail037"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail038"
+    },
+    {
+      "label": "Calendar page",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detailbb9b736239",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail039"
+    },
+    {
+      "label": "Coffee.001",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail040"
+    },
+    {
+      "label": "Juniper enamel.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.6899999976158142,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail041"
+    },
+    {
+      "label": "Beech.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail042"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail043"
+    },
+    {
+      "label": "Oxblood.001",
+      "color": [
+        0.3199999928474426,
+        0.0430000014603138,
+        0.02500000037252903,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail044"
+    },
+    {
+      "label": "Oxblood.001",
+      "color": [
+        0.3199999928474426,
+        0.0430000014603138,
+        0.02500000037252903,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail045"
+    },
+    {
+      "label": "Crayon",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail6df62e0005",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail046"
+    },
+    {
+      "label": "Antique nickel.001",
+      "color": [
+        0.4699999988079071,
+        0.36000001430511475,
+        0.2199999988079071,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0.7799999713897705,
+      "smoothness": 0.7100000083446503,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail047"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail048"
+    },
+    {
+      "label": "Coffee.001",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail049"
+    },
+    {
+      "label": "Coffee.001",
+      "color": [
+        0.03500000014901161,
+        0.02199999988079071,
+        0.01600000075995922,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail050"
+    },
+    {
+      "label": "Antique nickel.001",
+      "color": [
+        0.4699999988079071,
+        0.36000001430511475,
+        0.2199999988079071,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0.7799999713897705,
+      "smoothness": 0.7100000083446503,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail051"
+    },
+    {
+      "label": "Scale",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail325a656391",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail052"
+    },
+    {
+      "label": "Oiled timber",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail5418c5f078",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail053"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail054"
+    },
+    {
+      "label": "Rubber.001",
+      "color": [
+        0.08399999886751175,
+        0.05700000002980232,
+        0.03999999910593033,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail055"
+    },
+    {
+      "label": "Beech.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail056"
+    },
+    {
+      "label": "Kilim",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail0b92124997",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail057"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail058"
+    },
+    {
+      "label": "Rubber.001",
+      "color": [
+        0.08399999886751175,
+        0.05700000002980232,
+        0.03999999910593033,
+        1
+      ],
+      "baseMap": "",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail059"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail060"
+    },
+    {
+      "label": "Juniper enamel.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.6899999976158142,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail061"
+    },
+    {
+      "label": "Honey ivory.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseMap": "Detail94a32026b3",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "name": "Detail062"
+    }
+  ]
+}

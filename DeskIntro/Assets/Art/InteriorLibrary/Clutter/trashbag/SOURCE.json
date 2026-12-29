@@ -1,0 +1,44 @@
+{
+  "id": "trashbag",
+  "category": "Clutter",
+  "name": "Trashbag",
+  "polycount": 4482,
+  "authors": {
+    "Benny Weimer": "All"
+  },
+  "dimensions": [
+    528.0700623989105,
+    462.893009185791,
+    574.9993845820427
+  ],
+  "source": "https://polyhaven.com/a/trashbag",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "trashbag.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/trashbag/trashbag_1k.fbx",
+      "md5": "af499779032990f49ccf890e97dead0d",
+      "size": 151148
+    },
+    {
+      "file": "Textures/trashbag_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/trashbag/trashbag_nor_gl_1k.jpg",
+      "md5": "e576356779a07ac478126012544ab7b7",
+      "size": 573449
+    },
+    {
+      "file": "Textures/trashbag_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/trashbag/trashbag_diff_1k.jpg",
+      "md5": "255360a490bf3838f55e7f21c7ab57ab",
+      "size": 332301
+    },
+    {
+      "file": "Textures/trashbag_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/trashbag/trashbag_arm_1k.jpg",
+      "md5": "1efc021580dd12ef73a27b5d974056aa",
+      "size": 684660
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "classic_laptop",
+  "category": "Electronics",
+  "name": "Classic Laptop",
+  "polycount": 14450,
+  "authors": {
+    "Arrangemonk": "All"
+  },
+  "dimensions": [
+    651.9346237182617,
+    485.9423041343689,
+    542.8108091000468
+  ],
+  "source": "https://polyhaven.com/a/classic_laptop",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "classic_laptop.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/classic_laptop/classic_laptop_1k.fbx",
+      "md5": "52aa4ccefab48d9ea82ba76aad25cc54",
+      "size": 487372
+    },
+    {
+      "file": "Textures/classic_laptop_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/classic_laptop/classic_laptop_nor_gl_1k.jpg",
+      "md5": "5039de6a8edd18f89dafbf77ab55b1cb",
+      "size": 445971
+    },
+    {
+      "file": "Textures/classic_laptop_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/classic_laptop/classic_laptop_diff_1k.jpg",
+      "md5": "b16478b0bfdaf836180867d26054435a",
+      "size": 524918
+    },
+    {
+      "file": "Textures/classic_laptop_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/classic_laptop/classic_laptop_arm_1k.jpg",
+      "md5": "bfdc7350cc006b818bb4163093fb1e28",
+      "size": 697150
+    }
+  ]
+}

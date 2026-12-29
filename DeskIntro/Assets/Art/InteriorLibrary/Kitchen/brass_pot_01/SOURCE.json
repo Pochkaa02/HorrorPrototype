@@ -1,0 +1,44 @@
+{
+  "id": "brass_pot_01",
+  "category": "Kitchen",
+  "name": "Brass Pot 01",
+  "polycount": 3760,
+  "authors": {
+    "Rico Cilliers": "All"
+  },
+  "dimensions": [
+    301.94565653800964,
+    301.69259011745453,
+    290.94765486661345
+  ],
+  "source": "https://polyhaven.com/a/brass_pot_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "brass_pot_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/brass_pot_01/brass_pot_01_1k.fbx",
+      "md5": "784ad6347260c037f535b31dbd4c158a",
+      "size": 180540
+    },
+    {
+      "file": "Textures/brass_pot_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_01/brass_pot_01_nor_gl_1k.jpg",
+      "md5": "77c56abc2eec2e40aa45eaad12ff76c5",
+      "size": 313819
+    },
+    {
+      "file": "Textures/brass_pot_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_01/brass_pot_01_diff_1k.jpg",
+      "md5": "dd37598e39de2c9415329868e6d5c8dd",
+      "size": 648842
+    },
+    {
+      "file": "Textures/brass_pot_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_01/brass_pot_01_arm_1k.jpg",
+      "md5": "6416768f2c7012fb1ad15513d6f345c3",
+      "size": 463572
+    }
+  ]
+}

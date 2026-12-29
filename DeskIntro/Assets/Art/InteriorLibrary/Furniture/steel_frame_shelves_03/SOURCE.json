@@ -1,0 +1,62 @@
+{
+  "id": "steel_frame_shelves_03",
+  "category": "Furniture",
+  "name": "Steel Frame Shelves 03",
+  "polycount": 8396,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    2351.0769605636597,
+    721.2460935115814,
+    2311.832904815674
+  ],
+  "source": "https://polyhaven.com/a/steel_frame_shelves_03",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "steel_frame_shelves_03.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/steel_frame_shelves_03/steel_frame_shelves_03_1k.fbx",
+      "md5": "7621a41f21be37e510d58a5975a2d803",
+      "size": 263228
+    },
+    {
+      "file": "Textures/steel_frame_shelves_03_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_03/steel_frame_shelves_03_nor_gl_1k.jpg",
+      "md5": "e1f11e6173107c6d2046f233b94da2e0",
+      "size": 504726
+    },
+    {
+      "file": "Textures/steel_frame_shelves_03_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_03/steel_frame_shelves_03_diff_1k.jpg",
+      "md5": "b3618cb3cb90a8c1539604b45941f2cb",
+      "size": 375274
+    },
+    {
+      "file": "Textures/steel_frame_shelves_03_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_03/steel_frame_shelves_03_arm_1k.jpg",
+      "md5": "960ad4572f3f43ed5a8783c06a70164f",
+      "size": 719712
+    },
+    {
+      "file": "Textures/steel_frame_shelves_03_drawers_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_03/steel_frame_shelves_03_drawers_nor_gl_1k.jpg",
+      "md5": "912c158eb332ed3d59c2727c083978d1",
+      "size": 487786
+    },
+    {
+      "file": "Textures/steel_frame_shelves_03_drawers_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_03/steel_frame_shelves_03_drawers_diff_1k.jpg",
+      "md5": "0e132ec1c91856326b0e286d4c5b307d",
+      "size": 663476
+    },
+    {
+      "file": "Textures/steel_frame_shelves_03_drawers_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_03/steel_frame_shelves_03_drawers_arm_1k.jpg",
+      "md5": "7316de210ab4f9b762e0aced9fe6ba20",
+      "size": 543122
+    }
+  ]
+}

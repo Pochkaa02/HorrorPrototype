@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "plastic_crate_02",
+      "albedo": "Textures/plastic_crate_02_diff_1k.jpg",
+      "normal": "Textures/plastic_crate_02_nor_gl_1k.jpg",
+      "arm": "Textures/plastic_crate_02_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        0.40816283226013184,
+        0,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": false,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "plastic_crate_02",
+      "materials": [
+        "plastic_crate_02"
+      ]
+    }
+  ]
+}

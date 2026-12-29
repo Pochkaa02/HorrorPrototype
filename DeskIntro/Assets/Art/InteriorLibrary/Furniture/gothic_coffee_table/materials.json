@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "gothic_coffee_table",
+      "albedo": "Textures/gothic_coffee_table_diff_1k.jpg",
+      "normal": "Textures/gothic_coffee_table_nor_gl_1k.jpg",
+      "arm": "Textures/gothic_coffee_table_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "gothic_coffee_table",
+      "materials": [
+        "gothic_coffee_table"
+      ]
+    }
+  ]
+}

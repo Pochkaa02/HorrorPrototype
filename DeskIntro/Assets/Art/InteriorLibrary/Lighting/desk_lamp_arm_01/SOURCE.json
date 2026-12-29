@@ -1,0 +1,45 @@
+{
+  "id": "desk_lamp_arm_01",
+  "category": "Lighting",
+  "name": "Desk Lamp Arm 01",
+  "polycount": 25710,
+  "authors": {
+    "Yann Kervran": "Rigging",
+    "Kuutti Siitonen": "Modeling & texturing"
+  },
+  "dimensions": [
+    617.3093914985657,
+    408.02252292633057,
+    879.0190517902374
+  ],
+  "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "desk_lamp_arm_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/desk_lamp_arm_01/desk_lamp_arm_01_1k.fbx",
+      "md5": "21f20854b6f97a147bdb093afbc3dedb",
+      "size": 2304508
+    },
+    {
+      "file": "Textures/desk_lamp_arm_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_nor_gl_1k.jpg",
+      "md5": "5aabbfe920ea6726d5299be7d6224551",
+      "size": 651826
+    },
+    {
+      "file": "Textures/desk_lamp_arm_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_diff_1k.jpg",
+      "md5": "a5c1bf5465da39ca6ca9039dd4e3fd66",
+      "size": 702522
+    },
+    {
+      "file": "Textures/desk_lamp_arm_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_arm_1k.jpg",
+      "md5": "0b887af80f561216baa3da94d001d51a",
+      "size": 780379
+    }
+  ]
+}

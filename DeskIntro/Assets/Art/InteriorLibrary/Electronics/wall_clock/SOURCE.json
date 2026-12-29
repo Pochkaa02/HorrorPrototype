@@ -1,0 +1,50 @@
+{
+  "id": "wall_clock",
+  "category": "Electronics",
+  "name": "Wall Clock",
+  "polycount": 3658,
+  "authors": {
+    "PierreB3D": "All"
+  },
+  "dimensions": [
+    320.4909861087799,
+    47.2230945505423,
+    320.4909861087799
+  ],
+  "source": "https://polyhaven.com/a/wall_clock",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wall_clock.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wall_clock/wall_clock_1k.fbx",
+      "md5": "45e6e0a9a6ac65cd33fb4609a5b470b0",
+      "size": 153756
+    },
+    {
+      "file": "Textures/wall_clock_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_nor_gl_1k.jpg",
+      "md5": "d6404c2ffb48b17fbeed2cb9bf187a29",
+      "size": 236489
+    },
+    {
+      "file": "Textures/wall_clock_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_diff_1k.jpg",
+      "md5": "32e8346296eebf4776e7e917f0080c7f",
+      "size": 366683
+    },
+    {
+      "file": "Textures/wall_clock_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_arm_1k.jpg",
+      "md5": "6d962d1263bd5b34e16a69fa5473e8ac",
+      "size": 444044
+    },
+    {
+      "file": "Textures/wall_clock_glass_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_glass_arm_1k.jpg",
+      "md5": "5e84b53fb7e087f4114de28d70787f5c",
+      "size": 376244
+    }
+  ]
+}

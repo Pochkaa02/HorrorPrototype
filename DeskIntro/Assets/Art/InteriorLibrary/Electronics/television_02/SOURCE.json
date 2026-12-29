@@ -1,0 +1,44 @@
+{
+  "id": "television_02",
+  "category": "Electronics",
+  "name": "Television 02",
+  "polycount": 2310,
+  "authors": {
+    "Benny Weimer": "All"
+  },
+  "dimensions": [
+    399.74847435951233,
+    350.19391775131226,
+    411.41476929375244
+  ],
+  "source": "https://polyhaven.com/a/television_02",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "television_02.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/television_02/television_02_1k.fbx",
+      "md5": "335385f93b238b430ce55cec9e90527a",
+      "size": 85116
+    },
+    {
+      "file": "Textures/television_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/television_02/television_02_nor_gl_1k.jpg",
+      "md5": "f7f3e0ea914c0fa01e3be02fc4146b3e",
+      "size": 292847
+    },
+    {
+      "file": "Textures/television_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/television_02/television_02_diff_1k.jpg",
+      "md5": "a80b482e7aa0b57c93978c11cc0d0a1b",
+      "size": 391490
+    },
+    {
+      "file": "Textures/television_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/television_02/television_02_arm_1k.jpg",
+      "md5": "607a19871471d04b32924fe0138b5423",
+      "size": 471183
+    }
+  ]
+}

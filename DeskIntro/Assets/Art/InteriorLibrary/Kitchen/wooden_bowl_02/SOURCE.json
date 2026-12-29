@@ -1,0 +1,44 @@
+{
+  "id": "wooden_bowl_02",
+  "category": "Kitchen",
+  "name": "Wooden Bowl 02",
+  "polycount": 4666,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    130.71347028017044,
+    124.53967705368996,
+    73.09794479806442
+  ],
+  "source": "https://polyhaven.com/a/wooden_bowl_02",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "wooden_bowl_02.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/wooden_bowl_02/wooden_bowl_02_1k.fbx",
+      "md5": "6bc9f4a82ce71186a43f68b86fb4f616",
+      "size": 147484
+    },
+    {
+      "file": "Textures/wooden_bowl_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_02/wooden_bowl_02_nor_gl_1k.jpg",
+      "md5": "76dedcb76919daaed23a3d7510c43257",
+      "size": 816221
+    },
+    {
+      "file": "Textures/wooden_bowl_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_02/wooden_bowl_02_diff_1k.jpg",
+      "md5": "69dfe9fa89f7458fbeb03300267a279d",
+      "size": 805338
+    },
+    {
+      "file": "Textures/wooden_bowl_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_02/wooden_bowl_02_arm_1k.jpg",
+      "md5": "a416eec6afe81cfc5b2a94cabe241f69",
+      "size": 770851
+    }
+  ]
+}

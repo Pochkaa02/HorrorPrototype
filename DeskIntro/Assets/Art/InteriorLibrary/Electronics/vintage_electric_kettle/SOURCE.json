@@ -1,0 +1,50 @@
+{
+  "id": "vintage_electric_kettle",
+  "category": "Electronics",
+  "name": "Vintage Electric Kettle",
+  "polycount": 14838,
+  "authors": {
+    "SV Garip": "All"
+  },
+  "dimensions": [
+    320.89072465896606,
+    248.55303764343262,
+    304.7400116920471
+  ],
+  "source": "https://polyhaven.com/a/vintage_electric_kettle",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_electric_kettle.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_electric_kettle/vintage_electric_kettle_1k.fbx",
+      "md5": "dc58179fa46c4202dea31c3276e089d3",
+      "size": 420620
+    },
+    {
+      "file": "Textures/vintage_electric_kettle_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_nor_gl_1k.jpg",
+      "md5": "a8d86ddd33e47a4781105f66582e4b7c",
+      "size": 624432
+    },
+    {
+      "file": "Textures/vintage_electric_kettle_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_diff_1k.jpg",
+      "md5": "758b520b36cd419442d06fa5ea2b4924",
+      "size": 584337
+    },
+    {
+      "file": "Textures/vintage_electric_kettle_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_arm_1k.jpg",
+      "md5": "3b2f4b53442fa5d3fac05da5c529aeb8",
+      "size": 756927
+    },
+    {
+      "file": "Textures/vintage_electric_kettle_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_diff_1k.jpg",
+      "md5": "758b520b36cd419442d06fa5ea2b4924",
+      "size": 584337
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "GothicCommode_01",
+  "category": "Furniture",
+  "name": "Gothic Commode 01",
+  "polycount": 3897,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    1201.4026641845703,
+    580.6596577167511,
+    1212.042630148815
+  ],
+  "source": "https://polyhaven.com/a/GothicCommode_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "GothicCommode_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/GothicCommode_01/GothicCommode_01_1k.fbx",
+      "md5": "09cbada383f6ee27e1ee39d78105d84c",
+      "size": 181948
+    },
+    {
+      "file": "Textures/GothicCommode_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicCommode_01/GothicCommode_01_nor_gl_1k.jpg",
+      "md5": "98f49cd397fc5ee4e95e7c33eef140f9",
+      "size": 148711
+    },
+    {
+      "file": "Textures/GothicCommode_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicCommode_01/GothicCommode_01_diff_1k.jpg",
+      "md5": "f4a5fb099986a9627f675efe1b77ae10",
+      "size": 139422
+    },
+    {
+      "file": "Textures/GothicCommode_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/GothicCommode_01/GothicCommode_01_arm_1k.jpg",
+      "md5": "b4eacccbd3add26eb3c714ea8585a90d",
+      "size": 173750
+    }
+  ]
+}

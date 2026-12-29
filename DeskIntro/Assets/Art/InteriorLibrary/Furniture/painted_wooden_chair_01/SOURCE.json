@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_chair_01",
+  "category": "Furniture",
+  "name": "Painted Wooden Chair 01",
+  "polycount": 724,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    431.75144493579865,
+    539.8241728544235,
+    956.4821355743334
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_chair_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_chair_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_chair_01/painted_wooden_chair_01_1k.fbx",
+      "md5": "1ef5a5bdf32a979c55357f35d01c96f9",
+      "size": 45884
+    },
+    {
+      "file": "Textures/painted_wooden_chair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_nor_gl_1k.jpg",
+      "md5": "5150e3034d2f69b0d7f0576955e51e3e",
+      "size": 140110
+    },
+    {
+      "file": "Textures/painted_wooden_chair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_diff_1k.jpg",
+      "md5": "94c34f4a211eec5bd30017564e09be4c",
+      "size": 168040
+    },
+    {
+      "file": "Textures/painted_wooden_chair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_arm_1k.jpg",
+      "md5": "2ee02ed8f2dda4303428eaf6443f928a",
+      "size": 144503
+    }
+  ]
+}

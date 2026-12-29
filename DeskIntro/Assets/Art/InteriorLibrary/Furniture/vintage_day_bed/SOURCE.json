@@ -1,0 +1,44 @@
+{
+  "id": "vintage_day_bed",
+  "category": "Furniture",
+  "name": "Vintage Day Bed",
+  "polycount": 2715,
+  "authors": {
+    "Aron Łyczek": "All"
+  },
+  "dimensions": [
+    1972.5552201271057,
+    854.77614402771,
+    1127.3465404283343
+  ],
+  "source": "https://polyhaven.com/a/vintage_day_bed",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_day_bed.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_day_bed/vintage_day_bed_1k.fbx",
+      "md5": "e9de6fd1f1cc13e4bdb015a0656ce5bc",
+      "size": 121948
+    },
+    {
+      "file": "Textures/vintage_day_bed_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_nor_gl_1k.jpg",
+      "md5": "273b3d446777942c7df2154465789777",
+      "size": 856688
+    },
+    {
+      "file": "Textures/vintage_day_bed_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_diff_1k.jpg",
+      "md5": "240104a7390e20898a234297b9030fac",
+      "size": 807128
+    },
+    {
+      "file": "Textures/vintage_day_bed_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_arm_1k.jpg",
+      "md5": "d7278e9bb05a5e612a71ef7b493e0be9",
+      "size": 678880
+    }
+  ]
+}

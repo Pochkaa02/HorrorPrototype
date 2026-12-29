@@ -1,0 +1,68 @@
+{
+  "id": "lantern_chandelier_01",
+  "category": "Lighting",
+  "name": "Lantern Chandelier 01",
+  "polycount": 5971,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    579.170286655426,
+    574.6368169784546,
+    877.587977796793
+  ],
+  "source": "https://polyhaven.com/a/lantern_chandelier_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "lantern_chandelier_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/lantern_chandelier_01/lantern_chandelier_01_1k.fbx",
+      "md5": "bb26384925a900c1f0698388c2f259f3",
+      "size": 274412
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_nor_gl_1k.jpg",
+      "md5": "dc586af8f1abf9950241eac67e5a6ba5",
+      "size": 163651
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_diff_1k.jpg",
+      "md5": "37d15a3440e919c20a6dfb4f8a9e68c9",
+      "size": 166693
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_arm_1k.jpg",
+      "md5": "c3f81f516235c19f5529db8eeed82967",
+      "size": 307956
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_glass_alpha_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_glass_alpha_1k.jpg",
+      "md5": "4baa22e6d91bdfc1784828914bb99410",
+      "size": 19893
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_glass_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_glass_nor_gl_1k.jpg",
+      "md5": "ae5f7fddd9b158f308e092216fcce457",
+      "size": 504041
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_glass_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_glass_diff_1k.jpg",
+      "md5": "3d1c653ffd71bad4cd59ac3c7b323faa",
+      "size": 22100
+    },
+    {
+      "file": "Textures/lantern_chandelier_01_glass_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lantern_chandelier_01/lantern_chandelier_01_glass_arm_1k.jpg",
+      "md5": "034728b008419f7e58c3100519d42c77",
+      "size": 23669
+    }
+  ]
+}

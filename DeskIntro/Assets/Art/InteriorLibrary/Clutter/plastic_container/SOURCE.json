@@ -1,0 +1,44 @@
+{
+  "id": "plastic_container",
+  "category": "Clutter",
+  "name": "Plastic Container",
+  "polycount": 4070,
+  "authors": {
+    "PierreB3D": "All"
+  },
+  "dimensions": [
+    895.0786888599396,
+    626.3633966445923,
+    429.68997440377774
+  ],
+  "source": "https://polyhaven.com/a/plastic_container",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "plastic_container.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/plastic_container/plastic_container_1k.fbx",
+      "md5": "089ea22e37c5d97b1eb3d5258dd26937",
+      "size": 176300
+    },
+    {
+      "file": "Textures/plastic_container_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_container/plastic_container_nor_gl_1k.jpg",
+      "md5": "5adb2775a16bbd9b41a8b0d3d296d2ba",
+      "size": 379919
+    },
+    {
+      "file": "Textures/plastic_container_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_container/plastic_container_diff_1k.jpg",
+      "md5": "52ceb155a0cdef49f1ac612b1e9127b8",
+      "size": 356554
+    },
+    {
+      "file": "Textures/plastic_container_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_container/plastic_container_arm_1k.jpg",
+      "md5": "b35d26ececce802c76f92d4253f4070f",
+      "size": 456742
+    }
+  ]
+}

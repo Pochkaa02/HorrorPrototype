@@ -1,0 +1,44 @@
+{
+  "id": "Sofa_01",
+  "category": "Furniture",
+  "name": "Sofa 01",
+  "polycount": 4101,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    1571.4675784111023,
+    658.0145359039307,
+    796.515051391907
+  ],
+  "source": "https://polyhaven.com/a/Sofa_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "Sofa_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/Sofa_01/Sofa_01_1k.fbx",
+      "md5": "9257693cc42d4478f0ed10e281683488",
+      "size": 191292
+    },
+    {
+      "file": "Textures/Sofa_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Sofa_01/Sofa_01_nor_gl_1k.jpg",
+      "md5": "7e4aca2b86e09375d25182c7bd4580db",
+      "size": 154517
+    },
+    {
+      "file": "Textures/Sofa_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Sofa_01/Sofa_01_diff_1k.jpg",
+      "md5": "a4d07c6c0fd696cb6fa4bd5bad1debc3",
+      "size": 134925
+    },
+    {
+      "file": "Textures/Sofa_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Sofa_01/Sofa_01_arm_1k.jpg",
+      "md5": "c7b757edd1f5fb506341be0063b9a3eb",
+      "size": 114593
+    }
+  ]
+}

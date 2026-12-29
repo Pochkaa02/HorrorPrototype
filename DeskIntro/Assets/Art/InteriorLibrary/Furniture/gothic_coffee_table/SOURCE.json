@@ -1,0 +1,44 @@
+{
+  "id": "gothic_coffee_table",
+  "category": "Furniture",
+  "name": "Gothic Coffee Table",
+  "polycount": 23836,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1443.0902004241943,
+    1443.0902004241943,
+    558.7729810795281
+  ],
+  "source": "https://polyhaven.com/a/gothic_coffee_table",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "gothic_coffee_table.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/gothic_coffee_table/gothic_coffee_table_1k.fbx",
+      "md5": "1339e8a2123853372fc58d46e3b0c0f5",
+      "size": 730572
+    },
+    {
+      "file": "Textures/gothic_coffee_table_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gothic_coffee_table/gothic_coffee_table_nor_gl_1k.jpg",
+      "md5": "9dc3073a3b210554be58db913116ffdb",
+      "size": 836624
+    },
+    {
+      "file": "Textures/gothic_coffee_table_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gothic_coffee_table/gothic_coffee_table_diff_1k.jpg",
+      "md5": "b21f338ebdfe546f17d2d5dd16150725",
+      "size": 618166
+    },
+    {
+      "file": "Textures/gothic_coffee_table_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/gothic_coffee_table/gothic_coffee_table_arm_1k.jpg",
+      "md5": "c950595ab24ec4ad0aafe24c08aec004",
+      "size": 965587
+    }
+  ]
+}

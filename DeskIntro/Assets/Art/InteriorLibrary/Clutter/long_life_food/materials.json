@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "name": "long_life_food",
+      "albedo": "Textures/long_life_food_diff_1k.jpg",
+      "normal": "Textures/long_life_food_nor_gl_1k.jpg",
+      "arm": "Textures/long_life_food_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "long_life_food_milk",
+      "materials": [
+        "long_life_food"
+      ]
+    },
+    {
+      "name": "long_life_food_tomatoes",
+      "materials": [
+        "long_life_food"
+      ]
+    },
+    {
+      "name": "long_life_food_beans",
+      "materials": [
+        "long_life_food"
+      ]
+    },
+    {
+      "name": "long_life_food_sardines",
+      "materials": [
+        "long_life_food"
+      ]
+    }
+  ]
+}

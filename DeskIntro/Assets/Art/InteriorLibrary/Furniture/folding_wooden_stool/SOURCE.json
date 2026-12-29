@@ -1,0 +1,44 @@
+{
+  "id": "folding_wooden_stool",
+  "category": "Furniture",
+  "name": "Folding Wooden Stool",
+  "polycount": 6324,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    527.8338193893433,
+    547.0837950706482,
+    441.96850061416626
+  ],
+  "source": "https://polyhaven.com/a/folding_wooden_stool",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "folding_wooden_stool.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/folding_wooden_stool/folding_wooden_stool_1k.fbx",
+      "md5": "900452e58066977fea9c3a8ded33ffc0",
+      "size": 209148
+    },
+    {
+      "file": "Textures/folding_wooden_stool_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_nor_gl_1k.jpg",
+      "md5": "599b7f28e1f37de954e103deb03bca88",
+      "size": 726559
+    },
+    {
+      "file": "Textures/folding_wooden_stool_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_diff_1k.jpg",
+      "md5": "d3810ba0c43af48a0fb0039a52f28ca8",
+      "size": 661939
+    },
+    {
+      "file": "Textures/folding_wooden_stool_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_arm_1k.jpg",
+      "md5": "2251302db3afb4b81293e593f1feb4ae",
+      "size": 683576
+    }
+  ]
+}

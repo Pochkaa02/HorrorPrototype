@@ -1,0 +1,44 @@
+{
+  "id": "vintage_stapler",
+  "category": "Clutter",
+  "name": "Vintage Stapler",
+  "polycount": 4370,
+  "authors": {
+    "Mateusz Sadek": "All"
+  },
+  "dimensions": [
+    208.4641233086586,
+    47.41005226969719,
+    95.26899177581072
+  ],
+  "source": "https://polyhaven.com/a/vintage_stapler",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_stapler.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_stapler/vintage_stapler_1k.fbx",
+      "md5": "37a1380db66e9835308b5c3e5c8e7fb3",
+      "size": 197372
+    },
+    {
+      "file": "Textures/vintage_stapler_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_stapler/vintage_stapler_nor_gl_1k.jpg",
+      "md5": "28a86842c933457a1a308862c4d313a3",
+      "size": 536378
+    },
+    {
+      "file": "Textures/vintage_stapler_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_stapler/vintage_stapler_diff_1k.jpg",
+      "md5": "e7a5f1f3fb9937024a54e18ab837372a",
+      "size": 797565
+    },
+    {
+      "file": "Textures/vintage_stapler_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_stapler/vintage_stapler_arm_1k.jpg",
+      "md5": "c4c6c079a64732dba504525e4b0d74e3",
+      "size": 821614
+    }
+  ]
+}

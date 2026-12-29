@@ -1,0 +1,44 @@
+{
+  "id": "painted_wooden_cabinet",
+  "category": "Furniture",
+  "name": "Painted Wooden Cabinet",
+  "polycount": 2227,
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+    1194.674551486969,
+    616.6356205940247,
+    1181.8697528215125
+  ],
+  "source": "https://polyhaven.com/a/painted_wooden_cabinet",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "painted_wooden_cabinet.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/painted_wooden_cabinet/painted_wooden_cabinet_1k.fbx",
+      "md5": "040884781ea5d2eb3661ef8ab35f2426",
+      "size": 101692
+    },
+    {
+      "file": "Textures/painted_wooden_cabinet_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet/painted_wooden_cabinet_nor_gl_1k.jpg",
+      "md5": "e39fdc39e2fce036fd7a904ea3862671",
+      "size": 463678
+    },
+    {
+      "file": "Textures/painted_wooden_cabinet_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet/painted_wooden_cabinet_diff_1k.jpg",
+      "md5": "cab7d6088249cb2687e0c79b2cdf62c5",
+      "size": 688654
+    },
+    {
+      "file": "Textures/painted_wooden_cabinet_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet/painted_wooden_cabinet_arm_1k.jpg",
+      "md5": "616ce8f1c545087c463b79e7bea952a6",
+      "size": 622122
+    }
+  ]
+}

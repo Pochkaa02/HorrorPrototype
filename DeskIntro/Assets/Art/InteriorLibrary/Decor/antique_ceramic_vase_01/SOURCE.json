@@ -1,0 +1,44 @@
+{
+  "id": "antique_ceramic_vase_01",
+  "category": "Decor",
+  "name": "Antique Ceramic Vase 01",
+  "polycount": 9408,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    255.02996146678925,
+    255.02994656562805,
+    439.553053722193
+  ],
+  "source": "https://polyhaven.com/a/antique_ceramic_vase_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "antique_ceramic_vase_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_1k.fbx",
+      "md5": "04f689e43308bcad42b4373744024314",
+      "size": 241404
+    },
+    {
+      "file": "Textures/antique_ceramic_vase_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_nor_gl_1k.jpg",
+      "md5": "07fef9d384b8e73d1b03604103ed0b65",
+      "size": 33062
+    },
+    {
+      "file": "Textures/antique_ceramic_vase_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_diff_1k.jpg",
+      "md5": "a3de8212967f9e230364c5948e1581a5",
+      "size": 192337
+    },
+    {
+      "file": "Textures/antique_ceramic_vase_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_arm_1k.jpg",
+      "md5": "ca1d7269913774a351bdf10058d7f06f",
+      "size": 80537
+    }
+  ]
+}

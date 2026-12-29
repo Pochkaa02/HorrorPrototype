@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "vintage_day_bed",
+      "albedo": "Textures/vintage_day_bed_diff_1k.jpg",
+      "normal": "Textures/vintage_day_bed_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_day_bed_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_day_bed",
+      "materials": [
+        "vintage_day_bed"
+      ]
+    }
+  ]
+}

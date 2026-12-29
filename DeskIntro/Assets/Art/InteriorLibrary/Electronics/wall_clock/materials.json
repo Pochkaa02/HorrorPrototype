@@ -1,0 +1,67 @@
+{
+  "materials": [
+    {
+      "name": "wall_clock",
+      "albedo": "Textures/wall_clock_diff_1k.jpg",
+      "normal": "Textures/wall_clock_nor_gl_1k.jpg",
+      "arm": "Textures/wall_clock_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "wall_clock_glass",
+      "albedo": "",
+      "normal": "",
+      "arm": "Textures/wall_clock_glass_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        0.4000000059604645
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "wall_clock_minute_hand",
+      "materials": [
+        "wall_clock"
+      ]
+    },
+    {
+      "name": "wall_clock_second_hand",
+      "materials": [
+        "wall_clock"
+      ]
+    },
+    {
+      "name": "wall_clock_hours_hand",
+      "materials": [
+        "wall_clock"
+      ]
+    },
+    {
+      "name": "wall_clock",
+      "materials": [
+        "wall_clock",
+        "wall_clock_glass"
+      ]
+    }
+  ]
+}

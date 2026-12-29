@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "industrial_wall_sconce",
+      "albedo": "Textures/industrial_wall_sconce_diff_1k.jpg",
+      "normal": "Textures/industrial_wall_sconce_nor_gl_1k.jpg",
+      "arm": "Textures/industrial_wall_sconce_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "industrial_wall_sconce_bulb",
+      "albedo": "Textures/industrial_wall_sconce_bulb_diff_1k.jpg",
+      "normal": "",
+      "arm": "Textures/industrial_wall_sconce_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "industrial_wall_sconce",
+      "materials": [
+        "industrial_wall_sconce",
+        "industrial_wall_sconce_bulb"
+      ]
+    }
+  ]
+}

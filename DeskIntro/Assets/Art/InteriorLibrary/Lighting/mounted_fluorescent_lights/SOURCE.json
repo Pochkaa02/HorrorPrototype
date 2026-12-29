@@ -1,0 +1,50 @@
+{
+  "id": "mounted_fluorescent_lights",
+  "category": "Lighting",
+  "name": "Mounted Fluorescent Lights",
+  "polycount": 17820,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    912.1809005737305,
+    645.4365849494934,
+    35.35318718786584
+  ],
+  "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "mounted_fluorescent_lights.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_1k.fbx",
+      "md5": "75a10efd3fe0d067d0c8e6abb2934cf3",
+      "size": 502044
+    },
+    {
+      "file": "Textures/mounted_fluorescent_lights_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_nor_gl_1k.jpg",
+      "md5": "a8dab38ecb28d219153f5825047f1850",
+      "size": 267596
+    },
+    {
+      "file": "Textures/mounted_fluorescent_lights_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_diff_1k.jpg",
+      "md5": "339f4535ee201a3da7a67f63af51a106",
+      "size": 299833
+    },
+    {
+      "file": "Textures/mounted_fluorescent_lights_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_arm_1k.jpg",
+      "md5": "323b680f62a64d9cabba46c9ef99f49d",
+      "size": 652812
+    },
+    {
+      "file": "Textures/mounted_fluorescent_lights_emission_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_emission_1k.jpg",
+      "md5": "ebf1ba7f8fd5ced02d4e372dc12c013e",
+      "size": 71330
+    }
+  ]
+}

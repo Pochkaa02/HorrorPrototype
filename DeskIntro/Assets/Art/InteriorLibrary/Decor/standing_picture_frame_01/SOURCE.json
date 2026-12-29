@@ -1,0 +1,80 @@
+{
+  "id": "standing_picture_frame_01",
+  "category": "Decor",
+  "name": "Standing Picture Frame 01",
+  "polycount": 1634,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    200.7998451590538,
+    100.2768762409687,
+    249.65811520814896
+  ],
+  "source": "https://polyhaven.com/a/standing_picture_frame_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "standing_picture_frame_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/standing_picture_frame_01/standing_picture_frame_01_1k.fbx",
+      "md5": "6d712ab054ab59795584221fd197e992",
+      "size": 84572
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_nor_gl_1k.jpg",
+      "md5": "d5e15327a5729ffd12079b047a6d9aeb",
+      "size": 36570
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_diff_1k.jpg",
+      "md5": "6932ac7b367f2580224bbcf8c9a4dc4b",
+      "size": 94436
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_arm_1k.jpg",
+      "md5": "c355702b7712e808b3a82868205a77bb",
+      "size": 107611
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_artwork_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_nor_gl_1k.jpg",
+      "md5": "b487da64181c500852ee514b8ae5e4a3",
+      "size": 17077
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_artwork_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_diff_1k.jpg",
+      "md5": "361854894b0f28fe681b53d350d2e808",
+      "size": 116687
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_artwork_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_rough_1k.jpg",
+      "md5": "b8e5b8431b0c53b20d83ec0bcff51747",
+      "size": 12684
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_nor_gl_1k.jpg",
+      "md5": "d5e15327a5729ffd12079b047a6d9aeb",
+      "size": 36570
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_diff_1k.jpg",
+      "md5": "6932ac7b367f2580224bbcf8c9a4dc4b",
+      "size": 94436
+    },
+    {
+      "file": "Textures/standing_picture_frame_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_arm_1k.jpg",
+      "md5": "c355702b7712e808b3a82868205a77bb",
+      "size": 107611
+    }
+  ]
+}

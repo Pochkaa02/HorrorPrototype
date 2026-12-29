@@ -1,0 +1,44 @@
+{
+  "id": "ceramic_pot",
+  "category": "Kitchen",
+  "name": "Ceramic Pot",
+  "polycount": 3592,
+  "authors": {
+    "Aron Łyczek": "All"
+  },
+  "dimensions": [
+    656.2502980232239,
+    501.7523765563965,
+    371.66545377112925
+  ],
+  "source": "https://polyhaven.com/a/ceramic_pot",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "ceramic_pot.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/ceramic_pot/ceramic_pot_1k.fbx",
+      "md5": "9eb6709de1ca2c2277257f35e23245d2",
+      "size": 121228
+    },
+    {
+      "file": "Textures/ceramic_pot_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_nor_gl_1k.jpg",
+      "md5": "a40c80e5e4f9fa107d2c2dc8983d2867",
+      "size": 252874
+    },
+    {
+      "file": "Textures/ceramic_pot_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_diff_1k.jpg",
+      "md5": "85746a999ed333628143b3ad2c0b7f42",
+      "size": 664480
+    },
+    {
+      "file": "Textures/ceramic_pot_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_arm_1k.jpg",
+      "md5": "e45cd9ad939172ae7b94fd455bc44c08",
+      "size": 633246
+    }
+  ]
+}

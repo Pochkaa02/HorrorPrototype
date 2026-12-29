@@ -1,0 +1,44 @@
+{
+  "id": "steel_frame_shelves_01",
+  "category": "Furniture",
+  "name": "Steel Frame Shelves 01",
+  "polycount": 4348,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    1097.4148511886597,
+    502.1176338195801,
+    2140.5010361922905
+  ],
+  "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "steel_frame_shelves_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/steel_frame_shelves_01/steel_frame_shelves_01_1k.fbx",
+      "md5": "0898f8f157ba8991da239fa0b701961c",
+      "size": 147676
+    },
+    {
+      "file": "Textures/steel_frame_shelves_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_01/steel_frame_shelves_01_nor_gl_1k.jpg",
+      "md5": "a87fd3930fc88524d1f43c23e2725fc0",
+      "size": 318836
+    },
+    {
+      "file": "Textures/steel_frame_shelves_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_01/steel_frame_shelves_01_diff_1k.jpg",
+      "md5": "65520a03f0caf855bcb74a7842a0f937",
+      "size": 477882
+    },
+    {
+      "file": "Textures/steel_frame_shelves_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/steel_frame_shelves_01/steel_frame_shelves_01_arm_1k.jpg",
+      "md5": "2adddc4cd4dc2be76c171791bb5338cd",
+      "size": 655560
+    }
+  ]
+}

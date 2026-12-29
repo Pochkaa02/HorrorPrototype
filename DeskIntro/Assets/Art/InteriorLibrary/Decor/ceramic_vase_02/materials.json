@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "ceramic_vase_02",
+      "albedo": "Textures/ceramic_vase_02_diff_1k.jpg",
+      "normal": "Textures/ceramic_vase_02_nor_gl_1k.jpg",
+      "arm": "Textures/ceramic_vase_02_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "ceramic_vase_02",
+      "materials": [
+        "ceramic_vase_02"
+      ]
+    }
+  ]
+}

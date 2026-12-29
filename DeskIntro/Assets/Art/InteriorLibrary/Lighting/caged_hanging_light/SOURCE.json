@@ -1,0 +1,50 @@
+{
+  "id": "caged_hanging_light",
+  "category": "Lighting",
+  "name": "Caged Hanging Light",
+  "polycount": 22893,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1161.8340015411377,
+    314.8960471153259,
+    750.0966191291809
+  ],
+  "source": "https://polyhaven.com/a/caged_hanging_light",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "caged_hanging_light.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/caged_hanging_light/caged_hanging_light_1k.fbx",
+      "md5": "e539d0c9b4dd8dd45c812ec83f1390d5",
+      "size": 644012
+    },
+    {
+      "file": "Textures/caged_hanging_light_emissive_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/caged_hanging_light/caged_hanging_light_emissive_1k.jpg",
+      "md5": "b2dcea07375dc5ace5819e9077e029e4",
+      "size": 64111
+    },
+    {
+      "file": "Textures/caged_hanging_light_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/caged_hanging_light/caged_hanging_light_nor_gl_1k.jpg",
+      "md5": "8f07935f84220fc22f97062b31cd7e54",
+      "size": 723864
+    },
+    {
+      "file": "Textures/caged_hanging_light_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/caged_hanging_light/caged_hanging_light_diff_1k.jpg",
+      "md5": "22233dfbdc8339a55c04b230b6cf2668",
+      "size": 606043
+    },
+    {
+      "file": "Textures/caged_hanging_light_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/caged_hanging_light/caged_hanging_light_arm_1k.jpg",
+      "md5": "925175c279b908dfe65e071e0e0adbbb",
+      "size": 958332
+    }
+  ]
+}

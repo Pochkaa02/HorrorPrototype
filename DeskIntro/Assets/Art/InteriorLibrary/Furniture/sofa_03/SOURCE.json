@@ -1,0 +1,50 @@
+{
+  "id": "sofa_03",
+  "category": "Furniture",
+  "name": "Sofa 03",
+  "polycount": 8004,
+  "authors": {
+    "Fran Calvente": "All"
+  },
+  "dimensions": [
+    2731.17733001709,
+    925.0842034816742,
+    1118.2640366605483
+  ],
+  "source": "https://polyhaven.com/a/sofa_03",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "sofa_03.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/sofa_03/sofa_03_1k.fbx",
+      "md5": "b3ea4523f917f6cb7151d83d798ae993",
+      "size": 281644
+    },
+    {
+      "file": "Textures/sofa_03_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_03/sofa_03_nor_gl_1k.jpg",
+      "md5": "dec3ec9d5d1ad2abf260e58b67e5cd0e",
+      "size": 112563
+    },
+    {
+      "file": "Textures/sofa_03_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_03/sofa_03_diff_1k.jpg",
+      "md5": "1f33a1431d98e1560a04b661e786b45b",
+      "size": 151815
+    },
+    {
+      "file": "Textures/sofa_03_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_03/sofa_03_rough_1k.jpg",
+      "md5": "c3fe733eb2cef0424d5530e067518d60",
+      "size": 170206
+    },
+    {
+      "file": "Textures/sofa_03_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_03/sofa_03_diff_1k.jpg",
+      "md5": "1f33a1431d98e1560a04b661e786b45b",
+      "size": 151815
+    }
+  ]
+}

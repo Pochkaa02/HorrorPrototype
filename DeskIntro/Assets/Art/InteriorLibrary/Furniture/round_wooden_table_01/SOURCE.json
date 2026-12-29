@@ -1,0 +1,44 @@
+{
+  "id": "round_wooden_table_01",
+  "category": "Furniture",
+  "name": "Round Wooden Table 01",
+  "polycount": 8640,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1399.3489742279053,
+    1399.3489146232605,
+    1005.0213932991028
+  ],
+  "source": "https://polyhaven.com/a/round_wooden_table_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "round_wooden_table_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/round_wooden_table_01/round_wooden_table_01_1k.fbx",
+      "md5": "b90df9419afc40d2390b46cd76825af6",
+      "size": 271900
+    },
+    {
+      "file": "Textures/round_wooden_table_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/round_wooden_table_01/round_wooden_table_01_nor_gl_1k.jpg",
+      "md5": "3d0f124a495db5eeca16db53c188729d",
+      "size": 50832
+    },
+    {
+      "file": "Textures/round_wooden_table_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/round_wooden_table_01/round_wooden_table_01_diff_1k.jpg",
+      "md5": "4be9c5bc6b73f42541fb461c19169c56",
+      "size": 117911
+    },
+    {
+      "file": "Textures/round_wooden_table_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/round_wooden_table_01/round_wooden_table_01_arm_1k.jpg",
+      "md5": "2dc3f86e564b407141c6c216760d8bb6",
+      "size": 134854
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "plastic_thermos",
+  "category": "Kitchen",
+  "name": "Plastic Thermos",
+  "polycount": 5514,
+  "authors": {
+    "PierreB3D": "All"
+  },
+  "dimensions": [
+    140.56628569960594,
+    109.29546505212784,
+    320.4147517681122
+  ],
+  "source": "https://polyhaven.com/a/plastic_thermos",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "plastic_thermos.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/plastic_thermos/plastic_thermos_1k.fbx",
+      "md5": "5adecafd7c51556257234287fbe62152",
+      "size": 163324
+    },
+    {
+      "file": "Textures/plastic_thermos_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_thermos/plastic_thermos_nor_gl_1k.jpg",
+      "md5": "1f60440a80168aa1a53067024207db96",
+      "size": 364839
+    },
+    {
+      "file": "Textures/plastic_thermos_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_thermos/plastic_thermos_diff_1k.jpg",
+      "md5": "a7609b0cb49b723b9c395fbc8c421b72",
+      "size": 289855
+    },
+    {
+      "file": "Textures/plastic_thermos_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_thermos/plastic_thermos_arm_1k.jpg",
+      "md5": "5783b060d6640955982a0e47f31774bf",
+      "size": 678833
+    }
+  ]
+}

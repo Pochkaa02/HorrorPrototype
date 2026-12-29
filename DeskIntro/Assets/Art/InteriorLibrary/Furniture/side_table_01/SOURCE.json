@@ -1,0 +1,44 @@
+{
+  "id": "side_table_01",
+  "category": "Furniture",
+  "name": "Side Table 01",
+  "polycount": 2756,
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "dimensions": [
+    550.0000715255737,
+    450.00001788139343,
+    550.6622816901654
+  ],
+  "source": "https://polyhaven.com/a/side_table_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "side_table_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/side_table_01/side_table_01_1k.fbx",
+      "md5": "344119712c0b0c5ff46b724981f94abf",
+      "size": 98268
+    },
+    {
+      "file": "Textures/side_table_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/side_table_01/side_table_01_nor_gl_1k.jpg",
+      "md5": "9252911489f1024faad8bb1443d31d9e",
+      "size": 71744
+    },
+    {
+      "file": "Textures/side_table_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/side_table_01/side_table_01_diff_1k.jpg",
+      "md5": "858d3b2c5f7f4c733a5c6a32183b11de",
+      "size": 183315
+    },
+    {
+      "file": "Textures/side_table_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/side_table_01/side_table_01_arm_1k.jpg",
+      "md5": "79435258a51369b735349763689f1cba",
+      "size": 129725
+    }
+  ]
+}

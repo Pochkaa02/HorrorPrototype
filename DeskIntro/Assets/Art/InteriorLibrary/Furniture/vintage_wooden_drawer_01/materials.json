@@ -1,0 +1,66 @@
+{
+  "materials": [
+    {
+      "name": "vintage_wooden_drawer_01",
+      "albedo": "Textures/vintage_wooden_drawer_01_diff_1k.jpg",
+      "normal": "Textures/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_wooden_drawer_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_wooden_drawer_01_body",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "name": "vintage_wooden_drawer_01_drawer01",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "name": "vintage_wooden_drawer_01_drawer02",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "name": "vintage_wooden_drawer_01_drawer03",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "name": "vintage_wooden_drawer_01_drawer04",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "name": "vintage_wooden_drawer_01_drawer05",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "name": "vintage_wooden_drawer_01_drawer06",
+      "materials": [
+        "vintage_wooden_drawer_01"
+      ]
+    }
+  ]
+}

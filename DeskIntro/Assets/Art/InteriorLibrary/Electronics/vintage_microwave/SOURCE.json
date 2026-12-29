@@ -1,0 +1,50 @@
+{
+  "id": "vintage_microwave",
+  "category": "Electronics",
+  "name": "Vintage Microwave",
+  "polycount": 8120,
+  "authors": {
+    "Adam Nekola": "All"
+  },
+  "dimensions": [
+    1073.7111568450928,
+    745.5552816390991,
+    525.8261561393738
+  ],
+  "source": "https://polyhaven.com/a/vintage_microwave",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "vintage_microwave.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/vintage_microwave/vintage_microwave_1k.fbx",
+      "md5": "3e719395732c5bc1b3a47e19aaf6cb69",
+      "size": 256300
+    },
+    {
+      "file": "Textures/vintage_microwave_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_microwave/vintage_microwave_nor_gl_1k.jpg",
+      "md5": "cec11ae69aabd698c38169f6bf83e72f",
+      "size": 312615
+    },
+    {
+      "file": "Textures/vintage_microwave_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_microwave/vintage_microwave_diff_1k.jpg",
+      "md5": "acf65eaa51d62786edb4f06a38d5febd",
+      "size": 489267
+    },
+    {
+      "file": "Textures/vintage_microwave_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_microwave/vintage_microwave_arm_1k.jpg",
+      "md5": "b4bf762c62df47f152013165eabeae0a",
+      "size": 589054
+    },
+    {
+      "file": "Textures/vintage_microwave_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_microwave/vintage_microwave_diff_1k.jpg",
+      "md5": "acf65eaa51d62786edb4f06a38d5febd",
+      "size": 489267
+    }
+  ]
+}

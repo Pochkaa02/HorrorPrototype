@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "bleach_bottle",
+      "albedo": "Textures/bleach_bottle_01_diff_1k.jpg",
+      "normal": "Textures/bleach_bottle_01_nor_gl_1k.jpg",
+      "arm": "Textures/bleach_bottle_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "bleach_bottle",
+      "materials": [
+        "bleach_bottle"
+      ]
+    }
+  ]
+}

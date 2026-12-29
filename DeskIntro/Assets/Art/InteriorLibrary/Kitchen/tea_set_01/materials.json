@@ -1,0 +1,84 @@
+{
+  "materials": [
+    {
+      "name": "tea_set_01",
+      "albedo": "Textures/tea_set_01_diff_1k.jpg",
+      "normal": "Textures/tea_set_01_nor_gl_1k.jpg",
+      "arm": "Textures/tea_set_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "tea_set_01_plate_large_square_01",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_cup_small_01",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_saucer_circular_03",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_plate_large_circular_03",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_sugar_cup_01",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_teapot_01",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_cup_small_02",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_saucer_circular_04",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_sugar_cup_01_lid",
+      "materials": [
+        "tea_set_01"
+      ]
+    },
+    {
+      "name": "tea_set_01_teapot_01_lid",
+      "materials": [
+        "tea_set_01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "materials": [
+    {
+      "name": "steel_frame_shelves_03",
+      "albedo": "Textures/steel_frame_shelves_03_diff_1k.jpg",
+      "normal": "Textures/steel_frame_shelves_03_nor_gl_1k.jpg",
+      "arm": "Textures/steel_frame_shelves_03_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "steel_frame_shelves_03_drawers",
+      "albedo": "Textures/steel_frame_shelves_03_drawers_diff_1k.jpg",
+      "normal": "Textures/steel_frame_shelves_03_drawers_nor_gl_1k.jpg",
+      "arm": "Textures/steel_frame_shelves_03_drawers_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "steel_frame_shelves_03",
+      "materials": [
+        "steel_frame_shelves_03",
+        "steel_frame_shelves_03_drawers"
+      ]
+    },
+    {
+      "name": "steel_frame_shelves_03_drawer_01",
+      "materials": [
+        "steel_frame_shelves_03_drawers"
+      ]
+    },
+    {
+      "name": "steel_frame_shelves_03_drawer_02",
+      "materials": [
+        "steel_frame_shelves_03_drawers"
+      ]
+    },
+    {
+      "name": "steel_frame_shelves_03_drawer_03",
+      "materials": [
+        "steel_frame_shelves_03_drawers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "side_table_01",
+      "albedo": "Textures/side_table_01_diff_1k.jpg",
+      "normal": "Textures/side_table_01_nor_gl_1k.jpg",
+      "arm": "Textures/side_table_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "side_table_01",
+      "materials": [
+        "side_table_01"
+      ]
+    }
+  ]
+}

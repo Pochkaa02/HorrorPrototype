@@ -1,0 +1,3700 @@
+{
+  "finishes": [
+    {
+      "name": "CedarKitFinish000",
+      "label": "Electric_Stove_01.IvoryEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo000",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface002",
+      "metallic": 0.03999999910593033,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish001",
+      "label": "Electric_Stove_01.WarmChrome",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo003",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface005",
+      "metallic": 0.8199999928474426,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish002",
+      "label": "Electric_Stove_01.OvenEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo006",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface007",
+      "metallic": 0.23999999463558197,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish003",
+      "label": "Electric_Stove_01.Gasket",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo008",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface010",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish004",
+      "label": "Electric_Stove_01.RackSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo011",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface012",
+      "metallic": 0.7900000214576721,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish005",
+      "label": "Electric_Stove_01.Heater",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo013",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface014",
+      "metallic": 0.5299999713897705,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish006",
+      "label": "Electric_Stove_01.PilotLens",
+      "color": [
+        0.2199999988079071,
+        0.014999999664723873,
+        0.006000000052154064,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.12999999523162842,
+      "smoothness": 0.7800000011920929,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish007",
+      "label": "Electric_Stove_01.PrintedIvory",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo015",
+      "normalMap": "",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.03999999910593033,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish008",
+      "label": "Electric_Stove_01.DripPan",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo016",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface017",
+      "metallic": 0.8199999928474426,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish009",
+      "label": "Electric_Stove_01.Bakelite",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo018",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface019",
+      "metallic": 0.03999999910593033,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish010",
+      "label": "Electric_Stove_01.PointerInlay",
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.699999988079071,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish011",
+      "label": "Electric_Stove_01.SmokedOvenGlass",
+      "color": [
+        0.0820000022649765,
+        0.09000000357627869,
+        0.07900000363588333,
+        0.7
+      ],
+      "alphaMode": "BLEND",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.1899999976158142,
+      "smoothness": 0.875,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish012",
+      "label": "Vintage_Refrigerator_01.AgedIvoryEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo020",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface021",
+      "metallic": 0.05999999865889549,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish013",
+      "label": "Vintage_Refrigerator_01.WarmEdgeEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo022",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface023",
+      "metallic": 0.09000000357627869,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish014",
+      "label": "Vintage_Refrigerator_01.PaleCeladonLiner",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo024",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface025",
+      "metallic": 0.03999999910593033,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish015",
+      "label": "Vintage_Refrigerator_01.BlackenedCoils",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo026",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface027",
+      "metallic": 0.6499999761581421,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish016",
+      "label": "Vintage_Refrigerator_01.DarkBackplate",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo028",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface029",
+      "metallic": 0.6399999856948853,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish017",
+      "label": "Vintage_Refrigerator_01.CharcoalRubber",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo030",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface031",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish018",
+      "label": "Vintage_Refrigerator_01.BlueGreyTrim",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo032",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface033",
+      "metallic": 0.17000000178813934,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish019",
+      "label": "Vintage_Refrigerator_01.TarnishedChrome",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo034",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface035",
+      "metallic": 0.9399999976158142,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish020",
+      "label": "Vintage_Refrigerator_01.IvoryDoorLiner",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo036",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface037",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish021",
+      "label": "Vintage_Refrigerator_01.ExposedOxide",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo038",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface039",
+      "metallic": 0.8600000143051147,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish022",
+      "label": "Vintage_Refrigerator_01.LampLens",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo040",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface041",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish023",
+      "label": "Vintage_Refrigerator_01.ServiceLabel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo042",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface044",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish024",
+      "label": "Vintage_Refrigerator_01.Printing",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo045",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface046",
+      "metallic": 0.10000000149011612,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish025",
+      "label": "Cabinetry.DistressedOlive",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo047",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface048",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish026",
+      "label": "Cabinetry.OliveInterior",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo049",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface050",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish027",
+      "label": "Cabinetry.OlivePlinth",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo051",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface052",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish028",
+      "label": "Cabinetry.DulledNickel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo053",
+      "normalMap": "",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.7400000095367432,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish029",
+      "label": "Cabinetry.BlackenedSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo053",
+      "normalMap": "",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.550000011920929,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish030",
+      "label": "Cabinetry.DistressedOlive.Edge",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo054",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface055",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish031",
+      "label": "Cabinetry.DrawerSecondaryTimber",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo056",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface058",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish032",
+      "label": "Cabinetry.LaminateNosing",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo059",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface060",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish033",
+      "label": "Cabinetry.SmokedIvoryLaminate",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo061",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface062",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish034",
+      "label": "Cabinetry.SealedSinkCutEdge",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo063",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface064",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish035",
+      "label": "Sink.BrushedStainless",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo065",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface066",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish036",
+      "label": "Sink.DrainStainless",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo067",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface068",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish037",
+      "label": "DrainPlug.BlackRubber",
+      "color": [
+        0.019999999552965164,
+        0.02199999988079071,
+        0.019999999552965164,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.42000001668930054,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish038",
+      "label": "Faucet.WornChrome",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo069",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface070",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish039",
+      "label": "Faucet.IvoryEnamel",
+      "color": [
+        0.699999988079071,
+        0.6299999952316284,
+        0.5099999904632568,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.760000005364418,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish040",
+      "label": "Faucet.ColdInlay",
+      "color": [
+        0.017000000923871994,
+        0.07999999821186066,
+        0.25,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish041",
+      "label": "Faucet.HotInlay",
+      "color": [
+        0.4000000059604645,
+        0.02800000086426735,
+        0.017000000923871994,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish042",
+      "label": "Cookware.TarnishedSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo071",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface072",
+      "metallic": 0.8700000047683716,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish043",
+      "label": "Cookware.BurnishedRim",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo073",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface074",
+      "metallic": 0.8999999761581421,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish044",
+      "label": "Cookware.DarkBakelite",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo075",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface076",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish045",
+      "label": "Cookware.NavyVitreousEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo077",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface078",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish046",
+      "label": "Cookware.IvoryEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo079",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface080",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish047",
+      "label": "Cookware.ScarredMaple",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo081",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface082",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish048",
+      "label": "Cookware.KnifeCuts.Dark",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo083",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface084",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish049",
+      "label": "Cookware.KnifeCuts.Light",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo085",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface086",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish050",
+      "label": "Paper_Carton_01.UnprintedKraft",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo087",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.2900000214576721,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish051",
+      "label": "Paper_Carton_01.InnerPaper",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo088",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish052",
+      "label": "Paper_Carton_01.ExposedFibres",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo089",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.13999998569488525,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish053",
+      "label": "Paper_Carton_01.CompressedFold",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo090",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.25,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish054",
+      "label": "Cookware.AgedBeigeStoneware",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo091",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface093",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish055",
+      "label": "Cookware.UnglazedStoneware",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo094",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface095",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish056",
+      "label": "Cookware.FadedUmberGlaze",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo096",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface097",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish057",
+      "label": "Cookware.Olivewood",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo098",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface099",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish058",
+      "label": "Cookware.Beech",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo100",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface101",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish059",
+      "label": "Cookware.Walnut",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo102",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface103",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish060",
+      "label": "Cookware.DarkenedBirch",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo104",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface105",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish061",
+      "label": "Ceramic_Cup_02.IvoryTransfer",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo106",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.699999988079071,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish062",
+      "label": "Ceramic_Cup_02.FadedRim",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo107",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6500000059604645,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish063",
+      "label": "Ceramic_Cup_02.BiscuitFoot",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo108",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.44999998807907104,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish064",
+      "label": "Dish_Rack_01.AgedCoatedSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo109",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.5699999928474426,
+      "smoothness": 0.5699999928474426,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish065",
+      "label": "Dinner_Plate_01.GlazedCream",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo110",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface111",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish066",
+      "label": "Dinner_Plate_01.Border",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo112",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface113",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish067",
+      "label": "Dinner_Plate_01.UnglazedFoot",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo114",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface115",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish068",
+      "label": "Dinner_Plate_02.GlazedCream",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo116",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface117",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish069",
+      "label": "Dinner_Plate_02.Border",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo118",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface119",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish070",
+      "label": "Dinner_Plate_02.UnglazedFoot",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo120",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface121",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish071",
+      "label": "Drinking_Glass_01.CloudyGlass",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.37
+      ],
+      "alphaMode": "BLEND",
+      "cutoff": 0.5,
+      "baseMap": "Albedo122",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface123",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish072",
+      "label": "Drinking_Glass_02.CloudyGlass",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.37
+      ],
+      "alphaMode": "BLEND",
+      "cutoff": 0.5,
+      "baseMap": "Albedo124",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface125",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish073",
+      "label": "Storage_Tin_01.Enamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo126",
+      "normalMap": "",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.33000001311302185,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish074",
+      "label": "Storage_Tin_01.RolledSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo127",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface128",
+      "metallic": 0.6899999976158142,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish075",
+      "label": "Storage_Tin_01.OxidizedInterior",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo129",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface130",
+      "metallic": 0.5600000023841858,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish076",
+      "label": "Storage_Tin_01.LidEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo131",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface132",
+      "metallic": 0.3799999952316284,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish077",
+      "label": "Storage_Tin_02.Enamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo133",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface134",
+      "metallic": 0.33000001311302185,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish078",
+      "label": "Storage_Tin_02.RolledSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo135",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface136",
+      "metallic": 0.6899999976158142,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish079",
+      "label": "Storage_Tin_02.OxidizedInterior",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo137",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface138",
+      "metallic": 0.5600000023841858,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish080",
+      "label": "Storage_Tin_02.LidEnamel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo139",
+      "normalMap": "Normal001",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface140",
+      "metallic": 0.3799999952316284,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish081",
+      "label": "Kitchen_Towel_01.WashedLinen",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo141",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish082",
+      "label": "MAT_Kitchen_Backsplash",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo143",
+      "normalMap": "Normal144",
+      "normalScale": 1.0,
+      "surfaceMap": "Surface145",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish083",
+      "label": "Dining_Rug_01.BotanicalPile",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo146",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.07999998331069946,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish084",
+      "label": "Ceramic_Pitcher_01.OatGlaze",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo147",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6800000071525574,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish085",
+      "label": "Ceramic_Pitcher_01.UmberBand",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo148",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6599999964237213,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish086",
+      "label": "Ceramic_Pitcher_01.UnglazedFoot",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo149",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.4700000286102295,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish087",
+      "label": "Ceramic_Cup_01.IvoryTransfer",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo150",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.699999988079071,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish088",
+      "label": "Ceramic_Cup_01.FadedRim",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo151",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6500000059604645,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish089",
+      "label": "Ceramic_Cup_01.BiscuitFoot",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo152",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.44999998807907104,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish090",
+      "label": "Lace_Doily_01.AgedCreamCrochet",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "MASK",
+      "cutoff": 0.38,
+      "baseMap": "Cutout153",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish091",
+      "label": "Flower_Vase_01.OliveAshGlaze",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo154",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.6299999952316284,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish092",
+      "label": "Flower_Vase_01.IronSlip",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo155",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.5600000023841858,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish093",
+      "label": "Flower_Vase_01.BiscuitFoot",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo156",
+      "normalMap": "Normal092",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.4100000262260437,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish094",
+      "label": "Dried_Flowers_01.DryStem",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo157",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.3199999928474426,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish095",
+      "label": "Dried_Flowers_01.GoldenBranch",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo158",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.30000001192092896,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish096",
+      "label": "Dried_Flowers_01.Parchment",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo159",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.3700000047683716,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish097",
+      "label": "Dried_Flowers_01.OldIvory",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo160",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.36000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish098",
+      "label": "Dried_Flowers_01.DryCalyx",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo161",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.3100000023841858,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish099",
+      "label": "Old_Book_01.WornBookcloth",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo162",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish100",
+      "label": "Old_Book_01.BlindEmboss",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo163",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish101",
+      "label": "Old_Book_01.WornCorners",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo164",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish102",
+      "label": "Old_Book_01.ExposedPageEdges",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo165",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1499999761581421,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish103",
+      "label": "Old_Book_01.OxidizedPaper",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo166",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1499999761581421,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish104",
+      "label": "Old_Book_01.FadedFoil",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo167",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.7900000214576721,
+      "smoothness": 0.6100000143051147,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish105",
+      "label": "Old_Book_02.WornBookcloth",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo168",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish106",
+      "label": "Old_Book_02.BlindEmboss",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo169",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish107",
+      "label": "Old_Book_02.WornCorners",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo170",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish108",
+      "label": "Old_Book_02.ExposedPageEdges",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo171",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1499999761581421,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish109",
+      "label": "Old_Book_02.OxidizedPaper",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo172",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1499999761581421,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish110",
+      "label": "Old_Book_02.FadedFoil",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo173",
+      "normalMap": "Normal009",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.7900000214576721,
+      "smoothness": 0.6100000143051147,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish111",
+      "label": "Wooden_Box_01.InteriorWalnut",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo174",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.49000000953674316,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish112",
+      "label": "Wooden_Box_01.CrossGrainWalnut",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo175",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.49000000953674316,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish113",
+      "label": "Wooden_Box_01.DarkWalnut",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo176",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.49000000953674316,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish114",
+      "label": "Wooden_Box_01.BlackenedIron",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo177",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.7900000214576721,
+      "smoothness": 0.6100000143051147,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish115",
+      "label": "Wooden_Box_01.TarnishedBrass",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo178",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.7900000214576721,
+      "smoothness": 0.6100000143051147,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish116",
+      "label": "Wooden_Box_01.InlayAndEndwood",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo179",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.49000000953674316,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish117",
+      "label": "Covered_Mirror_01.OxidizedBacking",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo180",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.8600000143051147,
+      "smoothness": 0.2200000286102295,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish118",
+      "label": "Covered_Mirror_01.AgedBeigeLinen",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo181",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1600000262260437,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish119",
+      "label": "Covered_Mirror_01.TurnedLinenHem",
+      "color": [
+        0.33799999952316284,
+        0.25200000405311584,
+        0.15399999916553497,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish120",
+      "label": "Covered_Mirror_01.OldFlaxThread",
+      "color": [
+        0.5799999833106995,
+        0.4729999899864197,
+        0.3199999928474426,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish121",
+      "label": "Covered_Mirror_01.AgedWalnut",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo182",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "Surface183",
+      "metallic": 0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish122",
+      "label": "Covered_Mirror_01.RubbedBead",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo184",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.1599999964237213,
+      "smoothness": 0.6299999952316284,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish123",
+      "label": "Covered_Mirror_01.AgedSilver",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo185",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "Surface186",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish124",
+      "label": "Covered_Mirror_01.GlassEdge",
+      "color": [
+        0.08399999886751175,
+        0.15000000596046448,
+        0.13199999928474426,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.2800000011920929,
+      "smoothness": 0.75,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish125",
+      "label": "Covered_Mirror_01.BlackenedSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo187",
+      "normalMap": "Normal004",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0.8100000023841858,
+      "smoothness": 0.5200000107288361,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish126",
+      "label": "Cardboard_Box_01.AgedKraft",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo188",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.11000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish127",
+      "label": "Cardboard_Box_01.InsideKraft",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo189",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.11000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish128",
+      "label": "Cardboard_Box_01.CorrugatedCore",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo190",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.11000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish129",
+      "label": "Cardboard_Box_01.FoldScores",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo191",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.11000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish130",
+      "label": "Cardboard_Box_01.OldPackingTape",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo192",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.11000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish131",
+      "label": "Cardboard_Box_01.FadedUmberInk",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo193",
+      "normalMap": "Normal043",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.11000001430511475,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish132",
+      "label": "Folded_Fabric_01.OldTerracottaCheck",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo194",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish133",
+      "label": "Folded_Fabric_01.Binding",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo195",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish134",
+      "label": "Folded_Fabric_01.StitchThread",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo196",
+      "normalMap": "Normal142",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1899999976158142,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish135",
+      "label": "Wall_Picture_01.ReservoirAtDusk",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo197",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1600000262260437,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish136",
+      "label": "WallPictures.FiberBacking",
+      "color": [
+        0.0949999988079071,
+        0.06599999964237213,
+        0.035999998450279236,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.07999998331069946,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish137",
+      "label": "WallPictures.OatMount",
+      "color": [
+        0.4399999976158142,
+        0.36000001430511475,
+        0.23800000548362732,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.13999998569488525,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish138",
+      "label": "WallPictures.HangerSteel",
+      "color": [
+        0.12999999523162842,
+        0.10499999672174454,
+        0.07199999690055847,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.7200000286102295,
+      "smoothness": 0.44999998807907104,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish139",
+      "label": "WallPictures.SmokedWalnut",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo198",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.5699999928474426,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish140",
+      "label": "WallPictures.TarnishedFillet",
+      "color": [
+        0.1899999976158142,
+        0.11599999666213989,
+        0.04100000113248825,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0.5899999737739563,
+      "smoothness": 0.6100000143051147,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish141",
+      "label": "WallPictures.Recess",
+      "color": [
+        0.03099999949336052,
+        0.020999999716877937,
+        0.012000000104308128,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.2799999713897705,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish142",
+      "label": "Wall_Picture_02.ThreePears",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo199",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1600000262260437,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish143",
+      "label": "WallPictures.TobaccoMount",
+      "color": [
+        0.1899999976158142,
+        0.13300000131130219,
+        0.07900000363588333,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.12000000476837158,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish144",
+      "label": "WallPictures.EbonizedOak",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo200",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.5699999928474426,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish145",
+      "label": "Wall_Picture_03.WoodlandFern",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo201",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.1600000262260437,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish146",
+      "label": "WallPictures.LinenMount",
+      "color": [
+        0.5199999809265137,
+        0.44699999690055847,
+        0.31700000166893005,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "",
+      "normalMap": "",
+      "normalScale": 1.0,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.12000000476837158,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish147",
+      "label": "WallPictures.FadedOchreOak",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo202",
+      "normalMap": "Normal057",
+      "normalScale": 0.5600000023841858,
+      "surfaceMap": "",
+      "metallic": 0,
+      "smoothness": 0.5699999928474426,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish148",
+      "label": "Chandelier.AgedBrass",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo203",
+      "normalMap": "Normal204",
+      "normalScale": 0.4699999988079071,
+      "surfaceMap": "Surface205",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish149",
+      "label": "Chandelier.Socket",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo203",
+      "normalMap": "Normal204",
+      "normalScale": 0.4699999988079071,
+      "surfaceMap": "Surface205",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish150",
+      "label": "Chandelier.Cable",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo203",
+      "normalMap": "Normal204",
+      "normalScale": 0.4699999988079071,
+      "surfaceMap": "Surface205",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CedarKitFinish151",
+      "label": "Chandelier.Bulb",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo203",
+      "normalMap": "Normal204",
+      "normalScale": 0.30000001192092896,
+      "surfaceMap": "Surface205",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "Emission206",
+      "emission": [
+        0.88,
+        0.56,
+        0.28
+      ]
+    },
+    {
+      "name": "CedarKitFinish152",
+      "label": "Chandelier.Opaline",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo203",
+      "normalMap": "Normal204",
+      "normalScale": 0.30000001192092896,
+      "surfaceMap": "Surface205",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "Emission206",
+      "emission": [
+        0.7,
+        0.46,
+        0.23
+      ]
+    },
+    {
+      "name": "CedarKitFinish153",
+      "label": "Chandelier.ChainSteel",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alphaMode": "OPAQUE",
+      "cutoff": 0.5,
+      "baseMap": "Albedo203",
+      "normalMap": "Normal204",
+      "normalScale": 0.4699999988079071,
+      "surfaceMap": "Surface205",
+      "metallic": 1.0,
+      "smoothness": 0.0,
+      "emissionMap": "",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

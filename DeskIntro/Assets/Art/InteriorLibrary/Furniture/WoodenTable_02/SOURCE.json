@@ -1,0 +1,44 @@
+{
+  "id": "WoodenTable_02",
+  "category": "Furniture",
+  "name": "Wooden Table 02",
+  "polycount": 1514,
+  "authors": {
+    "Fran Calvente": "All"
+  },
+  "dimensions": [
+    300.67646503448486,
+    300.67646503448486,
+    417.6570537537643
+  ],
+  "source": "https://polyhaven.com/a/WoodenTable_02",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "WoodenTable_02.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/WoodenTable_02/WoodenTable_02_1k.fbx",
+      "md5": "3d6798c77b21c3b326a5791aa73d326d",
+      "size": 76956
+    },
+    {
+      "file": "Textures/WoodenTable_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_02/WoodenTable_02_nor_gl_1k.jpg",
+      "md5": "46082ace0e2b44d6eabe554c88542e2b",
+      "size": 149799
+    },
+    {
+      "file": "Textures/WoodenTable_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_02/WoodenTable_02_diff_1k.jpg",
+      "md5": "fc9095965ee8302713e8a6792028c6af",
+      "size": 144218
+    },
+    {
+      "file": "Textures/WoodenTable_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_02/WoodenTable_02_arm_1k.jpg",
+      "md5": "dd4c7c83484ae80e9e8a7651275376cf",
+      "size": 157036
+    }
+  ]
+}

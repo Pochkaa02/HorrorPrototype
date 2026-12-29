@@ -1,0 +1,44 @@
+{
+  "id": "CoffeeTable_01",
+  "category": "Furniture",
+  "name": "Coffee Table 01",
+  "polycount": 10404,
+  "authors": {
+    "Fernando Quinn": "All"
+  },
+  "dimensions": [
+    1540.0111079216003,
+    972.847044467926,
+    523.237330140546
+  ],
+  "source": "https://polyhaven.com/a/CoffeeTable_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "CoffeeTable_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/CoffeeTable_01/CoffeeTable_01_1k.fbx",
+      "md5": "311d4ea8d2ec082c9c8ab9ac71bb898d",
+      "size": 340476
+    },
+    {
+      "file": "Textures/CoffeeTable_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeTable_01/CoffeeTable_01_nor_gl_1k.jpg",
+      "md5": "40c14c4e129b068fa1b4987a7dbbbf9d",
+      "size": 168414
+    },
+    {
+      "file": "Textures/CoffeeTable_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeTable_01/CoffeeTable_01_diff_1k.jpg",
+      "md5": "9c52acf206cb7912f9c7fd74edcd5b48",
+      "size": 196775
+    },
+    {
+      "file": "Textures/CoffeeTable_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeTable_01/CoffeeTable_01_arm_1k.jpg",
+      "md5": "78551ee723828bb20937897745c58ff5",
+      "size": 194521
+    }
+  ]
+}

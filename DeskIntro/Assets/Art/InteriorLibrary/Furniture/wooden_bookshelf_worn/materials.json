@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "wooden_bookshelf_worn",
+      "albedo": "Textures/wooden_bookshelf_worn_diff_1k.jpg",
+      "normal": "Textures/wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "arm": "Textures/wooden_bookshelf_worn_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "wooden_bookshelf_worn",
+      "materials": [
+        "wooden_bookshelf_worn"
+      ]
+    }
+  ]
+}

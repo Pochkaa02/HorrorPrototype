@@ -1,0 +1,44 @@
+{
+  "id": "Rockingchair_01",
+  "category": "Furniture",
+  "name": "Rockingchair 01",
+  "polycount": 11866,
+  "authors": {
+    "Jorge Camacho": "All"
+  },
+  "dimensions": [
+    708.1280946731567,
+    833.482027053833,
+    994.9284568428993
+  ],
+  "source": "https://polyhaven.com/a/Rockingchair_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "Rockingchair_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/Rockingchair_01/Rockingchair_01_1k.fbx",
+      "md5": "517f4b4992fb369cb4818e5078fc7c72",
+      "size": 411884
+    },
+    {
+      "file": "Textures/Rockingchair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Rockingchair_01/Rockingchair_01_nor_gl_1k.jpg",
+      "md5": "35bb8e3e3395cd6e189110b1c04caf59",
+      "size": 146964
+    },
+    {
+      "file": "Textures/Rockingchair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Rockingchair_01/Rockingchair_01_diff_1k.jpg",
+      "md5": "39a5b09e0349f2dc6892d4c827c1cc45",
+      "size": 138197
+    },
+    {
+      "file": "Textures/Rockingchair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Rockingchair_01/Rockingchair_01_arm_1k.jpg",
+      "md5": "a3c5ee77580f0d833d643394baa00716",
+      "size": 125152
+    }
+  ]
+}

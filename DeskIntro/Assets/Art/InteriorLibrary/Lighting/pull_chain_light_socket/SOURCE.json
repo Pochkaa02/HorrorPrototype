@@ -1,0 +1,44 @@
+{
+  "id": "pull_chain_light_socket",
+  "category": "Lighting",
+  "name": "Pull Chain Light Socket",
+  "polycount": 10902,
+  "authors": {
+    "Josh Dean": "All"
+  },
+  "dimensions": [
+    110.2633886039257,
+    110.2633848786354,
+    165.41572205081323
+  ],
+  "source": "https://polyhaven.com/a/pull_chain_light_socket",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "pull_chain_light_socket.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/pull_chain_light_socket/pull_chain_light_socket_1k.fbx",
+      "md5": "596e7d23f19f0ce7c95c87659d43b689",
+      "size": 328604
+    },
+    {
+      "file": "Textures/pull_chain_light_socket_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pull_chain_light_socket/pull_chain_light_socket_nor_gl_1k.jpg",
+      "md5": "3a3808406e6153229cfe57701846fdbc",
+      "size": 572512
+    },
+    {
+      "file": "Textures/pull_chain_light_socket_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pull_chain_light_socket/pull_chain_light_socket_diff_1k.jpg",
+      "md5": "5f06d967f5c2b2544d9aafedb2365ead",
+      "size": 458455
+    },
+    {
+      "file": "Textures/pull_chain_light_socket_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pull_chain_light_socket/pull_chain_light_socket_arm_1k.jpg",
+      "md5": "ff67fb67d6e7b402a5298b5194e76e1b",
+      "size": 729658
+    }
+  ]
+}

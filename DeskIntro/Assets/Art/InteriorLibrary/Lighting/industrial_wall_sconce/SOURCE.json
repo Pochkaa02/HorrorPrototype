@@ -1,0 +1,56 @@
+{
+  "id": "industrial_wall_sconce",
+  "category": "Lighting",
+  "name": "Industrial Wall Sconce",
+  "polycount": 9826,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    150.348000228405,
+    251.5759002417326,
+    341.7818397283554
+  ],
+  "source": "https://polyhaven.com/a/industrial_wall_sconce",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "industrial_wall_sconce.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/industrial_wall_sconce/industrial_wall_sconce_1k.fbx",
+      "md5": "9685c06f0af4d74495eea4b4a826722b",
+      "size": 305436
+    },
+    {
+      "file": "Textures/industrial_wall_sconce_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_sconce/industrial_wall_sconce_nor_gl_1k.jpg",
+      "md5": "7f50c6c2ad0b75cc3b55c6cdf3b4d9b1",
+      "size": 205591
+    },
+    {
+      "file": "Textures/industrial_wall_sconce_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_sconce/industrial_wall_sconce_diff_1k.jpg",
+      "md5": "00a9741f896c002be1fb4307a16c834d",
+      "size": 445573
+    },
+    {
+      "file": "Textures/industrial_wall_sconce_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_sconce/industrial_wall_sconce_arm_1k.jpg",
+      "md5": "c877d7c8b3199e6c9cbeaa6c86a18d8f",
+      "size": 545385
+    },
+    {
+      "file": "Textures/industrial_wall_sconce_bulb_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_sconce/industrial_wall_sconce_bulb_diff_1k.jpg",
+      "md5": "0ffbe4a8ccece6a89f820ed128827e66",
+      "size": 364889
+    },
+    {
+      "file": "Textures/industrial_wall_sconce_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_sconce/industrial_wall_sconce_arm_1k.jpg",
+      "md5": "c877d7c8b3199e6c9cbeaa6c86a18d8f",
+      "size": 545385
+    }
+  ]
+}

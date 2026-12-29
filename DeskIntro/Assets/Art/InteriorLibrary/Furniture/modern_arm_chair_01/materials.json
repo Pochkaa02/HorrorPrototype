@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "modern_arm_chair_01_legs",
+      "albedo": "Textures/modern_arm_chair_01_legs_diff_1k.jpg",
+      "normal": "Textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+      "arm": "Textures/modern_arm_chair_01_legs_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "modern_arm_chair_01_pillow",
+      "albedo": "Textures/modern_arm_chair_01_pillow_diff_1k.jpg",
+      "normal": "Textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+      "arm": "Textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "modern_arm_chair_01",
+      "materials": [
+        "modern_arm_chair_01_legs",
+        "modern_arm_chair_01_pillow"
+      ]
+    }
+  ]
+}

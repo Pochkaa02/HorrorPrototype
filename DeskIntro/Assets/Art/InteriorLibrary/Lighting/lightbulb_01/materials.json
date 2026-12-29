@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "lightbulb_01_glass",
+      "albedo": "Textures/lightbulb_01_diff_1k.jpg",
+      "normal": "Textures/lightbulb_01_nor_gl_1k.jpg",
+      "arm": "Textures/lightbulb_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "lightbulb_01_base",
+      "albedo": "Textures/lightbulb_01_diff_1k.jpg",
+      "normal": "Textures/lightbulb_01_nor_gl_1k.jpg",
+      "arm": "Textures/lightbulb_01_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "lightbulb_01",
+      "materials": [
+        "lightbulb_01_glass",
+        "lightbulb_01_base"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "modern_wooden_cabinet",
+  "category": "Furniture",
+  "name": "Modern Wooden Cabinet",
+  "polycount": 24976,
+  "authors": {
+    "Patrik Pangerl": "All"
+  },
+  "dimensions": [
+    2440.0004148483276,
+    520.0000107288361,
+    680.1425069570541
+  ],
+  "source": "https://polyhaven.com/a/modern_wooden_cabinet",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "modern_wooden_cabinet.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/modern_wooden_cabinet/modern_wooden_cabinet_1k.fbx",
+      "md5": "f313bfb6a107dc766289effa0b757b65",
+      "size": 799676
+    },
+    {
+      "file": "Textures/modern_wooden_cabinet_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_wooden_cabinet/modern_wooden_cabinet_nor_gl_1k.jpg",
+      "md5": "62477103e44ac1b2746c9bb201f89e06",
+      "size": 430053
+    },
+    {
+      "file": "Textures/modern_wooden_cabinet_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_wooden_cabinet/modern_wooden_cabinet_diff_1k.jpg",
+      "md5": "9c7e897741dd9aea6382f04e710d739b",
+      "size": 670353
+    },
+    {
+      "file": "Textures/modern_wooden_cabinet_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_wooden_cabinet/modern_wooden_cabinet_arm_1k.jpg",
+      "md5": "bb821c89979d89ce2421df13af67fb07",
+      "size": 574020
+    }
+  ]
+}

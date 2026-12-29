@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "sofa_03",
+      "albedo": "Textures/sofa_03_diff_1k.jpg",
+      "normal": "Textures/sofa_03_nor_gl_1k.jpg",
+      "arm": "Textures/sofa_03_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "sofa_03_fringe",
+      "albedo": "Textures/sofa_03_diff_1k.jpg",
+      "normal": "Textures/sofa_03_nor_gl_1k.jpg",
+      "arm": "Textures/sofa_03_rough_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "sofa_03",
+      "materials": [
+        "sofa_03",
+        "sofa_03_fringe"
+      ]
+    }
+  ]
+}

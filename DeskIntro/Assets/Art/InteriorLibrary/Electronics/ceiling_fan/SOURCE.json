@@ -1,0 +1,56 @@
+{
+  "id": "ceiling_fan",
+  "category": "Electronics",
+  "name": "Ceiling Fan",
+  "polycount": 16356,
+  "authors": {
+    "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+    1462.9170894622803,
+    1462.9170894622803,
+    516.343355178833
+  ],
+  "source": "https://polyhaven.com/a/ceiling_fan",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "ceiling_fan.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/ceiling_fan/ceiling_fan_1k.fbx",
+      "md5": "117b4962bac1d1b9f76469ed851dd2ca",
+      "size": 473900
+    },
+    {
+      "file": "Textures/ceiling_fan_emissive_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_emissive_1k.jpg",
+      "md5": "778d0adc5af793919e26c21da0d18032",
+      "size": 36867
+    },
+    {
+      "file": "Textures/ceiling_fan_spec_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_spec_1k.jpg",
+      "md5": "7ba7036733c1e57ed3e9c3f01ac056ca",
+      "size": 26647
+    },
+    {
+      "file": "Textures/ceiling_fan_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_nor_gl_1k.jpg",
+      "md5": "c81e02695e4c8528b192b458f2db23c2",
+      "size": 390818
+    },
+    {
+      "file": "Textures/ceiling_fan_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_diff_1k.jpg",
+      "md5": "75f1c808dcd3ba2d7c22b00c724105b0",
+      "size": 392243
+    },
+    {
+      "file": "Textures/ceiling_fan_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_arm_1k.jpg",
+      "md5": "d1356bc14a05ecc25ae96d093e43c546",
+      "size": 566114
+    }
+  ]
+}

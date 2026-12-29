@@ -1,0 +1,51 @@
+{
+  "id": "mantel_clock_01",
+  "category": "Decor",
+  "name": "Mantel Clock 01",
+  "polycount": 29742,
+  "authors": {
+    "Yann Kervran": "Rigging",
+    "Rico Cilliers": "Modeling & Texturing"
+  },
+  "dimensions": [
+    483.6633503437042,
+    250.80496072769165,
+    160.9499454498291
+  ],
+  "source": "https://polyhaven.com/a/mantel_clock_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "mantel_clock_01.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/mantel_clock_01/mantel_clock_01_1k.fbx",
+      "md5": "2468bd37b3554bc98d70d12c72725a6d",
+      "size": 1179020
+    },
+    {
+      "file": "Textures/mantel_clock_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_nor_gl_1k.jpg",
+      "md5": "ebc20f1198b1972c10d71c5960280f97",
+      "size": 536272
+    },
+    {
+      "file": "Textures/mantel_clock_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_diff_1k.jpg",
+      "md5": "a012d80ace15cc37f75e8679702bb92f",
+      "size": 542895
+    },
+    {
+      "file": "Textures/mantel_clock_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_arm_1k.jpg",
+      "md5": "a52929305a9a0f5cbe6c840f9ee9fc6c",
+      "size": 700545
+    },
+    {
+      "file": "Textures/mantel_clock_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_arm_1k.jpg",
+      "md5": "a52929305a9a0f5cbe6c840f9ee9fc6c",
+      "size": 700545
+    }
+  ]
+}

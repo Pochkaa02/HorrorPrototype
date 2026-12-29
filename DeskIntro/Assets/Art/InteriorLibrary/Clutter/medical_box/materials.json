@@ -1,0 +1,54 @@
+{
+  "materials": [
+    {
+      "name": "medical_box",
+      "albedo": "Textures/medical_box_diff_1k.jpg",
+      "normal": "Textures/medical_box_nor_gl_1k.jpg",
+      "arm": "Textures/medical_box_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "medical_box_latch",
+      "materials": [
+        "medical_box"
+      ]
+    },
+    {
+      "name": "medical_box_latch_rings",
+      "materials": [
+        "medical_box"
+      ]
+    },
+    {
+      "name": "medical_box_lid",
+      "materials": [
+        "medical_box"
+      ]
+    },
+    {
+      "name": "medical_box",
+      "materials": [
+        "medical_box"
+      ]
+    },
+    {
+      "name": "medical_box_handle",
+      "materials": [
+        "medical_box"
+      ]
+    }
+  ]
+}

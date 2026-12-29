@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "name": "mid_century_lounge_chair",
+      "albedo": "Textures/mid_century_lounge_chair_diff_1k.jpg",
+      "normal": "Textures/mid_century_lounge_chair_nor_gl_1k.jpg",
+      "arm": "Textures/mid_century_lounge_chair_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "mid_century_lounge_chair",
+      "materials": [
+        "mid_century_lounge_chair"
+      ]
+    }
+  ]
+}

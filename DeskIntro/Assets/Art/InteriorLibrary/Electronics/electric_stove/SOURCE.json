@@ -1,0 +1,50 @@
+{
+  "id": "electric_stove",
+  "category": "Electronics",
+  "name": "Electric Stove",
+  "polycount": 13914,
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+    502.59482860565186,
+    647.6211845874786,
+    858.6971759796143
+  ],
+  "source": "https://polyhaven.com/a/electric_stove",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "texture_resolution": "1k",
+  "files": [
+    {
+      "file": "electric_stove.fbx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/electric_stove/electric_stove_1k.fbx",
+      "md5": "70ae1911bc4fba4e77aec947f4d517e5",
+      "size": 1204988
+    },
+    {
+      "file": "Textures/electric_stove_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/electric_stove/electric_stove_nor_gl_1k.jpg",
+      "md5": "611bcfac2fc0eb84c8727bee1d2bfc15",
+      "size": 427043
+    },
+    {
+      "file": "Textures/electric_stove_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/electric_stove/electric_stove_diff_1k.jpg",
+      "md5": "dd6ba5a62587e4172853321ec58388fe",
+      "size": 446916
+    },
+    {
+      "file": "Textures/electric_stove_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/electric_stove/electric_stove_arm_1k.jpg",
+      "md5": "f6dd650e669f6cb8f767265a3cf80f95",
+      "size": 677547
+    },
+    {
+      "file": "Textures/electric_stove_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/electric_stove/electric_stove_diff_1k.jpg",
+      "md5": "dd6ba5a62587e4172853321ec58388fe",
+      "size": 446916
+    }
+  ]
+}

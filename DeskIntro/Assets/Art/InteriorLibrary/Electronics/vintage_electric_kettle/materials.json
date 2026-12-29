@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "name": "vintage_electric_kettle",
+      "albedo": "Textures/vintage_electric_kettle_diff_1k.jpg",
+      "normal": "Textures/vintage_electric_kettle_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_electric_kettle_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5
+    },
+    {
+      "name": "vintage_electric_kettle_glass",
+      "albedo": "Textures/vintage_electric_kettle_diff_1k.jpg",
+      "normal": "Textures/vintage_electric_kettle_nor_gl_1k.jpg",
+      "arm": "Textures/vintage_electric_kettle_arm_1k.jpg",
+      "ao": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5
+    }
+  ],
+  "bindings": [
+    {
+      "name": "vintage_electric_kettle",
+      "materials": [
+        "vintage_electric_kettle",
+        "vintage_electric_kettle_glass"
+      ]
+    }
+  ]
+}
