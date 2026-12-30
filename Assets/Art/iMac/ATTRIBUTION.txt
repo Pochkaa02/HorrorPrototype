@@ -1,0 +1,4 @@
+Apple iMac 1998 by Andrew Kator and Jennifer Legaz
+Downloaded from Sweet Home 3D: https://www.sweethome3d.com/free-3d-models/
+CC BY 3.0 US: https://creativecommons.org/licenses/by/3.0/us/
+Changes: Unity scene placement, scale, and material overrides.

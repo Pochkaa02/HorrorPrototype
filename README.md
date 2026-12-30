@@ -1,26 +1,38 @@
-# House blockout
+# Mother House
 
-Current scene: Assets/_Game/Scenes/House_Refined.unity
-Previous scene, preserved: Assets/_Game/Scenes/House.unity
-Unity: 6000.3.25f1, Built-in Render Pipeline.
+Эван возвращается в дом покойной матери, чтобы подготовить его к продаже. На столе его ждёт стопка писем. Зеркала в доме закрыты тканью. Внизу, в круге из соли, стоит музыкальная шкатулка.
 
-The current model has a joined wall shell, a continuous floor and foundation,
-and intersecting roof slopes trimmed at their junction. Wall corners are
-completed to full thickness; interior wall faces are removed by geometric union.
-The house remains a plain architectural blockout without furniture or decoration.
-Dimensions are approximate and based on the supplied floor-plan screenshot.
+**Бета-версия** · Психологический хоррор от первого лица · Unity 6000.3.28f1 · Windows x64
 
-Play: WASD / arrows to walk, mouse to look, Shift to run, Esc to release cursor,
-click Game to capture the cursor, R to hide/show roof and ceilings.
-The player starts indoors. All 11 doorways were traversed with the actual
-CharacterController after rebuilding the geometry.
+![Спальня Марты в Mother House](Previews/Episode/MotherHouse-Bedroom.png)
 
-RefineHouseModel.Run rebuilds House_Refined from the preserved House scene.
-The older build/simplify editor commands target the previous scene.
-The current scene includes a dark, matte laminate floor with continuous UVs.
-Texture: Laminate Floor 02 by Poly Haven (CC0); source details are in
-Assets/_Game/Textures/LaminateFloor02/SOURCE.txt.
-The temporary user barrier has been removed from the scene.
-Refining the base geometry again resets the floor material; apply the laminate
-using Horror > Apply dark home laminate afterward.
+## Запуск
 
+1. Скачайте проект и откройте корень репозитория через **Unity Hub → Add project from disk**. В выбранной папке должны быть `Assets`, `Packages` и `ProjectSettings`.
+2. Выберите Unity **6000.3.28f1**. При первом запуске понадобятся интернет и время на импорт ресурсов.
+3. Откройте [Prologue.unity](Assets/Scenes/Prologue.unity) и нажмите **Play**. После вступления откройте ящик стола и возьмите ключи. Сцена [MotherHouse.unity](Assets/Scenes/MotherHouse.unity) загрузится автоматически.
+
+Для сборки в редакторе выберите **Mother House → Build Windows Beta**. Запустите `Builds/WindowsBeta/MotherHouse.exe`. Если у вас уже есть архив Windows-версии, распакуйте его целиком и запустите `MotherHouse.exe` рядом с папкой `MotherHouse_Data`.
+
+В игре есть резкие звуки и внезапные появления. Прогресс сохраняется автоматически. При первом запуске игра проверяет, осталось ли сохранение предыдущей версии.
+
+## Управление
+
+| Клавиши | Действие |
+| --- | --- |
+| WASD и мышь | Двигаться и осматриваться |
+| Shift | Бежать |
+| E | Взять предмет, открыть дверь или начать осмотр |
+| Удерживать E | Убирать или заводить механизм |
+| Удерживать Q | Увидеть путь к цели |
+| Пробел | Пропустить вступление |
+| Esc | Завершить осмотр или поставить игру на паузу |
+
+## Материалы проекта
+
+- [Сценарий и прохождение со спойлерами](EPISODE.md)
+- [Архитектура](Documentation/Architecture.md), [руководство по коду](Documentation/CodeGuide.md) и [проверки](Documentation/Verification.md)
+- [Исходники Blender](ArtSource), [концепты](ConceptArt) и [кадры игры](Previews)
+- [Источники моделей](HOUSE_MODELS.md), [дверей](SINGLE_DOORS.md) и [звуков](Assets/Resources/EpisodeAudio/LICENSE.txt)
+
+Для проверки задайте путь к Unity в переменной `UNITY_EDITOR` и запустите `python3 Tools/quality.py test` из корня проекта. [Результаты последнего прогона](QA/quality-status.json) содержат число тестов и измеренное покрытие кода.

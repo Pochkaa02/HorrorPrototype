@@ -1,0 +1,65 @@
+# Blender 5.2.0 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl window_body_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd window_body_basecolor.jpg
+map_Pm window_body_metallic-window_body_roughness_metallic.jpg
+map_Pr window_body_metallic-window_body_roughness_roughness.jpg
+map_Bump -bm 1.000000 window_body_normal.jpg
+
+newmtl window_glass
+Kd 0.964686 0.938686 0.896269
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.140000
+illum 9
+Pr 0.040000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl window_sash_l_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd window_sash_l_basecolor.jpg
+map_Pm window_sash_l_metallic-window_sash_l_roughness_metallic.jpg
+map_Pr window_sash_l_metallic-window_sash_l_roughness_roughness.jpg
+map_Bump -bm 1.000000 window_sash_l_normal.jpg
+
+newmtl window_sash_r_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd window_sash_r_basecolor.jpg
+map_Pm window_sash_r_metallic-window_sash_r_roughness_metallic.jpg
+map_Pr window_sash_r_metallic-window_sash_r_roughness_roughness.jpg
+map_Bump -bm 1.000000 window_sash_r_normal.jpg

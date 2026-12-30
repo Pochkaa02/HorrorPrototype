@@ -1,0 +1,49 @@
+# Blender 5.2.0 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl keyboard_body_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd keyboard_body_basecolor.jpg
+map_Pm keyboard_body_metallic-keyboard_body_roughness_metallic.jpg
+map_Pr keyboard_body_metallic-keyboard_body_roughness_roughness.jpg
+map_Bump -bm 1.000000 keyboard_body_normal.jpg
+
+newmtl keyboard_keycap_pbr
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd keyboard_keycap_basecolor.jpg
+map_Pm keyboard_keycap_metallic-keyboard_keycap_roughness_metallic.jpg
+map_Pr keyboard_keycap_metallic-keyboard_keycap_roughness_roughness.jpg
+map_Bump -bm 1.000000 keyboard_keycap_normal.jpg
+
+newmtl keyboard_switches_charcoal_x
+Kd 0.045186 0.049707 0.068478
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.450000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
